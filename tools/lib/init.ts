@@ -22,13 +22,10 @@ export interface InitResult {
   attempts: number;
 }
 
-/** A readable name from the page title or host, for the file's title line. */
+/** The style name for the file's title line: the site's host without "www.". Page titles are often
+ *  taglines ("Internet for people, not profit"), so they are not used. --name overrides this. */
 export function siteName(site: Pick<SiteText, "origin" | "title">): string {
-  const fromTitle = site.title.split(/\s[|:\u00b7-]\s|\s[\u2013\u2014]\s/)[0]?.trim();
-  if (fromTitle && fromTitle.length <= 40) return fromTitle;
-  const host = new URL(site.origin).hostname.replace(/^www\./, "");
-  const label = host.split(".")[0] ?? host;
-  return label.charAt(0).toUpperCase() + label.slice(1);
+  return new URL(site.origin).hostname.replace(/^www\./, "");
 }
 
 export function headerLine(origin: string, date: string): string {
