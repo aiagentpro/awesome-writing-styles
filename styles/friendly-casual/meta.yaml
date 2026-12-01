@@ -1,0 +1,15 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: friendly-casual
+name: Friendly casual
+kind: archetype
+category: Brand-Free Archetypes
+descriptor: Warm, conversational text for consumer apps and small businesses, kept plain wherever money or errors are involved.
+references:
+  - title: The impact of tone of voice on users (Nielsen Norman Group)
+    url: https://www.nngroup.com/articles/tone-voice-users/
+  - title: The four dimensions of tone of voice (Nielsen Norman Group)
+    url: https://www.nngroup.com/articles/tone-of-voice-dimensions/
+  - title: Writing for web accessibility (W3C WAI)
+    url: https://www.w3.org/WAI/tips/writing/
+reviewed: 2026-12-01
+owner_reviewed: false

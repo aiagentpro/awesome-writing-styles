@@ -1,0 +1,17 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: playful
+name: Playful
+kind: archetype
+category: Brand-Free Archetypes
+descriptor: Humour for games, learning and social apps, with strict rules on where jokes never go.
+references:
+  - title: The four dimensions of tone of voice (Nielsen Norman Group)
+    url: https://www.nngroup.com/articles/tone-of-voice-dimensions/
+  - title: Error-message guidelines (Nielsen Norman Group)
+    url: https://www.nngroup.com/articles/error-message-guidelines/
+  - title: Problem messages, use humor mindfully (Uxcel)
+    url: https://uxcel.com/lessons/problem-messages-893
+  - title: Game accessibility guidelines
+    url: https://gameaccessibilityguidelines.com/full-list/
+reviewed: 2026-12-01
+owner_reviewed: false

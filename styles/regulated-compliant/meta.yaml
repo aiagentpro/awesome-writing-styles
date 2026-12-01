@@ -1,0 +1,17 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: regulated-compliant
+name: Regulated and compliant
+kind: archetype
+category: Brand-Free Archetypes
+descriptor: Clear, balanced text for finance and health, careful with claims, costs, risks and required disclosures.
+references:
+  - title: Financial promotions and adverts (FCA)
+    url: https://www.fca.org.uk/firms/financial-promotions-adverts
+  - title: Consumer Duty (FCA)
+    url: https://www.fca.org.uk/firms/consumer-duty
+  - title: Plain writing (Consumer Financial Protection Bureau)
+    url: https://www.consumerfinance.gov/plain-writing/
+  - title: Health literacy (NHS digital service manual)
+    url: https://service-manual.nhs.uk/content/health-literacy
+reviewed: 2026-12-01
+owner_reviewed: false
