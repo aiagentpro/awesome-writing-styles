@@ -43,6 +43,7 @@
     "sync-baseline": "tsx scripts/sync-baseline.ts",
     "examples": "tsx scripts/examples.ts",
     "copycheck": "tsx scripts/copycheck.ts",
+    "launch-image": "tsx scripts/launch-image.ts",
     "bundle": "tsx scripts/bundle.ts",
     "prepack": "npm run build && npm run bundle",
     "ci": "npm run typecheck && npm test && npm run validate && npm run check-data"
