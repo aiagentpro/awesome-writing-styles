@@ -1,0 +1,50 @@
+# Issue form for companies that want to publish their own official WRITING.md.
+name: Submit an official style
+description: Publish your company's own voice as an Official WRITING.md.
+title: "Official style: "
+labels: ["official style"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Official styles are submitted by the company itself. They drop the "-inspired" suffix and get an "Official" badge. See the [brand policy](https://github.com/aiagentpro/awesome-writing-styles/blob/main/BRAND-POLICY.md#official-styles).
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: dropdown
+    id: verification
+    attributes:
+      label: How can we verify you speak for the company?
+      options:
+        - I am a public member of the company's GitHub organisation
+        - I can reply from a company email address
+    validations:
+      required: true
+  - type: input
+    id: org
+    attributes:
+      label: GitHub organisation or company email domain
+      placeholder: "Example: github.com/example-co or example.com"
+    validations:
+      required: true
+  - type: input
+    id: existing
+    attributes:
+      label: Existing inspired style to replace, if any
+      placeholder: "Example: stripe-inspired"
+  - type: textarea
+    id: file
+    attributes:
+      label: Your WRITING.md
+      description: Paste the file, or link to a pull request. It must follow the 9-section format in WRITING.template.md.
+      render: markdown
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I have the right to release this file under CC0 1.0 on behalf of the company.
+          required: true
