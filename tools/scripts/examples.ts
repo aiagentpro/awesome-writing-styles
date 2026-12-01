@@ -1,6 +1,7 @@
 // Writes styles/<slug>/examples.md by running the 6 standard prompts with and without the style.
 // Usage: npm run examples -- <slug> [<slug> ...] | --all | --missing
-// Needs ANTHROPIC_API_KEY. Model and effort come from WRITING_STYLES_MODEL and WRITING_STYLES_EFFORT.
+// Uses ANTHROPIC_API_KEY if set, otherwise the Claude Code CLI with your own sign-in (WRITING_STYLES_PROVIDER).
+// Model and effort come from WRITING_STYLES_MODEL and WRITING_STYLES_EFFORT.
 
 import { writeFileSync } from "node:fs";
 import path from "node:path";

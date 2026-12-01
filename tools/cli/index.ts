@@ -21,7 +21,8 @@ Commands:
   add     Copy a style's WRITING.md into your project and tell CLAUDE.md and AGENTS.md to follow it.
           Shows a diff and asks before writing.
   init    Read up to 20 pages of your own website and write a WRITING.md in your voice.
-          Needs ANTHROPIC_API_KEY. Model: WRITING_STYLES_MODEL (default claude-opus-5-5).
+          Uses ANTHROPIC_API_KEY if set, otherwise your Claude Code sign-in.
+          Model: WRITING_STYLES_MODEL (default claude-opus-5-5).
   check   Flag AI-sounding patterns in a text file, with line numbers. Add --style to also flag
           words on that style's Avoid list. Exits with 1 when it finds something.
 

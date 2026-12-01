@@ -5,7 +5,17 @@ import { describe, it } from "node:test";
 import { loadConfig } from "../lib/config.js";
 import { renderExamples, runExamples } from "../lib/examples.js";
 import { EM_DASH, findDashes } from "../lib/format.js";
-import { createCompleter, MissingKeyError, type CompletionRequest } from "../lib/llm.js";
+import {
+  claudeCodeArgs,
+  ClaudeCodeError,
+  createCompleter,
+  MissingKeyError,
+  modelLabel,
+  parseClaudeCodeOutput,
+  resolveBackend,
+  type CompletionRequest,
+  type Runner,
+} from "../lib/llm.js";
 import { fill, loadPromptTemplate, loadStandardPrompts } from "../lib/prompts.js";
 import { REPO_ROOT } from "./helpers.js";
 
@@ -56,8 +66,52 @@ describe("examples pipeline", () => {
     assert.throws(() => fill("{{nope}}", {}), /No value for \{\{nope\}\}/);
   });
 
-  it("refuses to start without an API key", () => {
-    assert.throws(() => createCompleter(loadConfig({})), MissingKeyError);
+  it("refuses the api backend without an API key", () => {
+    assert.throws(() => createCompleter(loadConfig({ WRITING_STYLES_PROVIDER: "api" })), MissingKeyError);
+  });
+});
+
+describe("claude-code backend", () => {
+  const ok = (result: string) => JSON.stringify({ type: "result", subtype: "success", is_error: false, stop_reason: "end_turn", result });
+
+  it("auto uses the API with a key and Claude Code without one", () => {
+    assert.equal(resolveBackend(loadConfig({})), "claude-code");
+    assert.equal(resolveBackend(loadConfig({ ANTHROPIC_API_KEY: "k" })), "api");
+    assert.equal(resolveBackend(loadConfig({ ANTHROPIC_API_KEY: "k", WRITING_STYLES_PROVIDER: "claude-code" })), "claude-code");
+    assert.equal(modelLabel(loadConfig({})), "claude-opus-5-5 via Claude Code");
+    assert.equal(modelLabel(loadConfig({ ANTHROPIC_API_KEY: "k" })), "claude-opus-5-5");
+  });
+
+  it("runs claude with no tools or settings, the prompt on stdin and the system prompt as an argument", async () => {
+    const calls: { bin: string; args: string[]; input: string; timeoutMs: number }[] = [];
+    const runner: Runner = async (bin, args, input, timeoutMs) => {
+      calls.push({ bin, args, input, timeoutMs });
+      return ok("  Save draft \n");
+    };
+    const complete = createCompleter(loadConfig({ WRITING_STYLES_CLAUDE_BIN: "/opt/claude", WRITING_STYLES_EFFORT: "high" }), runner);
+    assert.equal(await complete({ system: "SYS", prompt: "PROMPT; rm -rf /" }), "Save draft");
+    const [call] = calls;
+    assert.equal(call?.bin, "/opt/claude");
+    assert.equal(call?.input, "PROMPT; rm -rf /");
+    assert.equal(call?.timeoutMs, 600000);
+    const args = call?.args ?? [];
+    assert.equal(args[args.indexOf("--system-prompt") + 1], "SYS");
+    assert.equal(args[args.indexOf("--tools") + 1], "");
+    assert.equal(args[args.indexOf("--effort") + 1], "high");
+    assert.ok(args.includes("--no-session-persistence") && args.includes("--strict-mcp-config"));
+    assert.ok(!args.includes("PROMPT; rm -rf /"), "the prompt never goes into arguments");
+  });
+
+  it("passes an empty system prompt for the no-style run", () => {
+    const args = claudeCodeArgs(loadConfig({}), undefined);
+    assert.equal(args[args.indexOf("--system-prompt") + 1], "");
+  });
+
+  it("reports errors, refusals and bad output", () => {
+    assert.throws(() => parseClaudeCodeOutput("not json"), ClaudeCodeError);
+    assert.throws(() => parseClaudeCodeOutput(JSON.stringify({ subtype: "error_during_execution", is_error: true })), /returned an error/);
+    assert.throws(() => parseClaudeCodeOutput(JSON.stringify({ subtype: "success", stop_reason: "refusal", result: "" })), /declined/);
+    assert.throws(() => parseClaudeCodeOutput(JSON.stringify({ subtype: "success", stop_reason: "max_tokens", result: "x" })), /output limit/);
   });
 });
 
@@ -75,5 +129,6 @@ describe("config", () => {
   it("rejects bad numbers and effort levels", () => {
     assert.throws(() => loadConfig({ WRITING_STYLES_MAX_PAGES: "-1" }), /positive whole number/);
     assert.throws(() => loadConfig({ WRITING_STYLES_EFFORT: "extreme" }), /must be one of/);
+    assert.throws(() => loadConfig({ WRITING_STYLES_PROVIDER: "openai" }), /must be one of/);
   });
 });

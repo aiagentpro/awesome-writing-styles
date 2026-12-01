@@ -12,3 +12,6 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - The `awesome-writing-styles` CLI with `list`, `add`, `init` and `check`.
 - The `writing-style` skill and a Claude Code plugin marketplace entry.
 - Scripts to validate styles, generate examples, check for copied text and build `data/styles.json` and `llms.txt`.
+- Generated before and after examples for all 30 styles.
+- `init` and the examples script run through the Claude Code CLI with your own sign-in when `ANTHROPIC_API_KEY` is not set.
+- A phone-sized launch image built from the generated examples.
