@@ -93,7 +93,7 @@ export async function init(root: string, args: Parsed, io: Io, deps: InitDeps = 
     return 1;
   }
   const config = loadConfig();
-  const complete = deps.complete ?? createCompleter(config); // fails early, before any fetching, if the key is missing
+  const complete = deps.complete ?? createCompleter(config); // fails early, before any fetching, if the api backend has no key
   io.out(`Reading up to ${config.maxPages} pages from ${url}`);
   const site = await readSite(url, {
     maxPages: config.maxPages,
