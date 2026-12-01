@@ -1,0 +1,13 @@
+{
+  "name": "awesome-writing-styles",
+  "version": "1.0.0",
+  "description": "Rewrite any text in a chosen writing style, or in your project's own WRITING.md, so AI writes like a well-written company instead of like AI.",
+  "author": {
+    "name": "awesome-writing-styles contributors",
+    "url": "https://github.com/aiagentpro/awesome-writing-styles"
+  },
+  "homepage": "https://github.com/aiagentpro/awesome-writing-styles#readme",
+  "repository": "https://github.com/aiagentpro/awesome-writing-styles",
+  "license": "CC0-1.0",
+  "keywords": ["writing-style", "ux-writing", "copywriting", "ai-slop", "brand-voice"]
+}
