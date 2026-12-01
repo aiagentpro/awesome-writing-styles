@@ -20,7 +20,7 @@
       "descriptor": "Technical and transparent, explaining why before how, with exact UTC times and causes when things break.",
       "path": "styles/cloudflare-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/cloudflare-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/cloudflare-inspired/examples.md",
       "references": [
         {
           "title": "Cloudflare docs voice and tone",
@@ -46,7 +46,7 @@
       "descriptor": "Helpful, developer-plain docs with exact labels, one action per step and words that translate well.",
       "path": "styles/github-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/github-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/github-inspired/examples.md",
       "references": [
         {
           "title": "GitHub Docs style guide",
@@ -68,7 +68,7 @@
       "descriptor": "Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.",
       "path": "styles/linear-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/linear-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/linear-inspired/examples.md",
       "references": [
         {
           "title": "Linear changelog",
@@ -94,7 +94,7 @@
       "descriptor": "Precise, calm and example-first, with exact objects, amounts and fixes for developers who handle money.",
       "path": "styles/stripe-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/stripe-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/stripe-inspired/examples.md",
       "references": [
         {
           "title": "Stripe API reference",
@@ -120,7 +120,7 @@
       "descriptor": "Friendly step-by-step docs that list prerequisites, show each result and never skip a step.",
       "path": "styles/twilio-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/twilio-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/twilio-inspired/examples.md",
       "references": [
         {
           "title": "Twilio SMS quickstart for Node.js",
@@ -142,7 +142,7 @@
       "descriptor": "Minimal and confident, command first, with numbers in place of adjectives.",
       "path": "styles/vercel-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/vercel-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/vercel-inspired/examples.md",
       "references": [
         {
           "title": "Getting started with Vercel",
@@ -168,7 +168,7 @@
       "descriptor": "Public service plain English with strict formats for dates, forms, errors and start pages, built on user needs.",
       "path": "styles/gov-uk-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/gov-uk-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/gov-uk-inspired/examples.md",
       "references": [
         {
           "title": "GOV.UK A to Z style guide",
@@ -198,7 +198,7 @@
       "descriptor": "Warm, human banking talk that leads with what it means for your money and keeps jokes away from bad news.",
       "path": "styles/monzo-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/monzo-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/monzo-inspired/examples.md",
       "references": [
         {
           "title": "Monzo tone of voice",
@@ -220,7 +220,7 @@
       "descriptor": "Clear, reassuring health writing in everyday words, with urgent help impossible to miss.",
       "path": "styles/nhs-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/nhs-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/nhs-inspired/examples.md",
       "references": [
         {
           "title": "NHS digital service manual, voice and tone",
@@ -246,7 +246,7 @@
       "descriptor": "Transparent money writing that shows the fee, the rate, what arrives and when, for readers in any country.",
       "path": "styles/wise-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/wise-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/wise-inspired/examples.md",
       "references": [
         {
           "title": "Wise pricing",
@@ -268,7 +268,7 @@
       "descriptor": "Playful, encouraging coaching that cheers real progress with numbers and keeps jokes out of errors and money.",
       "path": "styles/duolingo-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/duolingo-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/duolingo-inspired/examples.md",
       "references": [
         {
           "title": "Duolingo Blog",
@@ -294,7 +294,7 @@
       "descriptor": "Calm, kind writing that normalises hard feelings, invites without pressure and keeps health claims honest.",
       "path": "styles/headspace-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/headspace-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/headspace-inspired/examples.md",
       "references": [
         {
           "title": "Headspace home page",
@@ -320,7 +320,7 @@
       "descriptor": "Friendly, plainspoken help for small businesses, with dry humour that stays out of errors and billing.",
       "path": "styles/mailchimp-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/mailchimp-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/mailchimp-inspired/examples.md",
       "references": [
         {
           "title": "Mailchimp Content Style Guide, Voice and tone",
@@ -342,7 +342,7 @@
       "descriptor": "Warm, workplace-casual writing that talks to one teammate at a time and puts clarity before cleverness.",
       "path": "styles/slack-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/slack-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/slack-inspired/examples.md",
       "references": [
         {
           "title": "The voice of the brand, 5 principles (Slack Design)",
@@ -368,7 +368,7 @@
       "descriptor": "Short, cultural lines about the listener, with plain and exact support and billing text.",
       "path": "styles/spotify-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/spotify-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/spotify-inspired/examples.md",
       "references": [
         {
           "title": "Spotify Premium plans",
@@ -394,7 +394,7 @@
       "descriptor": "Welcoming, host-like writing about people and places, with specific reassurance and clear prices.",
       "path": "styles/airbnb-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/airbnb-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/airbnb-inspired/examples.md",
       "references": [
         {
           "title": "Airbnb Help Centre, cancelling a reservation as a guest",
@@ -420,7 +420,7 @@
       "descriptor": "Short, benefit-led copy with quiet confidence, plain interface labels and footnoted claims.",
       "path": "styles/apple-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/apple-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/apple-inspired/examples.md",
       "references": [
         {
           "title": "Human Interface Guidelines, Writing",
@@ -446,7 +446,7 @@
       "descriptor": "Clear, crafted writing that defines each building block plainly and shows it doing real work.",
       "path": "styles/notion-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/notion-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/notion-inspired/examples.md",
       "references": [
         {
           "title": "Notion releases",
@@ -472,7 +472,7 @@
       "descriptor": "Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.",
       "path": "styles/atlassian-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/atlassian-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/atlassian-inspired/examples.md",
       "references": [
         {
           "title": "Atlassian Design System, Voice and tone",
@@ -498,7 +498,7 @@
       "descriptor": "Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.",
       "path": "styles/microsoft-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/microsoft-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/microsoft-inspired/examples.md",
       "references": [
         {
           "title": "Microsoft Writing Style Guide, Brand voice",
@@ -524,7 +524,7 @@
       "descriptor": "Merchant-first, encouraging writing that explains what each task means for the business.",
       "path": "styles/shopify-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/shopify-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/shopify-inspired/examples.md",
       "references": [
         {
           "title": "Shopify app design guidelines, Voice and tone",
@@ -550,7 +550,7 @@
       "descriptor": "Blunt, opinionated and calm, with the point in the first line, flat prices and no corporate cushioning.",
       "path": "styles/37signals-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/37signals-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/37signals-inspired/examples.md",
       "references": [
         {
           "title": "37signals, company principles",
@@ -580,7 +580,7 @@
       "descriptor": "Concise, precise and argued, with claim-led headlines, exact figures and a dry final twist.",
       "path": "styles/economist-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/economist-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/economist-inspired/examples.md",
       "references": [
         {
           "title": "The Economist, leaders (headlines and rubrics feed)",
@@ -606,7 +606,7 @@
       "descriptor": "Plain, values-led writing that backs every claim with a number, admits its own impact and offers repair first.",
       "path": "styles/patagonia-inspired/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/patagonia-inspired/WRITING.md",
-      "examples": null,
+      "examples": "styles/patagonia-inspired/examples.md",
       "references": [
         {
           "title": "Patagonia, ownership letter and questions",
@@ -631,7 +631,7 @@
       "descriptor": "Warm, conversational text for consumer apps and small businesses, kept plain wherever money or errors are involved.",
       "path": "styles/friendly-casual/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/friendly-casual/WRITING.md",
-      "examples": null,
+      "examples": "styles/friendly-casual/examples.md",
       "references": [
         {
           "title": "The impact of tone of voice on users (Nielsen Norman Group)",
@@ -656,7 +656,7 @@
       "descriptor": "Restrained, exact prose for premium goods and services that lets material, craft and price speak.",
       "path": "styles/luxury-understated/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/luxury-understated/WRITING.md",
-      "examples": null,
+      "examples": "styles/luxury-understated/examples.md",
       "references": [
         {
           "title": "The four dimensions of tone of voice (Nielsen Norman Group)",
@@ -681,7 +681,7 @@
       "descriptor": "Everyday words and short sentences that anyone can act on after one read.",
       "path": "styles/plain-english/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/plain-english/WRITING.md",
-      "examples": null,
+      "examples": "styles/plain-english/examples.md",
       "references": [
         {
           "title": "GOV.UK style guide",
@@ -706,7 +706,7 @@
       "descriptor": "Humour for games, learning and social apps, with strict rules on where jokes never go.",
       "path": "styles/playful/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/playful/WRITING.md",
-      "examples": null,
+      "examples": "styles/playful/examples.md",
       "references": [
         {
           "title": "The four dimensions of tone of voice (Nielsen Norman Group)",
@@ -735,7 +735,7 @@
       "descriptor": "Clear, balanced text for finance and health, careful with claims, costs, risks and required disclosures.",
       "path": "styles/regulated-compliant/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/regulated-compliant/WRITING.md",
-      "examples": null,
+      "examples": "styles/regulated-compliant/examples.md",
       "references": [
         {
           "title": "Financial promotions and adverts (FCA)",
@@ -764,7 +764,7 @@
       "descriptor": "Exact names, units, versions and limits for API docs, developer tools and infrastructure.",
       "path": "styles/technical-precise/WRITING.md",
       "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/technical-precise/WRITING.md",
-      "examples": null,
+      "examples": "styles/technical-precise/examples.md",
       "references": [
         {
           "title": "Google developer documentation style guide",
