@@ -1,0 +1,22 @@
+# The 6 standard prompts. Every style's examples.md runs exactly these, so styles can be compared.
+# Changing this file means regenerating every examples.md; bump the version when you do.
+version: 1
+prompts:
+  - id: card-declined
+    title: Card payment declined
+    prompt: Write the error message shown when a card payment is declined
+  - id: empty-dashboard
+    title: Empty dashboard
+    prompt: Write the empty state for a dashboard with no projects yet
+  - id: welcome-email
+    title: Welcome email
+    prompt: Write the welcome email for a new user of a project-management app
+  - id: pricing-headline
+    title: Pricing page headline
+    prompt: Write the headline and subheadline for a pricing page
+  - id: api-docs-intro
+    title: API docs opening
+    prompt: Write the opening paragraph of API docs for creating a customer
+  - id: search-release-note
+    title: Search release note
+    prompt: Write a release note announcing a new search feature

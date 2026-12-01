@@ -1,0 +1,11 @@
+# Prompt framing for tools/scripts/examples.ts. Both runs send the same user message.
+# "before" has no system prompt. "after" gives the model the style file the way a project would.
+user_suffix: |-
+
+  Return only the text itself, with no preamble, notes or alternatives.
+after_system: |-
+  This project has a WRITING.md file. Follow WRITING.md for all user-facing text.
+
+  <WRITING.md>
+  {{writing}}
+  </WRITING.md>
