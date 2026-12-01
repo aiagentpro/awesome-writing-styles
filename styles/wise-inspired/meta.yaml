@@ -1,0 +1,14 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: wise-inspired
+name: Wise-inspired
+kind: inspired
+brand: Wise
+category: Plain Language and Public Service
+descriptor: Transparent money writing that shows the fee, the rate, what arrives and when, for readers in any country.
+references:
+  - title: Wise pricing
+    url: https://wise.com/gb/pricing/
+  - title: Wise blog, what is the mid-market exchange rate
+    url: https://wise.com/gb/blog/mid-market-rate
+reviewed: 2026-12-01
+owner_reviewed: false

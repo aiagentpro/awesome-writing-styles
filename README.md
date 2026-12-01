@@ -7,9 +7,11 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 ## Contents
 
 - [Developer and API](#developer-and-api)
+- [Plain Language and Public Service](#plain-language-and-public-service)
 - [Consumer and Playful](#consumer-and-playful)
 - [Premium and Minimal](#premium-and-minimal)
 - [Enterprise and B2B](#enterprise-and-b2b)
+- [Editorial and Bold](#editorial-and-bold)
 - [Brand-Free Archetypes](#brand-free-archetypes)
 
 ## Developer and API
@@ -20,6 +22,13 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 - [Linear-inspired](styles/linear-inspired/WRITING.md) - Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.
 - [GitHub-inspired](styles/github-inspired/WRITING.md) - Helpful, developer-plain docs with exact labels, one action per step and words that translate well.
 - [Cloudflare-inspired](styles/cloudflare-inspired/WRITING.md) - Technical and transparent, explaining why before how, with exact UTC times and causes when things break.
+
+## Plain Language and Public Service
+
+- [GOV.UK-inspired](styles/gov-uk-inspired/WRITING.md) - Public service plain English with strict formats for dates, forms, errors and start pages, built on user needs.
+- [Monzo-inspired](styles/monzo-inspired/WRITING.md) - Warm, human banking talk that leads with what it means for your money and keeps jokes away from bad news.
+- [Wise-inspired](styles/wise-inspired/WRITING.md) - Transparent money writing that shows the fee, the rate, what arrives and when, for readers in any country.
+- [NHS-inspired](styles/nhs-inspired/WRITING.md) - Clear, reassuring health writing in everyday words, with urgent help impossible to miss.
 
 ## Consumer and Playful
 
@@ -40,6 +49,12 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 - [Atlassian-inspired](styles/atlassian-inspired/WRITING.md) - Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.
 - [Shopify-inspired](styles/shopify-inspired/WRITING.md) - Merchant-first, encouraging writing that explains what each task means for the business.
 - [Microsoft-inspired](styles/microsoft-inspired/WRITING.md) - Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.
+
+## Editorial and Bold
+
+- [Patagonia-inspired](styles/patagonia-inspired/WRITING.md) - Plain, values-led writing that backs every claim with a number, admits its own impact and offers repair first.
+- [37signals-inspired](styles/37signals-inspired/WRITING.md) - Blunt, opinionated and calm, with the point in the first line, flat prices and no corporate cushioning.
+- [Economist-inspired](styles/economist-inspired/WRITING.md) - Concise, precise and argued, with claim-led headlines, exact figures and a dry final twist.
 
 ## Brand-Free Archetypes
 
