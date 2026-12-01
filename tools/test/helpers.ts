@@ -100,7 +100,7 @@ export function validMeta(slug = "acme-inspired", category = "Developer and API"
   ].join("\n");
 }
 
-export function validReadme(entries: string[] = ["- [Acme-inspired](styles/acme-inspired/WRITING.md) - Precise and calm, for tests."]): string {
+export function validReadme(entries: string[] = ["- [Acme-inspired](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/acme-inspired/WRITING.md) - Precise and calm, for tests."]): string {
   return [
     "# Awesome Writing Styles [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
     "",

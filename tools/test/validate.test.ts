@@ -156,22 +156,73 @@ describe("README checks", () => {
   });
 
   it("fails on a malformed entry", () => {
-    const bad = ["- [Acme-inspired](styles/acme-inspired/WRITING.md): Precise and calm, for tests."];
+    const bad = ["- [Acme-inspired](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/acme-inspired/WRITING.md): Precise and calm, for tests."];
     assert.ok(readmeIssues(validReadme(bad)).some((m) => m.includes("Entries must be")));
   });
 
   it("fails on lowercase or unpunctuated descriptions", () => {
-    const bad = ["- [Acme-inspired](styles/acme-inspired/WRITING.md) - precise and calm, for tests"];
+    const bad = ["- [Acme-inspired](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/acme-inspired/WRITING.md) - precise and calm, for tests"];
     assert.ok(readmeIssues(validReadme(bad)).some((m) => m.includes("capital letter and end with a full stop")));
   });
 
   it("fails when the description drifts from meta.yaml", () => {
-    const bad = ["- [Acme-inspired](styles/acme-inspired/WRITING.md) - Something else."];
+    const bad = ["- [Acme-inspired](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/acme-inspired/WRITING.md) - Something else."];
     assert.ok(readmeIssues(validReadme(bad)).some((m) => m.includes("should match meta.yaml")));
   });
 
-  it("fails on CI badges, licence sections and a missing Contents", () => {
-    assert.ok(readmeIssues(validReadme().replace("> Drop-in", "[![CI](https://img.shields.io/x.svg)](x)\n\n> Drop-in")).some((m) => m.includes("Only the Awesome badge")));
+  it("fails on a relative style link, which awesome-lint rejects", () => {
+    const bad = ["- [Acme-inspired](styles/acme-inspired/WRITING.md) - Precise and calm, for tests."];
+    assert.ok(readmeIssues(validReadme(bad)).some((m) => m.includes("Entries must be")));
+  });
+
+  it("accepts discovery badges in the header", () => {
+    const badges = "[![npm](https://img.shields.io/npm/v/awesome-writing-styles)](https://www.npmjs.com/package/awesome-writing-styles) [![Stars](https://img.shields.io/github/stars/aiagentpro/awesome-writing-styles)](https://github.com/aiagentpro/awesome-writing-styles)";
+    assert.deepEqual(readmeIssues(validReadme().replace("## Contents", `${badges}\n\n## Contents`)), []);
+  });
+
+  it("fails when the styles badge count drifts", () => {
+    const badge = (n: number) => `[![Styles](https://img.shields.io/badge/styles-${n}-2ea44f)](data/styles.json)`;
+    assert.deepEqual(readmeIssues(validReadme().replace("## Contents", `${badge(1)}\n\n## Contents`)), []);
+    assert.ok(readmeIssues(validReadme().replace("## Contents", `${badge(30)}\n\n## Contents`)).some((m) => m.includes("styles badge says 30")));
+  });
+
+  it("fails on CI badges anywhere and on badges below Contents", () => {
+    const ci = "[![validate](https://github.com/aiagentpro/awesome-writing-styles/actions/workflows/validate.yml/badge.svg)](x)";
+    assert.ok(readmeIssues(validReadme().replace("## Contents", `${ci}\n\n## Contents`)).some((m) => m.includes("No CI or build badges")));
+    const travis = "[![Build Status](https://travis-ci.org/x/y.svg)](x)";
+    assert.ok(readmeIssues(validReadme().replace("## Contents", `${travis}\n\n## Contents`)).some((m) => m.includes("No CI or build badges")));
+    const low = "[![npm](https://img.shields.io/npm/v/x)](x)";
+    assert.ok(readmeIssues(validReadme().replace("Contributions are welcome.", `Contributions are welcome.\n\n${low}`)).some((m) => m.includes("belong in the header")));
+  });
+
+  it("accepts guide sections around the list when Contents lists them", () => {
+    const text = validReadme()
+      .replace("- [Developer and API](#developer-and-api)", "- [Quick start](#quick-start)\n- [Developer and API](#developer-and-api)\n- [FAQ](#faq)")
+      .replace("## Developer and API", "## Quick start\n\nRun it.\n\n## Developer and API")
+      .replace("## Contributing", "## FAQ\n\nAnswers.\n\n## Contributing");
+    assert.deepEqual(readmeIssues(text), []);
+  });
+
+  it("fails when a guide section is missing from Contents", () => {
+    const text = validReadme().replace("## Contributing", "## FAQ\n\nAnswers.\n\n## Contributing");
+    assert.ok(readmeIssues(text).some((m) => m.includes("Contents must list every section")));
+  });
+
+  it("fails when a section splits the categories or follows the tail", () => {
+    const styles2 = [
+      { slug: "acme-inspired", name: "Acme-inspired", category: "Developer and API", descriptor: "Precise and calm, for tests." },
+      { slug: "plain", name: "Plain", category: "Brand-Free Archetypes", descriptor: "Plain, for tests." },
+    ] as StyleMeta[];
+    const entry = (slug: string, name: string, d: string) => `- [${name}](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/${slug}/WRITING.md) - ${d}`;
+    const split = validReadme()
+      .replace("- [Developer and API](#developer-and-api)", "- [Developer and API](#developer-and-api)\n- [FAQ](#faq)\n- [Brand-Free Archetypes](#brand-free-archetypes)")
+      .replace("## Contributing", `## FAQ\n\nAnswers.\n\n## Brand-Free Archetypes\n\n${entry("plain", "Plain", "Plain, for tests.")}\n\n## Contributing`);
+    assert.ok(checkReadme(split, styles2).some((i) => i.message.includes("must sit together")));
+    const late = validReadme().replace("Disclaimer.", "Disclaimer.\n\n## FAQ\n\nAnswers.");
+    assert.ok(readmeIssues(late).some((m) => m.includes("The last sections must be")));
+  });
+
+  it("fails on licence sections and a missing Contents", () => {
     assert.ok(readmeIssues(validReadme().replace("## Footnotes", "## License\n\nMIT\n\n## Footnotes")).some((m) => m.includes("No licence section")));
     assert.ok(readmeIssues(validReadme().replace("## Contents", "## Intro")).some((m) => m.includes("first section must be ## Contents")));
   });
