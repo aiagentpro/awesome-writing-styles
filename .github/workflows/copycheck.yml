@@ -1,0 +1,29 @@
+# Flags any run of 12 or more words in a changed style that matches one of its referenced public pages.
+name: copycheck
+
+on:
+  pull_request:
+    paths:
+      - "styles/**"
+
+permissions:
+  contents: read
+
+jobs:
+  copycheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+      - run: npm ci
+        working-directory: tools
+      - name: Compare changed styles with their references
+        run: npm run copycheck -- --changed "origin/${GITHUB_BASE_REF}"
+        working-directory: tools
