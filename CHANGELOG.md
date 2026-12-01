@@ -15,3 +15,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Generated before and after examples for all 30 styles.
 - `init` and the examples script run through the Claude Code CLI with your own sign-in when `ANTHROPIC_API_KEY` is not set.
 - A phone-sized launch image built from the generated examples.
+- README: badges, a before and after example, a quick start, setup for each agent, the CLI and plugin, what each style and the repository contain, and an FAQ.
+
+### Fixed
+
+- README list entries now use full URLs, so `awesome-lint` passes. The validator allows non-CI badges in the header and guide sections around the list, and checks the styles badge count.
