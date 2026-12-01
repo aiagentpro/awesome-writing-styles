@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+tools/dist/
+tools/cli/bundle/
+*.tgz
+
+# Secrets and local agent settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
