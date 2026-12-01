@@ -1,0 +1,17 @@
+# Citation metadata, so GitHub shows "Cite this repository".
+cff-version: 1.2.0
+message: "If you use these writing styles in research, please cite the repository."
+title: "Awesome Writing Styles"
+abstract: "Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI."
+type: dataset
+authors:
+  - name: "awesome-writing-styles contributors"
+repository-code: "https://github.com/aiagentpro/awesome-writing-styles"
+license: CC0-1.0
+version: 1.0.0
+date-released: 2026-12-15
+keywords:
+  - writing-style
+  - ai-writing
+  - ux-writing
+  - claude-code

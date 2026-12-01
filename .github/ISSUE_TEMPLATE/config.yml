@@ -1,0 +1,9 @@
+# Issue chooser settings. Blank issues are off so every report uses a form.
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/aiagentpro/awesome-writing-styles/discussions
+    about: Ask how to use a style or the CLI.
+  - name: Security report
+    url: https://github.com/aiagentpro/awesome-writing-styles/security/advisories/new
+    about: Report a vulnerability privately.
