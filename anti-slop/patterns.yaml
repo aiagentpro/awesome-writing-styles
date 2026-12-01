@@ -1,0 +1,69 @@
+# Machine-checkable anti-slop patterns, used by `awesome-writing-styles check`.
+# Each pattern is a JavaScript regular expression, matched case-insensitively per line.
+# A match is a prompt to look again, not proof of bad writing. Keep messages short and plain.
+version: 1
+patterns:
+  - id: em-or-en-dash
+    rule: rhythm
+    pattern: "[\u2013\u2014]"
+    message: Em or en dash. Use a comma, a full stop or a plain hyphen.
+
+  - id: filler-opener
+    rule: filler
+    pattern: "\\b(great question|in today'?s (fast-paced|digital|modern) world|let'?s dive in|let'?s delve|in the ever-evolving|buckle up)\\b"
+    message: Filler opener. Start with the point.
+
+  - id: filler-closer
+    rule: filler
+    pattern: "\\b(i hope this helps|feel free to reach out|don'?t hesitate to (reach out|contact)|happy (coding|writing)!)"
+    message: Filler closer. End after the last useful sentence.
+
+  - id: staged-contrast
+    rule: staged-contrast
+    pattern: "\\b(it'?s|this is|this isn'?t|it isn'?t) not (just|only|about)\\b|\\bnot just [^.,;]{1,40}, (it'?s|but)\\b|\\bisn'?t (just )?about [^.]{1,40}\\. it'?s about\\b"
+    message: Staged contrast ("not just X, it's Y"). Say what the thing is.
+
+  - id: inflated-word
+    rule: inflated
+    pattern: "\\b(delve[sd]?|delving|leverag(e|es|ed|ing)|seamless(ly)?|robust|unlock(s|ed|ing)?|elevat(e|es|ed|ing)|empower(s|ed|ing)?|game[- ]changer|cutting[- ]edge|supercharg(e|es|ed|ing)|harness(es|ed|ing)?|tapestry|testament to|realm|revolutioni[sz](e|es|ed|ing))\\b"
+    message: Inflated word. Use the plain word.
+
+  - id: journey-metaphor
+    rule: inflated
+    pattern: "\\byour (\\w+ )?journey\\b"
+    message: '"Journey" as a metaphor. Name the actual steps.'
+
+  - id: hype-adjective
+    rule: hype
+    pattern: "\\b(powerful|innovative|world-class|best-in-class|next-generation|state-of-the-art|blazing(ly)? fast)\\b"
+    message: Hype word. Back it with a fact, or remove it.
+
+  - id: over-apology
+    rule: apology
+    pattern: "\\b(we sincerely apologi[sz]e|so sorry|apologi[sz]e for any inconvenience|we deeply regret)\\b"
+    message: Over-apology. Apologise once, plainly, and only if we caused it.
+
+  - id: stacked-hedge
+    rule: hedging
+    pattern: "\\b(may potentially|might possibly|could potentially|it might be worth considering|it'?s worth noting that|it is important to note that)\\b"
+    message: Stacked hedge. Say what is true, or say what is unknown.
+
+  - id: empty-summary
+    rule: summary
+    pattern: "^\\s*(in summary|in conclusion|overall|to sum up|all in all)\\b"
+    message: Empty summary. Cut it unless it saves the reader time.
+
+  - id: exclamation-run
+    rule: formatting
+    pattern: "!{2,}"
+    message: Repeated exclamation marks.
+
+  - id: oops
+    rule: filler
+    pattern: "\\b(oops|uh-oh|whoops)\\b"
+    message: Cute error opener. Say what happened and what to do.
+
+  - id: emoji-bullet
+    rule: formatting
+    pattern: "^\\s*([-*]\\s*)?[\\u{1F300}-\\u{1FAFF}\\u{2600}-\\u{27BF}]"
+    message: Emoji as a bullet. Start the line with the key word.
