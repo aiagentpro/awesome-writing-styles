@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: notion-inspired
+name: Notion-inspired
+kind: inspired
+brand: Notion
+category: Premium and Minimal
+descriptor: Clear, crafted writing that defines each building block plainly and shows it doing real work.
+references:
+  - title: Notion releases
+    url: https://www.notion.com/releases
+  - title: Notion Help Center, Intro to databases
+    url: https://www.notion.com/help/intro-to-databases
+  - title: Notion home page
+    url: https://www.notion.com/
+reviewed: 2026-12-01
+owner_reviewed: false

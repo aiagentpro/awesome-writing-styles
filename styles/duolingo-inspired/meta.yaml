@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: duolingo-inspired
+name: Duolingo-inspired
+kind: inspired
+brand: Duolingo
+category: Consumer and Playful
+descriptor: Playful, encouraging coaching that cheers real progress with numbers and keeps jokes out of errors and money.
+references:
+  - title: Duolingo Blog
+    url: https://blog.duolingo.com/
+  - title: How Duolingo tests copy across languages
+    url: https://blog.duolingo.com/copy-testing-experiments
+  - title: How the Duolingo streak builds habit
+    url: https://blog.duolingo.com/how-duolingo-streak-builds-habit/
+reviewed: 2026-12-01
+owner_reviewed: false

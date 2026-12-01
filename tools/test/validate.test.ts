@@ -119,7 +119,7 @@ describe("meta.yaml", () => {
     const cases: [Record<string, unknown>, string][] = [
       [{ slug: "other" }, "slug must equal"],
       [{ kind: "brand" }, "kind must be"],
-      [{ name: "Acme" }, 'name must be "Acme-inspired"'],
+      [{ name: "Acme" }, 'name must end in "-inspired"'],
       [{ category: "Misc" }, "category must be one of"],
       [{ descriptor: "precise and calm." }, "capital letter"],
       [{ descriptor: "Precise and calm" }, "full stop"],

@@ -1,0 +1,18 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: 37signals-inspired
+name: 37signals-inspired
+kind: inspired
+brand: 37signals
+category: Editorial and Bold
+descriptor: Blunt, opinionated and calm, with the point in the first line, flat prices and no corporate cushioning.
+references:
+  - title: 37signals, company principles
+    url: https://37signals.com/
+  - title: Basecamp pricing
+    url: https://basecamp.com/pricing
+  - title: Getting Real
+    url: https://basecamp.com/gettingreal
+  - title: HEY
+    url: https://www.hey.com/
+reviewed: 2026-12-01
+owner_reviewed: false

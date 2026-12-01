@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: atlassian-inspired
+name: Atlassian-inspired
+kind: inspired
+brand: Atlassian
+category: Enterprise and B2B
+descriptor: Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.
+references:
+  - title: Atlassian Design System, Voice and tone
+    url: https://atlassian.design/foundations/content/voice-tone
+  - title: Atlassian Design System, Style, grammar and punctuation
+    url: https://atlassian.design/foundations/content/language-and-grammar
+  - title: Jira product page
+    url: https://www.atlassian.com/software/jira
+reviewed: 2026-12-01
+owner_reviewed: false

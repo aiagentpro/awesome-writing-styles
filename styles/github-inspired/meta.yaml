@@ -1,0 +1,14 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: github-inspired
+name: GitHub-inspired
+kind: inspired
+brand: GitHub
+category: Developer and API
+descriptor: Helpful, developer-plain docs with exact labels, one action per step and words that translate well.
+references:
+  - title: GitHub Docs style guide
+    url: https://docs.github.com/en/contributing/style-guide-and-content-model/style-guide
+  - title: Creating a pull request (GitHub Docs)
+    url: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
+reviewed: 2026-12-01
+owner_reviewed: false

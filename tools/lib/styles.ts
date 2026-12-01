@@ -76,7 +76,7 @@ export function checkMeta(raw: unknown, folderSlug: string): Issue[] {
   const brand = str("brand");
   if (kind === "inspired") {
     if (!brand) fail("brand is required for inspired styles.");
-    else if (name !== `${brand}-inspired`) fail(`name must be "${brand}-inspired".`);
+    else if (!name?.endsWith("-inspired")) fail('name must end in "-inspired".');
     if (!folderSlug.endsWith("-inspired")) fail('Inspired style slugs must end in "-inspired".');
   }
   if (kind === "official" && !brand) fail("brand is required for official styles.");

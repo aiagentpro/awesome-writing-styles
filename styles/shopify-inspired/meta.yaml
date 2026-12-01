@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: shopify-inspired
+name: Shopify-inspired
+kind: inspired
+brand: Shopify
+category: Enterprise and B2B
+descriptor: Merchant-first, encouraging writing that explains what each task means for the business.
+references:
+  - title: Shopify app design guidelines, Voice and tone
+    url: https://shopify.dev/docs/apps/design/content/voice-and-tone
+  - title: Shopify app design guidelines, Grammar and mechanics
+    url: https://shopify.dev/docs/apps/design/content/grammar-and-mechanics
+  - title: Shopify home page
+    url: https://www.shopify.com/
+reviewed: 2026-12-01
+owner_reviewed: false

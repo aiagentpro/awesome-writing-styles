@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: economist-inspired
+name: Economist-inspired
+kind: inspired
+brand: The Economist
+category: Editorial and Bold
+descriptor: Concise, precise and argued, with claim-led headlines, exact figures and a dry final twist.
+references:
+  - title: The Economist, leaders (headlines and rubrics feed)
+    url: https://www.economist.com/leaders/rss.xml
+  - title: The Economist, finance and economics (headlines and rubrics feed)
+    url: https://www.economist.com/finance-and-economics/rss.xml
+  - title: The Economist, science and technology (headlines and rubrics feed)
+    url: https://www.economist.com/science-and-technology/rss.xml
+reviewed: 2026-12-01
+owner_reviewed: false
