@@ -8,6 +8,8 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 
 - [Developer and API](#developer-and-api)
 - [Consumer and Playful](#consumer-and-playful)
+- [Premium and Minimal](#premium-and-minimal)
+- [Enterprise and B2B](#enterprise-and-b2b)
 - [Brand-Free Archetypes](#brand-free-archetypes)
 
 ## Developer and API
@@ -26,6 +28,18 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 - [Slack-inspired](styles/slack-inspired/WRITING.md) - Warm, workplace-casual writing that talks to one teammate at a time and puts clarity before cleverness.
 - [Spotify-inspired](styles/spotify-inspired/WRITING.md) - Short, cultural lines about the listener, with plain and exact support and billing text.
 - [Headspace-inspired](styles/headspace-inspired/WRITING.md) - Calm, kind writing that normalises hard feelings, invites without pressure and keeps health claims honest.
+
+## Premium and Minimal
+
+- [Apple-inspired](styles/apple-inspired/WRITING.md) - Short, benefit-led copy with quiet confidence, plain interface labels and footnoted claims.
+- [Airbnb-inspired](styles/airbnb-inspired/WRITING.md) - Welcoming, host-like writing about people and places, with specific reassurance and clear prices.
+- [Notion-inspired](styles/notion-inspired/WRITING.md) - Clear, crafted writing that defines each building block plainly and shows it doing real work.
+
+## Enterprise and B2B
+
+- [Atlassian-inspired](styles/atlassian-inspired/WRITING.md) - Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.
+- [Shopify-inspired](styles/shopify-inspired/WRITING.md) - Merchant-first, encouraging writing that explains what each task means for the business.
+- [Microsoft-inspired](styles/microsoft-inspired/WRITING.md) - Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.
 
 ## Brand-Free Archetypes
 
