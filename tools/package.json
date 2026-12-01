@@ -1,0 +1,59 @@
+{
+  "name": "awesome-writing-styles",
+  "version": "1.0.0",
+  "description": "Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "awesome-writing-styles": "dist/cli/index.js"
+  },
+  "files": [
+    "dist/",
+    "content/",
+    "prompts/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aiagentpro/awesome-writing-styles.git",
+    "directory": "tools"
+  },
+  "homepage": "https://github.com/aiagentpro/awesome-writing-styles#readme",
+  "bugs": "https://github.com/aiagentpro/awesome-writing-styles/issues",
+  "keywords": [
+    "writing-style",
+    "ai-writing",
+    "ux-writing",
+    "claude-code",
+    "codex",
+    "cursor",
+    "agents"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "tsx --test test/*.test.ts",
+    "validate": "tsx scripts/validate.ts",
+    "build-data": "tsx scripts/build.ts",
+    "check-data": "tsx scripts/build.ts --check",
+    "sync-baseline": "tsx scripts/sync-baseline.ts",
+    "examples": "tsx scripts/examples.ts",
+    "copycheck": "tsx scripts/copycheck.ts",
+    "bundle": "tsx scripts/bundle.ts",
+    "prepack": "npm run build && npm run bundle",
+    "ci": "npm run typecheck && npm test && npm run validate && npm run check-data"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
