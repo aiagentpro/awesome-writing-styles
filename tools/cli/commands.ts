@@ -12,7 +12,8 @@ import { readSite, type Fetcher } from "../lib/site.js";
 import { CATEGORIES, listStyleSlugs, loadAllStyles, loadStyle } from "../lib/styles.js";
 import type { Io, Parsed } from "./args.js";
 
-export const SHARE_URL = "https://github.com/aiagentpro/awesome-writing-styles/discussions";
+export { SHARE_URL } from "../lib/project.js";
+import { SHARE_URL } from "../lib/project.js";
 
 export function list(root: string, io: Io): number {
   const styles = loadAllStyles(root);

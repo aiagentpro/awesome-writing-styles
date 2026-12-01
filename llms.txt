@@ -1,0 +1,23 @@
+# Awesome Writing Styles
+
+> Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI. Make AI write like Stripe, Apple or GOV.UK, not like AI.
+
+Each style is one WRITING.md file with the same 9 sections: voice, tone by situation, vocabulary, sentences and rhythm, formatting, surface guides, do and don't, anti-slop rules, and an agent guide with a self-check. To use one, put it in the project root and add "Follow WRITING.md for all user-facing text" to CLAUDE.md or AGENTS.md, or run `npx awesome-writing-styles add <slug>`.
+
+Styles named "-inspired" describe publicly observable writing patterns and are not affiliated with or endorsed by the companies they name.
+
+## Brand-Free Archetypes
+
+- [Plain English](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/plain-english/WRITING.md): Everyday words and short sentences that anyone can act on after one read.
+
+## Docs
+
+- [README](https://github.com/aiagentpro/awesome-writing-styles#readme): The list, with how to use a style.
+- [WRITING.md template](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/WRITING.template.md): The 9-section format with guidance for each section.
+- [Anti-slop baseline](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/anti-slop/BASELINE.md): Patterns every style bans, with examples.
+- [Contribution guidelines](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/contributing.md): How to add or improve a style.
+
+## Optional
+
+- [styles.json](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json): Every style as structured data.
+- [Standard prompts](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/prompts/standard-prompts.yaml): The 6 prompts used for every style's before and after examples.
