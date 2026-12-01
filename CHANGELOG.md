@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the CLI follows [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - Unreleased
+
+### Added
+
+- 30 styles: 24 inspired by well-written companies and 6 brand-free archetypes, each in the same 9-section `WRITING.md` format.
+- The shared anti-slop baseline, its public sources and machine-checkable patterns.
+- `WRITING.template.md` for contributors.
+- The `awesome-writing-styles` CLI with `list`, `add`, `init` and `check`.
+- The `writing-style` skill and a Claude Code plugin marketplace entry.
+- Scripts to validate styles, generate examples, check for copied text and build `data/styles.json` and `llms.txt`.

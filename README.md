@@ -4,6 +4,8 @@
 
 Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all user-facing text" to `CLAUDE.md` or `AGENTS.md`. Claude Code, Codex and Cursor then write every button, error message, email, doc and landing page in that style.
 
+Every style has the same 9 sections, bans the same [AI writing patterns](anti-slop/BASELINE.md), and comes with before and after examples for the same 6 prompts. Run `npx awesome-writing-styles add stripe-inspired` to install one with a diff first, or `npx awesome-writing-styles init https://your-site.com` to write one from your own website. In Claude Code, `/plugin marketplace add aiagentpro/awesome-writing-styles` installs the `writing-style` skill, which rewrites any text in a chosen style.
+
 ## Contents
 
 - [Developer and API](#developer-and-api)
