@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: vercel-inspired
+name: Vercel-inspired
+kind: inspired
+brand: Vercel
+category: Developer and API
+descriptor: Minimal and confident, command first, with numbers in place of adjectives.
+references:
+  - title: Getting started with Vercel
+    url: https://vercel.com/docs/getting-started-with-vercel
+  - title: Vercel changelog
+    url: https://vercel.com/changelog
+  - title: Vercel homepage
+    url: https://vercel.com/
+reviewed: 2026-12-01
+owner_reviewed: false

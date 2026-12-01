@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: linear-inspired
+name: Linear-inspired
+kind: inspired
+brand: Linear
+category: Developer and API
+descriptor: Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.
+references:
+  - title: Linear changelog
+    url: https://linear.app/changelog
+  - title: Linear Method
+    url: https://linear.app/method
+  - title: Creating issues (Linear docs)
+    url: https://linear.app/docs/creating-issues
+reviewed: 2026-12-01
+owner_reviewed: false

@@ -6,8 +6,18 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 
 ## Contents
 
+- [Developer and API](#developer-and-api)
 - [Consumer and Playful](#consumer-and-playful)
 - [Brand-Free Archetypes](#brand-free-archetypes)
+
+## Developer and API
+
+- [Stripe-inspired](styles/stripe-inspired/WRITING.md) - Precise, calm and example-first, with exact objects, amounts and fixes for developers who handle money.
+- [Twilio-inspired](styles/twilio-inspired/WRITING.md) - Friendly step-by-step docs that list prerequisites, show each result and never skip a step.
+- [Vercel-inspired](styles/vercel-inspired/WRITING.md) - Minimal and confident, command first, with numbers in place of adjectives.
+- [Linear-inspired](styles/linear-inspired/WRITING.md) - Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.
+- [GitHub-inspired](styles/github-inspired/WRITING.md) - Helpful, developer-plain docs with exact labels, one action per step and words that translate well.
+- [Cloudflare-inspired](styles/cloudflare-inspired/WRITING.md) - Technical and transparent, explaining why before how, with exact UTC times and causes when things break.
 
 ## Consumer and Playful
 
