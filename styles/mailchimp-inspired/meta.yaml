@@ -1,0 +1,14 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: mailchimp-inspired
+name: Mailchimp-inspired
+kind: inspired
+brand: Mailchimp
+category: Consumer and Playful
+descriptor: Friendly, plainspoken help for small businesses, with dry humour that stays out of errors and billing.
+references:
+  - title: Mailchimp Content Style Guide, Voice and tone
+    url: https://styleguide.mailchimp.com/voice-and-tone/
+  - title: Mailchimp Content Style Guide, Grammar and mechanics
+    url: https://styleguide.mailchimp.com/grammar-and-mechanics/
+reviewed: 2026-12-01
+owner_reviewed: false
