@@ -6,6 +6,12 @@ Copy one `WRITING.md` into your project root and add "Follow WRITING.md for all 
 
 ## Contents
 
+- [Brand-Free Archetypes](#brand-free-archetypes)
+
+## Brand-Free Archetypes
+
+- [Plain English](styles/plain-english/WRITING.md) - Everyday words and short sentences that anyone can act on after one read.
+
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](contributing.md) first.
