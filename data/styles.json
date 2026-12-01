@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "source": "https://github.com/aiagentpro/awesome-writing-styles",
+  "categories": [
+    "Brand-Free Archetypes"
+  ],
+  "styles": [
+    {
+      "slug": "plain-english",
+      "name": "Plain English",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Everyday words and short sentences that anyone can act on after one read.",
+      "path": "styles/plain-english/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/plain-english/WRITING.md",
+      "examples": null,
+      "references": [
+        {
+          "title": "GOV.UK style guide",
+          "url": "https://www.gov.uk/guidance/style-guide"
+        },
+        {
+          "title": "Plain language guide (digital.gov)",
+          "url": "https://digital.gov/guides/plain-language"
+        },
+        {
+          "title": "Writing for GOV.UK",
+          "url": "https://www.gov.uk/guidance/content-design/writing-for-gov-uk"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    }
+  ]
+}
