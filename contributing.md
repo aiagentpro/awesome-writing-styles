@@ -43,6 +43,8 @@ npm test                  # tool tests
 
 `npm run ci` runs everything that CI runs.
 
+Maintainers release the CLI as described in [docs/RELEASING.md](docs/RELEASING.md).
+
 ## Commits and pull requests
 
 - Use [Conventional Commits](https://www.conventionalcommits.org/), for example `feat: add monzo-inspired style` or `fix: correct date format in gov-uk-inspired`.
