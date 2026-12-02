@@ -135,3 +135,47 @@ ${drawn.join("\n")}
 </svg>
 `;
 }
+
+/** Smallest font in the social preview. Shown 600 px wide in a link card, 24 px becomes about 11 px. */
+export const SOCIAL_MIN_FONT_PX = 24;
+
+/** The 1280 by 640 social preview for GitHub and link cards: generic AI next to 3 styles, side by side. */
+export function renderSocialSvg(opts: { tagline: string; prompt: string; generic: string; styles: { name: string; text: string }[] }): string {
+  const W = 1280;
+  const H = 640;
+  const pad = 40;
+  const gap = 18;
+  const body = SOCIAL_MIN_FONT_PX;
+  const lineH = 31;
+  const titleY = 72;
+  const promptY = 116;
+  const top = 146;
+  const cards = [{ name: "Generic AI", text: opts.generic, highlight: true }, ...opts.styles.slice(0, 3).map((s) => ({ ...s, highlight: false }))];
+  const cardW = (W - 2 * pad - (cards.length - 1) * gap) / cards.length;
+  const cardH = H - top - pad;
+  const width = Math.floor((cardW - 40) / (body * 0.52));
+  const maxLines = Math.floor((cardH - 64 - 16) / lineH);
+
+  const drawn = cards.map((c, i) => {
+    const x = pad + i * (cardW + gap);
+    const lines = truncate(textLines(c.text).flatMap((l) => wrap(l, width, 99)), width, maxLines);
+    const tspans = lines.map((l, j) => `<tspan x="${x + 20}" dy="${j === 0 ? 0 : lineH}">${escapeXml(l)}</tspan>`).join("");
+    return [
+      `<rect x="${x}" y="${top}" width="${cardW}" height="${cardH}" rx="14" fill="${c.highlight ? "#fff4f2" : "#ffffff"}" stroke="${c.highlight ? "#d4523c" : "#d0d4da"}" stroke-width="3"/>`,
+      `<text x="${x + 20}" y="${top + 42}" font-size="26" font-weight="700" fill="${c.highlight ? "#b42318" : "#111827"}">${escapeXml(c.name)}</text>`,
+      `<text x="${x + 20}" y="${top + 42 + lineH + 6}" font-size="${body}" fill="#1f2937">${tspans}</text>`,
+    ].join("\n");
+  });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
+<title id="t">${escapeXml(opts.tagline)}</title>
+<desc id="d">The same prompt, "${escapeXml(opts.prompt)}", answered by a model with no style file and with ${cards.length - 1} writing styles.</desc>
+<rect width="${W}" height="${H}" fill="#f3f4f6"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<text x="${pad}" y="${titleY}" font-size="46" font-weight="800" fill="#111827">${escapeXml(opts.tagline)}</text>
+<text x="${pad}" y="${promptY}" font-size="${body}" fill="#4b5563">${escapeXml(`Prompt: ${opts.prompt}`)}</text>
+${drawn.join("\n")}
+</g>
+</svg>
+`;
+}

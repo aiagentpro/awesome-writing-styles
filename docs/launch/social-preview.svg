@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+<title id="t">Make AI write like Stripe, Apple or GOV.UK, not like AI.</title>
+<desc id="d">The same prompt, "Write the error message shown when a card payment is declined", answered by a model with no style file and with 3 writing styles.</desc>
+<rect width="1280" height="640" fill="#f3f4f6"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<text x="40" y="72" font-size="46" font-weight="800" fill="#111827">Make AI write like Stripe, Apple or GOV.UK, not like AI.</text>
+<text x="40" y="116" font-size="24" fill="#4b5563">Prompt: Write the error message shown when a card payment is declined</text>
+<rect x="40" y="146" width="286.5" height="454" rx="14" fill="#fff4f2" stroke="#d4523c" stroke-width="3"/>
+<text x="60" y="188" font-size="26" font-weight="700" fill="#b42318">Generic AI</text>
+<text x="60" y="225" font-size="24" fill="#1f2937"><tspan x="60" dy="0">Your payment was</tspan><tspan x="60" dy="31">declined. Please</tspan><tspan x="60" dy="31">check your card</tspan><tspan x="60" dy="31">details or try a</tspan><tspan x="60" dy="31">different payment</tspan><tspan x="60" dy="31">method.</tspan></text>
+<rect x="344.5" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
+<text x="364.5" y="188" font-size="26" font-weight="700" fill="#111827">Stripe-inspired</text>
+<text x="364.5" y="225" font-size="24" fill="#1f2937"><tspan x="364.5" dy="0">The card was</tspan><tspan x="364.5" dy="31">declined</tspan><tspan x="364.5" dy="31">(card_declined).</tspan><tspan x="364.5" dy="31">Ask your customer</tspan><tspan x="364.5" dy="31">to use another card</tspan><tspan x="364.5" dy="31">or contact their</tspan><tspan x="364.5" dy="31">card issuer.</tspan></text>
+<rect x="649" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
+<text x="669" y="188" font-size="26" font-weight="700" fill="#111827">Apple-inspired</text>
+<text x="669" y="225" font-size="24" fill="#1f2937"><tspan x="669" dy="0">Payment Declined</tspan><tspan x="669" dy="31">Your card was</tspan><tspan x="669" dy="31">declined. Check</tspan><tspan x="669" dy="31">your card details</tspan><tspan x="669" dy="31">or use a different</tspan><tspan x="669" dy="31">payment method.</tspan></text>
+<rect x="953.5" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
+<text x="973.5" y="188" font-size="26" font-weight="700" fill="#111827">GOV.UK-inspired</text>
+<text x="973.5" y="225" font-size="24" fill="#1f2937"><tspan x="973.5" dy="0">Your payment has</tspan><tspan x="973.5" dy="31">been declined</tspan><tspan x="973.5" dy="31">We have not taken</tspan><tspan x="973.5" dy="31">any money from your</tspan><tspan x="973.5" dy="31">card.</tspan><tspan x="973.5" dy="31">You can:</tspan><tspan x="973.5" dy="31">• check your card</tspan><tspan x="973.5" dy="31">details and try</tspan><tspan x="973.5" dy="31">again</tspan><tspan x="973.5" dy="31">• use a different</tspan><tspan x="973.5" dy="31">card</tspan><tspan x="973.5" dy="31">• contact your b...</tspan></text>
+</g>
+</svg>
