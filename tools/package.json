@@ -46,7 +46,8 @@
     "launch-image": "tsx scripts/launch-image.ts",
     "bundle": "tsx scripts/bundle.ts",
     "prepack": "npm run build && npm run bundle",
-    "ci": "npm run typecheck && npm test && npm run validate && npm run check-data"
+    "ci": "npm run typecheck && npm test && npm run validate && npm run check-data",
+    "bump": "node scripts/bump-version.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",

@@ -1,19 +1,61 @@
-# On a version tag: run every check, confirm the versions match, and publish the CLI to npm.
-# Publishing uses npm trusted publishing (OIDC): no npm token is stored anywhere. npm trusts this
-# workflow file in the protected environment npm-publish; tools/scripts/npm-trust.sh sets that up
-# once. Every version published here carries provenance.
-# If that version is already on npm (for example 1.0.0, published by hand), publishing is skipped.
+# Releases the CLI with no manual steps. When main carries a version that has no vX.Y.Z tag yet
+# (after a version bump is merged), this workflow runs every check, publishes to npm, then creates
+# the tag and the GitHub Release. Pushing a vX.Y.Z tag by hand, or Run workflow, does the same.
+#
+# npm publishing uses trusted publishing (OIDC): no npm token is stored anywhere. npm trusts this
+# workflow file in the protected environment npm-publish (main and v* tags only);
+# tools/scripts/npm-trust.sh set that up once. Every version published here carries provenance.
+# A version already on npm (for example 1.0.0, published by hand) is not published again, but
+# still gets its tag and GitHub Release.
 name: release
 
 on:
   push:
+    branches: [main]
     tags: ["v*.*.*"]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: release
+  cancel-in-progress: false
+
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.plan.outputs.tag }}
+      release: ${{ steps.plan.outputs.release }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Find the version and whether it is released
+        id: plan
+        env:
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(node -p "require('./tools/package.json').version")
+          TAG="v$VERSION"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if [ "$REF_TYPE" = tag ]; then
+            # A pushed tag must name the version in the files; check-version fails it otherwise.
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          elif gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::notice::$TAG is already released. Bump the version to release again."
+            echo "release=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::$TAG is not released yet. Releasing it."
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          fi
+
   publish:
+    needs: plan
+    if: needs.plan.outputs.release == 'true'
     runs-on: ubuntu-latest
     # The npm trusted publisher is bound to this environment name. Keep them in step.
     environment: npm-publish
@@ -40,7 +82,7 @@ jobs:
         working-directory: tools
       - name: Tag matches package, plugin and marketplace versions
         env:
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.ref_type == 'tag' && github.ref_name || needs.plan.outputs.tag }}
         run: node tools/scripts/check-version.mjs "$TAG"
       - name: Check whether this version is already on npm
         id: published
@@ -75,3 +117,32 @@ jobs:
           done
           echo "$NAME@$VERSION is not visible on npm" >&2
           exit 1
+
+  github-release:
+    needs: [plan, publish]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # create the tag and the GitHub Release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Release notes from the CHANGELOG section
+        env:
+          TAG: ${{ needs.plan.outputs.tag }}
+        run: node tools/scripts/release-notes.mjs "$TAG" > "$RUNNER_TEMP/notes.md"
+      - name: Create the tag and the GitHub Release
+        env:
+          TAG: ${{ needs.plan.outputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "$TAG is already released."
+            exit 0
+          fi
+          PRERELEASE=""
+          case "$TAG" in *-*) PRERELEASE="--prerelease" ;; esac
+          # Creates the tag at this commit when it does not exist. A tag made with the workflow
+          # token starts no new workflow run, so this does not release twice.
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "$TAG" --notes-file "$RUNNER_TEMP/notes.md" $PRERELEASE
