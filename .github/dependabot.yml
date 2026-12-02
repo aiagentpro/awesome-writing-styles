@@ -9,3 +9,7 @@ updates:
     directory: /tools
     schedule:
       interval: weekly
+    ignore:
+      # @types/node must match the oldest supported Node version (engines: >=20), so skip major updates.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
