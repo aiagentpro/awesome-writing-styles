@@ -1,4 +1,5 @@
 # On a version tag: run every check, confirm the versions match, and publish the CLI to npm with provenance.
+# If that version is already on npm (for example 1.0.0, published by hand), the publish step is skipped.
 name: release
 
 on:
@@ -33,7 +34,20 @@ jobs:
         env:
           TAG: ${{ github.ref_name }}
         run: node tools/scripts/check-version.mjs "$TAG"
+      - name: Check whether this version is already on npm
+        id: published
+        working-directory: tools
+        run: |
+          NAME=$(node -p "require('./package.json').name")
+          VERSION=$(node -p "require('./package.json').version")
+          if FOUND=$(npm view "$NAME@$VERSION" version 2>/dev/null) && [ "$FOUND" = "$VERSION" ]; then
+            echo "::notice::$NAME@$VERSION is already on npm. Skipping publish."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Publish
+        if: steps.published.outputs.exists != 'true'
         run: npm publish --provenance --access public
         working-directory: tools
         env:
