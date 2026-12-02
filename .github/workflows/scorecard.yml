@@ -1,4 +1,5 @@
 # OpenSSF Scorecard: weekly supply-chain security checks, published to the Security tab.
+# Scorecard only publishes results for public repositories, so the job is skipped while the repo is private.
 name: scorecard
 
 on:
@@ -11,8 +12,11 @@ permissions: read-all
 
 jobs:
   analysis:
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     permissions:
+      contents: read
+      actions: read
       security-events: write
       id-token: write
     steps:
