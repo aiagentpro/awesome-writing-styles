@@ -1,16 +1,18 @@
-// Writes docs/launch/error-message-grid.svg from generated examples (prompt 1, the declined card).
+// Writes docs/launch/error-message-grid.svg (phone-sized launch image) and docs/launch/social-preview.svg
+// (1280 by 640, for GitHub's social preview) from generated examples (prompt 1, the declined card).
 // Usage: npm run launch-image -- [slug slug ...]   (default: the 6 styles below)
 // Fails if any chosen style has no examples.md yet, so the image never shows invented text.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { readExample, renderLaunchSvg } from "../lib/launch.js";
+import { readExample, renderLaunchSvg, renderSocialSvg } from "../lib/launch.js";
 import { findRepoRoot } from "../lib/paths.js";
 import { TAGLINE } from "../lib/project.js";
 import { loadStandardPrompts } from "../lib/prompts.js";
 import { loadStyle } from "../lib/styles.js";
 
-const DEFAULT = ["stripe-inspired", "gov-uk-inspired", "apple-inspired", "mailchimp-inspired", "monzo-inspired", "plain-english"];
+// The social preview shows the first 3, which match the tagline: Stripe, Apple and GOV.UK.
+const DEFAULT = ["stripe-inspired", "apple-inspired", "gov-uk-inspired", "mailchimp-inspired", "monzo-inspired", "plain-english"];
 const root = findRepoRoot();
 const slugs = process.argv.slice(2).length ? process.argv.slice(2) : DEFAULT;
 const prompt = loadStandardPrompts(root).prompts[0]!;
@@ -35,4 +37,6 @@ for (const slug of slugs) {
 const out = path.join(root, "docs", "launch");
 mkdirSync(out, { recursive: true });
 writeFileSync(path.join(out, "error-message-grid.svg"), renderLaunchSvg({ tagline: TAGLINE, prompt: prompt.prompt, generic: generic!, styles }));
-console.log("Wrote docs/launch/error-message-grid.svg");
+const social = renderSocialSvg({ tagline: TAGLINE, prompt: prompt.prompt, generic: generic!, styles: styles.slice(0, 3) });
+writeFileSync(path.join(out, "social-preview.svg"), social);
+console.log("Wrote docs/launch/error-message-grid.svg and docs/launch/social-preview.svg");

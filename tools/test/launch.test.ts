@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { renderExamples } from "../lib/examples.js";
-import { MIN_FONT_PX, readExample, renderLaunchSvg, textLines, wrap } from "../lib/launch.js";
+import { MIN_FONT_PX, readExample, renderLaunchSvg, renderSocialSvg, SOCIAL_MIN_FONT_PX, textLines, wrap } from "../lib/launch.js";
 
 describe("launch image", () => {
   it("reads prompt 1 back out of a generated examples.md", () => {
@@ -42,5 +42,20 @@ describe("launch image", () => {
     assert.match(svg, /<title id="t">T<\/title>/);
     assert.match(svg, /P &lt;x&gt;/);
     assert.match(svg, /G &amp; co/);
+  });
+
+  it("renders a 1280 by 640 social preview that stays readable when shown 600 px wide", () => {
+    const svg = renderSocialSvg({
+      tagline: "Make AI write like X",
+      prompt: "P",
+      generic: "Generic & text",
+      styles: [{ name: "A", text: "a" }, { name: "B", text: "b" }, { name: "C", text: "c" }, { name: "D", text: "d" }],
+    });
+    assert.match(svg, /width="1280" height="640"/);
+    assert.match(svg, /Generic &amp; text/);
+    assert.equal((svg.match(/<rect x=/g) ?? []).length, 4, "generic plus 3 styles");
+    const sizes = Array.from(svg.matchAll(/font-size="(\d+)"/g), (m) => Number(m[1]));
+    assert.ok(Math.min(...sizes) >= SOCIAL_MIN_FONT_PX);
+    assert.ok((SOCIAL_MIN_FONT_PX * 600) / 1280 >= 11);
   });
 });

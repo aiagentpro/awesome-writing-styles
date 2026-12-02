@@ -13,12 +13,12 @@
 <rect x="56" y="460" width="968" height="198" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
 <text x="80" y="504" font-size="34" font-weight="700" fill="#111827">Stripe-inspired</text>
 <text x="80" y="546" font-size="32" fill="#1f2937"><tspan x="80" dy="0">The card was declined (card_declined). Ask your</tspan><tspan x="80" dy="40">customer to use another card or contact their card</tspan><tspan x="80" dy="40">issuer.</tspan></text>
-<rect x="56" y="672" width="968" height="318" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
-<text x="80" y="716" font-size="34" font-weight="700" fill="#111827">GOV.UK-inspired</text>
-<text x="80" y="758" font-size="32" fill="#1f2937"><tspan x="80" dy="0">Your payment has been declined</tspan><tspan x="80" dy="40">We have not taken any money from your card.</tspan><tspan x="80" dy="40">You can:</tspan><tspan x="80" dy="40">• check your card details and try again</tspan><tspan x="80" dy="40">• use a different card</tspan><tspan x="80" dy="40">• contact your bank to find out why the payment was...</tspan></text>
-<rect x="56" y="1004" width="968" height="198" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
-<text x="80" y="1048" font-size="34" font-weight="700" fill="#111827">Apple-inspired</text>
-<text x="80" y="1090" font-size="32" fill="#1f2937"><tspan x="80" dy="0">Payment Declined</tspan><tspan x="80" dy="40">Your card was declined. Check your card details or use</tspan><tspan x="80" dy="40">a different payment method.</tspan></text>
+<rect x="56" y="672" width="968" height="198" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
+<text x="80" y="716" font-size="34" font-weight="700" fill="#111827">Apple-inspired</text>
+<text x="80" y="758" font-size="32" fill="#1f2937"><tspan x="80" dy="0">Payment Declined</tspan><tspan x="80" dy="40">Your card was declined. Check your card details or use</tspan><tspan x="80" dy="40">a different payment method.</tspan></text>
+<rect x="56" y="884" width="968" height="318" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
+<text x="80" y="928" font-size="34" font-weight="700" fill="#111827">GOV.UK-inspired</text>
+<text x="80" y="970" font-size="32" fill="#1f2937"><tspan x="80" dy="0">Your payment has been declined</tspan><tspan x="80" dy="40">We have not taken any money from your card.</tspan><tspan x="80" dy="40">You can:</tspan><tspan x="80" dy="40">• check your card details and try again</tspan><tspan x="80" dy="40">• use a different card</tspan><tspan x="80" dy="40">• contact your bank to find out why the payment was...</tspan></text>
 <rect x="56" y="1216" width="968" height="198" rx="16" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
 <text x="80" y="1260" font-size="34" font-weight="700" fill="#111827">Mailchimp-inspired</text>
 <text x="80" y="1302" font-size="32" fill="#1f2937"><tspan x="80" dy="0">Your bank declined this card, so we couldn't process</tspan><tspan x="80" dy="40">your payment. Check the card details or use a different</tspan><tspan x="80" dy="40">card, then try again.</tspan></text>
