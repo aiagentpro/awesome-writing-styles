@@ -1,5 +1,8 @@
-# On a version tag: run every check, confirm the versions match, and publish the CLI to npm with provenance.
-# If that version is already on npm (for example 1.0.0, published by hand), the publish step is skipped.
+# On a version tag: run every check, confirm the versions match, and publish the CLI to npm.
+# Publishing uses npm trusted publishing (OIDC): no npm token is stored anywhere. npm trusts this
+# workflow file in the protected environment npm-publish; tools/scripts/npm-trust.sh sets that up
+# once. Every version published here carries provenance.
+# If that version is already on npm (for example 1.0.0, published by hand), publishing is skipped.
 name: release
 
 on:
@@ -12,20 +15,25 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    environment: npm
+    # The npm trusted publisher is bound to this environment name. Keep them in step.
+    environment: npm-publish
     permissions:
       contents: read
-      id-token: write
+      id-token: write # npm trusted publishing (OIDC) and provenance
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # No registry URL and no token: npm exchanges the OIDC token itself.
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 20
-          registry-url: https://registry.npmjs.org
+          node-version: 22
           cache: npm
           cache-dependency-path: tools/package-lock.json
+      - name: Upgrade npm for trusted publishing (11.5.1 or later)
+        run: |
+          npm install -g npm@12.2.2
+          npm --version
       - run: npm ci
         working-directory: tools
       - run: npm run ci
@@ -40,15 +48,30 @@ jobs:
         run: |
           NAME=$(node -p "require('./package.json').name")
           VERSION=$(node -p "require('./package.json').version")
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           if FOUND=$(npm view "$NAME@$VERSION" version 2>/dev/null) && [ "$FOUND" = "$VERSION" ]; then
             echo "::notice::$NAME@$VERSION is already on npm. Skipping publish."
             echo "exists=true" >> "$GITHUB_OUTPUT"
           else
             echo "exists=false" >> "$GITHUB_OUTPUT"
           fi
-      - name: Publish
+      - name: Publish with provenance
         if: steps.published.outputs.exists != 'true'
-        run: npm publish --provenance --access public
         working-directory: tools
+        run: npm publish --provenance --access public
+      - name: Check the published version
+        if: steps.published.outputs.exists != 'true'
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NAME: ${{ steps.published.outputs.name }}
+          VERSION: ${{ steps.published.outputs.version }}
+        run: |
+          for _ in $(seq 1 20); do
+            if [ "$(npm view "$NAME@$VERSION" version 2>/dev/null)" = "$VERSION" ]; then
+              echo "$NAME@$VERSION is on npm."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "$NAME@$VERSION is not visible on npm" >&2
+          exit 1

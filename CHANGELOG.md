@@ -15,6 +15,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Generated before and after examples for all 30 styles.
 - `init` and the examples script run through the Claude Code CLI with your own sign-in when `ANTHROPIC_API_KEY` is not set.
 - A phone-sized launch image built from the generated examples.
+- The release workflow publishes to npm with trusted publishing and provenance, with no npm token, and skips a version that is already on npm. `tools/scripts/npm-trust.sh` sets up the trusted publisher once. See `docs/RELEASING.md`.
 - README: badges, a before and after example, a quick start, setup for each agent, the CLI and plugin, what each style and the repository contain, and an FAQ.
 
 ### Fixed
