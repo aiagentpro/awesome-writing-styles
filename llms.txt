@@ -1,0 +1,70 @@
+# Awesome Writing Styles
+
+> Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI. Make AI write like Stripe, Apple or GOV.UK, not like AI.
+
+Each style is one WRITING.md file with the same 9 sections: voice, tone by situation, vocabulary, sentences and rhythm, formatting, surface guides, do and don't, anti-slop rules, and an agent guide with a self-check. To use one, put it in the project root and add "Follow WRITING.md for all user-facing text" to CLAUDE.md or AGENTS.md, or run `npx awesome-writing-styles add <slug>`.
+
+Styles named "-inspired" describe publicly observable writing patterns and are not affiliated with or endorsed by the companies they name.
+
+## Developer and API
+
+- [Cloudflare-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/cloudflare-inspired/WRITING.md): Technical and transparent, explaining why before how, with exact UTC times and causes when things break.
+- [GitHub-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/github-inspired/WRITING.md): Helpful, developer-plain docs with exact labels, one action per step and words that translate well.
+- [Linear-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/linear-inspired/WRITING.md): Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.
+- [Stripe-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/stripe-inspired/WRITING.md): Precise, calm and example-first, with exact objects, amounts and fixes for developers who handle money.
+- [Twilio-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/twilio-inspired/WRITING.md): Friendly step-by-step docs that list prerequisites, show each result and never skip a step.
+- [Vercel-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/vercel-inspired/WRITING.md): Minimal and confident, command first, with numbers in place of adjectives.
+
+## Plain Language and Public Service
+
+- [GOV.UK-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/gov-uk-inspired/WRITING.md): Public service plain English with strict formats for dates, forms, errors and start pages, built on user needs.
+- [Monzo-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/monzo-inspired/WRITING.md): Warm, human banking talk that leads with what it means for your money and keeps jokes away from bad news.
+- [NHS-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/nhs-inspired/WRITING.md): Clear, reassuring health writing in everyday words, with urgent help impossible to miss.
+- [Wise-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/wise-inspired/WRITING.md): Transparent money writing that shows the fee, the rate, what arrives and when, for readers in any country.
+
+## Consumer and Playful
+
+- [Duolingo-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/duolingo-inspired/WRITING.md): Playful, encouraging coaching that cheers real progress with numbers and keeps jokes out of errors and money.
+- [Headspace-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/headspace-inspired/WRITING.md): Calm, kind writing that normalises hard feelings, invites without pressure and keeps health claims honest.
+- [Mailchimp-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/mailchimp-inspired/WRITING.md): Friendly, plainspoken help for small businesses, with dry humour that stays out of errors and billing.
+- [Slack-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/slack-inspired/WRITING.md): Warm, workplace-casual writing that talks to one teammate at a time and puts clarity before cleverness.
+- [Spotify-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/spotify-inspired/WRITING.md): Short, cultural lines about the listener, with plain and exact support and billing text.
+
+## Premium and Minimal
+
+- [Airbnb-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/airbnb-inspired/WRITING.md): Welcoming, host-like writing about people and places, with specific reassurance and clear prices.
+- [Apple-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/apple-inspired/WRITING.md): Short, benefit-led copy with quiet confidence, plain interface labels and footnoted claims.
+- [Notion-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/notion-inspired/WRITING.md): Clear, crafted writing that defines each building block plainly and shows it doing real work.
+
+## Enterprise and B2B
+
+- [Atlassian-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/atlassian-inspired/WRITING.md): Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.
+- [Microsoft-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/microsoft-inspired/WRITING.md): Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.
+- [Shopify-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/shopify-inspired/WRITING.md): Merchant-first, encouraging writing that explains what each task means for the business.
+
+## Editorial and Bold
+
+- [37signals-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/37signals-inspired/WRITING.md): Blunt, opinionated and calm, with the point in the first line, flat prices and no corporate cushioning.
+- [Economist-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/economist-inspired/WRITING.md): Concise, precise and argued, with claim-led headlines, exact figures and a dry final twist.
+- [Patagonia-inspired](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/patagonia-inspired/WRITING.md): Plain, values-led writing that backs every claim with a number, admits its own impact and offers repair first.
+
+## Brand-Free Archetypes
+
+- [Friendly casual](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/friendly-casual/WRITING.md): Warm, conversational text for consumer apps and small businesses, kept plain wherever money or errors are involved.
+- [Luxury understated](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/luxury-understated/WRITING.md): Restrained, exact prose for premium goods and services that lets material, craft and price speak.
+- [Plain English](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/plain-english/WRITING.md): Everyday words and short sentences that anyone can act on after one read.
+- [Playful](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/playful/WRITING.md): Humour for games, learning and social apps, with strict rules on where jokes never go.
+- [Regulated and compliant](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/regulated-compliant/WRITING.md): Clear, balanced text for finance and health, careful with claims, costs, risks and required disclosures.
+- [Technical precise](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/technical-precise/WRITING.md): Exact names, units, versions and limits for API docs, developer tools and infrastructure.
+
+## Docs
+
+- [README](https://github.com/aiagentpro/awesome-writing-styles#readme): The list, with how to use a style.
+- [WRITING.md template](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/WRITING.template.md): The 9-section format with guidance for each section.
+- [Anti-slop baseline](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/anti-slop/BASELINE.md): Patterns every style bans, with examples.
+- [Contribution guidelines](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/contributing.md): How to add or improve a style.
+
+## Optional
+
+- [styles.json](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json): Every style as structured data.
+- [Standard prompts](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/prompts/standard-prompts.yaml): The 6 prompts used for every style's before and after examples.

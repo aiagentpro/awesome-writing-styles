@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: apple-inspired
+name: Apple-inspired
+kind: inspired
+brand: Apple
+category: Premium and Minimal
+descriptor: Short, benefit-led copy with quiet confidence, plain interface labels and footnoted claims.
+references:
+  - title: Human Interface Guidelines, Writing
+    url: https://developer.apple.com/design/human-interface-guidelines/writing
+  - title: iPhone product page
+    url: https://www.apple.com/iphone/
+  - title: Apple Support, If you forgot your Apple Account password
+    url: https://support.apple.com/en-us/102656
+reviewed: 2026-12-01
+owner_reviewed: false

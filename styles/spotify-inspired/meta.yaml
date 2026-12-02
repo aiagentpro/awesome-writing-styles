@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: spotify-inspired
+name: Spotify-inspired
+kind: inspired
+brand: Spotify
+category: Consumer and Playful
+descriptor: Short, cultural lines about the listener, with plain and exact support and billing text.
+references:
+  - title: Spotify Premium plans
+    url: https://www.spotify.com/us/premium/
+  - title: Spotify Support
+    url: https://support.spotify.com/us/
+  - title: Spotify Newsroom, 2025 Wrapped
+    url: https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/
+reviewed: 2026-12-01
+owner_reviewed: false

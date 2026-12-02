@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: slack-inspired
+name: Slack-inspired
+kind: inspired
+brand: Slack
+category: Consumer and Playful
+descriptor: Warm, workplace-casual writing that talks to one teammate at a time and puts clarity before cleverness.
+references:
+  - title: The voice of the brand, 5 principles (Slack Design)
+    url: https://slack.design/articles/thevoiceofthebrand-5principles/
+  - title: What is Slack? (Slack Help Center)
+    url: https://slack.com/help/articles/115004071768-What-is-Slack-
+  - title: Slack Blog
+    url: https://slack.com/blog
+reviewed: 2026-12-01
+owner_reviewed: false

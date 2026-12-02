@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: microsoft-inspired
+name: Microsoft-inspired
+kind: inspired
+brand: Microsoft
+category: Enterprise and B2B
+descriptor: Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.
+references:
+  - title: Microsoft Writing Style Guide, Brand voice
+    url: https://learn.microsoft.com/en-us/style-guide/brand-voice-above-all-simple-human
+  - title: Microsoft Writing Style Guide, Top 10 tips for style and voice
+    url: https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice
+  - title: Microsoft Writing Style Guide, Bias-free communication
+    url: https://learn.microsoft.com/en-us/style-guide/bias-free-communication
+reviewed: 2026-12-01
+owner_reviewed: false

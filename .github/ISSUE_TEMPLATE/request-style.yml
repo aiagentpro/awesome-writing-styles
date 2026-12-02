@@ -1,0 +1,47 @@
+# Issue form for asking the maintainers to add a new writing style.
+name: Request a style
+description: Ask for a new writing style, based on a company or an archetype.
+title: "Style request: "
+labels: ["style request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. We add styles that are well written and can be described from public writing. Read the [brand policy](https://github.com/aiagentpro/awesome-writing-styles/blob/main/BRAND-POLICY.md) first.
+  - type: input
+    id: brand
+    attributes:
+      label: Brand or archetype
+      description: The company whose public writing you admire, or a brand-free archetype.
+      placeholder: "Example: Basecamp"
+    validations:
+      required: true
+  - type: input
+    id: page-1
+    attributes:
+      label: First public page that shows its writing
+      description: A product page, help article, docs page or public style guide.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: page-2
+    attributes:
+      label: Second public page that shows its writing
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What makes this writing worth copying?
+      description: Two or three sentences on what is distinctive, and where an agent would use it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the list and the open issues, and this style is not there yet.
+          required: true

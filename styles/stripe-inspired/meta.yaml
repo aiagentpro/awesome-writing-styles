@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: stripe-inspired
+name: Stripe-inspired
+kind: inspired
+brand: Stripe
+category: Developer and API
+descriptor: Precise, calm and example-first, with exact objects, amounts and fixes for developers who handle money.
+references:
+  - title: Stripe API reference
+    url: https://docs.stripe.com/api
+  - title: Stripe error codes
+    url: https://docs.stripe.com/error-codes
+  - title: Stripe homepage
+    url: https://stripe.com/
+reviewed: 2026-12-01
+owner_reviewed: false

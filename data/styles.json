@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "source": "https://github.com/aiagentpro/awesome-writing-styles",
+  "categories": [
+    "Developer and API",
+    "Plain Language and Public Service",
+    "Consumer and Playful",
+    "Premium and Minimal",
+    "Enterprise and B2B",
+    "Editorial and Bold",
+    "Brand-Free Archetypes"
+  ],
+  "styles": [
+    {
+      "slug": "cloudflare-inspired",
+      "name": "Cloudflare-inspired",
+      "kind": "inspired",
+      "brand": "Cloudflare",
+      "category": "Developer and API",
+      "descriptor": "Technical and transparent, explaining why before how, with exact UTC times and causes when things break.",
+      "path": "styles/cloudflare-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/cloudflare-inspired/WRITING.md",
+      "examples": "styles/cloudflare-inspired/examples.md",
+      "references": [
+        {
+          "title": "Cloudflare docs voice and tone",
+          "url": "https://developers.cloudflare.com/style-guide/style-and-grammar/voice-and-tone/"
+        },
+        {
+          "title": "Workers get started guide",
+          "url": "https://developers.cloudflare.com/workers/get-started/guide/"
+        },
+        {
+          "title": "Cloudflare outage on November 18, 2025",
+          "url": "https://blog.cloudflare.com/18-november-2025-outage/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "github-inspired",
+      "name": "GitHub-inspired",
+      "kind": "inspired",
+      "brand": "GitHub",
+      "category": "Developer and API",
+      "descriptor": "Helpful, developer-plain docs with exact labels, one action per step and words that translate well.",
+      "path": "styles/github-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/github-inspired/WRITING.md",
+      "examples": "styles/github-inspired/examples.md",
+      "references": [
+        {
+          "title": "GitHub Docs style guide",
+          "url": "https://docs.github.com/en/contributing/style-guide-and-content-model/style-guide"
+        },
+        {
+          "title": "Creating a pull request (GitHub Docs)",
+          "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "linear-inspired",
+      "name": "Linear-inspired",
+      "kind": "inspired",
+      "brand": "Linear",
+      "category": "Developer and API",
+      "descriptor": "Terse and opinionated, with short claims, clear recommendations and changelogs that name every fix.",
+      "path": "styles/linear-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/linear-inspired/WRITING.md",
+      "examples": "styles/linear-inspired/examples.md",
+      "references": [
+        {
+          "title": "Linear changelog",
+          "url": "https://linear.app/changelog"
+        },
+        {
+          "title": "Linear Method",
+          "url": "https://linear.app/method"
+        },
+        {
+          "title": "Creating issues (Linear docs)",
+          "url": "https://linear.app/docs/creating-issues"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "stripe-inspired",
+      "name": "Stripe-inspired",
+      "kind": "inspired",
+      "brand": "Stripe",
+      "category": "Developer and API",
+      "descriptor": "Precise, calm and example-first, with exact objects, amounts and fixes for developers who handle money.",
+      "path": "styles/stripe-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/stripe-inspired/WRITING.md",
+      "examples": "styles/stripe-inspired/examples.md",
+      "references": [
+        {
+          "title": "Stripe API reference",
+          "url": "https://docs.stripe.com/api"
+        },
+        {
+          "title": "Stripe error codes",
+          "url": "https://docs.stripe.com/error-codes"
+        },
+        {
+          "title": "Stripe homepage",
+          "url": "https://stripe.com/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "twilio-inspired",
+      "name": "Twilio-inspired",
+      "kind": "inspired",
+      "brand": "Twilio",
+      "category": "Developer and API",
+      "descriptor": "Friendly step-by-step docs that list prerequisites, show each result and never skip a step.",
+      "path": "styles/twilio-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/twilio-inspired/WRITING.md",
+      "examples": "styles/twilio-inspired/examples.md",
+      "references": [
+        {
+          "title": "Twilio SMS quickstart for Node.js",
+          "url": "https://www.twilio.com/docs/sms/quickstart/node"
+        },
+        {
+          "title": "Twilio error 21211",
+          "url": "https://www.twilio.com/docs/api/errors/21211"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "vercel-inspired",
+      "name": "Vercel-inspired",
+      "kind": "inspired",
+      "brand": "Vercel",
+      "category": "Developer and API",
+      "descriptor": "Minimal and confident, command first, with numbers in place of adjectives.",
+      "path": "styles/vercel-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/vercel-inspired/WRITING.md",
+      "examples": "styles/vercel-inspired/examples.md",
+      "references": [
+        {
+          "title": "Getting started with Vercel",
+          "url": "https://vercel.com/docs/getting-started-with-vercel"
+        },
+        {
+          "title": "Vercel changelog",
+          "url": "https://vercel.com/changelog"
+        },
+        {
+          "title": "Vercel homepage",
+          "url": "https://vercel.com/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "gov-uk-inspired",
+      "name": "GOV.UK-inspired",
+      "kind": "inspired",
+      "brand": "GOV.UK",
+      "category": "Plain Language and Public Service",
+      "descriptor": "Public service plain English with strict formats for dates, forms, errors and start pages, built on user needs.",
+      "path": "styles/gov-uk-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/gov-uk-inspired/WRITING.md",
+      "examples": "styles/gov-uk-inspired/examples.md",
+      "references": [
+        {
+          "title": "GOV.UK A to Z style guide",
+          "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/"
+        },
+        {
+          "title": "GOV.UK Design System, question pages",
+          "url": "https://design-system.service.gov.uk/patterns/question-pages/"
+        },
+        {
+          "title": "GOV.UK Design System, error message",
+          "url": "https://design-system.service.gov.uk/components/error-message/"
+        },
+        {
+          "title": "GOV.UK Design System, start using a service",
+          "url": "https://design-system.service.gov.uk/patterns/start-using-a-service/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "monzo-inspired",
+      "name": "Monzo-inspired",
+      "kind": "inspired",
+      "brand": "Monzo",
+      "category": "Plain Language and Public Service",
+      "descriptor": "Warm, human banking talk that leads with what it means for your money and keeps jokes away from bad news.",
+      "path": "styles/monzo-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/monzo-inspired/WRITING.md",
+      "examples": "styles/monzo-inspired/examples.md",
+      "references": [
+        {
+          "title": "Monzo tone of voice",
+          "url": "https://monzo.com/tone-of-voice"
+        },
+        {
+          "title": "Monzo current accounts",
+          "url": "https://monzo.com/current-account"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "nhs-inspired",
+      "name": "NHS-inspired",
+      "kind": "inspired",
+      "brand": "NHS",
+      "category": "Plain Language and Public Service",
+      "descriptor": "Clear, reassuring health writing in everyday words, with urgent help impossible to miss.",
+      "path": "styles/nhs-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/nhs-inspired/WRITING.md",
+      "examples": "styles/nhs-inspired/examples.md",
+      "references": [
+        {
+          "title": "NHS digital service manual, voice and tone",
+          "url": "https://service-manual.nhs.uk/content/voice-and-tone"
+        },
+        {
+          "title": "NHS digital service manual, A to Z of NHS health writing",
+          "url": "https://service-manual.nhs.uk/content/a-to-z-of-nhs-health-writing"
+        },
+        {
+          "title": "NHS website, flu",
+          "url": "https://www.nhs.uk/conditions/flu/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "wise-inspired",
+      "name": "Wise-inspired",
+      "kind": "inspired",
+      "brand": "Wise",
+      "category": "Plain Language and Public Service",
+      "descriptor": "Transparent money writing that shows the fee, the rate, what arrives and when, for readers in any country.",
+      "path": "styles/wise-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/wise-inspired/WRITING.md",
+      "examples": "styles/wise-inspired/examples.md",
+      "references": [
+        {
+          "title": "Wise pricing",
+          "url": "https://wise.com/gb/pricing/"
+        },
+        {
+          "title": "Wise blog, what is the mid-market exchange rate",
+          "url": "https://wise.com/gb/blog/mid-market-rate"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "duolingo-inspired",
+      "name": "Duolingo-inspired",
+      "kind": "inspired",
+      "brand": "Duolingo",
+      "category": "Consumer and Playful",
+      "descriptor": "Playful, encouraging coaching that cheers real progress with numbers and keeps jokes out of errors and money.",
+      "path": "styles/duolingo-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/duolingo-inspired/WRITING.md",
+      "examples": "styles/duolingo-inspired/examples.md",
+      "references": [
+        {
+          "title": "Duolingo Blog",
+          "url": "https://blog.duolingo.com/"
+        },
+        {
+          "title": "How Duolingo tests copy across languages",
+          "url": "https://blog.duolingo.com/copy-testing-experiments"
+        },
+        {
+          "title": "How the Duolingo streak builds habit",
+          "url": "https://blog.duolingo.com/how-duolingo-streak-builds-habit/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "headspace-inspired",
+      "name": "Headspace-inspired",
+      "kind": "inspired",
+      "brand": "Headspace",
+      "category": "Consumer and Playful",
+      "descriptor": "Calm, kind writing that normalises hard feelings, invites without pressure and keeps health claims honest.",
+      "path": "styles/headspace-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/headspace-inspired/WRITING.md",
+      "examples": "styles/headspace-inspired/examples.md",
+      "references": [
+        {
+          "title": "Headspace home page",
+          "url": "https://www.headspace.com/"
+        },
+        {
+          "title": "Meditation for beginners (Headspace)",
+          "url": "https://www.headspace.com/meditation/meditation-for-beginners"
+        },
+        {
+          "title": "Why am I so irritable all the time? (Headspace)",
+          "url": "https://www.headspace.com/articles/why-am-i-so-irritable-all-the-time"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "mailchimp-inspired",
+      "name": "Mailchimp-inspired",
+      "kind": "inspired",
+      "brand": "Mailchimp",
+      "category": "Consumer and Playful",
+      "descriptor": "Friendly, plainspoken help for small businesses, with dry humour that stays out of errors and billing.",
+      "path": "styles/mailchimp-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/mailchimp-inspired/WRITING.md",
+      "examples": "styles/mailchimp-inspired/examples.md",
+      "references": [
+        {
+          "title": "Mailchimp Content Style Guide, Voice and tone",
+          "url": "https://styleguide.mailchimp.com/voice-and-tone/"
+        },
+        {
+          "title": "Mailchimp Content Style Guide, Grammar and mechanics",
+          "url": "https://styleguide.mailchimp.com/grammar-and-mechanics/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "slack-inspired",
+      "name": "Slack-inspired",
+      "kind": "inspired",
+      "brand": "Slack",
+      "category": "Consumer and Playful",
+      "descriptor": "Warm, workplace-casual writing that talks to one teammate at a time and puts clarity before cleverness.",
+      "path": "styles/slack-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/slack-inspired/WRITING.md",
+      "examples": "styles/slack-inspired/examples.md",
+      "references": [
+        {
+          "title": "The voice of the brand, 5 principles (Slack Design)",
+          "url": "https://slack.design/articles/thevoiceofthebrand-5principles/"
+        },
+        {
+          "title": "What is Slack? (Slack Help Center)",
+          "url": "https://slack.com/help/articles/115004071768-What-is-Slack-"
+        },
+        {
+          "title": "Slack Blog",
+          "url": "https://slack.com/blog"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "spotify-inspired",
+      "name": "Spotify-inspired",
+      "kind": "inspired",
+      "brand": "Spotify",
+      "category": "Consumer and Playful",
+      "descriptor": "Short, cultural lines about the listener, with plain and exact support and billing text.",
+      "path": "styles/spotify-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/spotify-inspired/WRITING.md",
+      "examples": "styles/spotify-inspired/examples.md",
+      "references": [
+        {
+          "title": "Spotify Premium plans",
+          "url": "https://www.spotify.com/us/premium/"
+        },
+        {
+          "title": "Spotify Support",
+          "url": "https://support.spotify.com/us/"
+        },
+        {
+          "title": "Spotify Newsroom, 2025 Wrapped",
+          "url": "https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "airbnb-inspired",
+      "name": "Airbnb-inspired",
+      "kind": "inspired",
+      "brand": "Airbnb",
+      "category": "Premium and Minimal",
+      "descriptor": "Welcoming, host-like writing about people and places, with specific reassurance and clear prices.",
+      "path": "styles/airbnb-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/airbnb-inspired/WRITING.md",
+      "examples": "styles/airbnb-inspired/examples.md",
+      "references": [
+        {
+          "title": "Airbnb Help Centre, cancelling a reservation as a guest",
+          "url": "https://www.airbnb.com/help/article/149"
+        },
+        {
+          "title": "Airbnb hosting page",
+          "url": "https://www.airbnb.com/host/homes"
+        },
+        {
+          "title": "Airbnb 2026 Fall Update (newsroom)",
+          "url": "https://news.airbnb.com/airbnb-2026-fall-update/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "apple-inspired",
+      "name": "Apple-inspired",
+      "kind": "inspired",
+      "brand": "Apple",
+      "category": "Premium and Minimal",
+      "descriptor": "Short, benefit-led copy with quiet confidence, plain interface labels and footnoted claims.",
+      "path": "styles/apple-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/apple-inspired/WRITING.md",
+      "examples": "styles/apple-inspired/examples.md",
+      "references": [
+        {
+          "title": "Human Interface Guidelines, Writing",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/writing"
+        },
+        {
+          "title": "iPhone product page",
+          "url": "https://www.apple.com/iphone/"
+        },
+        {
+          "title": "Apple Support, If you forgot your Apple Account password",
+          "url": "https://support.apple.com/en-us/102656"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "notion-inspired",
+      "name": "Notion-inspired",
+      "kind": "inspired",
+      "brand": "Notion",
+      "category": "Premium and Minimal",
+      "descriptor": "Clear, crafted writing that defines each building block plainly and shows it doing real work.",
+      "path": "styles/notion-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/notion-inspired/WRITING.md",
+      "examples": "styles/notion-inspired/examples.md",
+      "references": [
+        {
+          "title": "Notion releases",
+          "url": "https://www.notion.com/releases"
+        },
+        {
+          "title": "Notion Help Center, Intro to databases",
+          "url": "https://www.notion.com/help/intro-to-databases"
+        },
+        {
+          "title": "Notion home page",
+          "url": "https://www.notion.com/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "atlassian-inspired",
+      "name": "Atlassian-inspired",
+      "kind": "inspired",
+      "brand": "Atlassian",
+      "category": "Enterprise and B2B",
+      "descriptor": "Practical, team-focused writing that always gives a next step and adjusts to how experienced the reader is.",
+      "path": "styles/atlassian-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/atlassian-inspired/WRITING.md",
+      "examples": "styles/atlassian-inspired/examples.md",
+      "references": [
+        {
+          "title": "Atlassian Design System, Voice and tone",
+          "url": "https://atlassian.design/foundations/content/voice-tone"
+        },
+        {
+          "title": "Atlassian Design System, Style, grammar and punctuation",
+          "url": "https://atlassian.design/foundations/content/language-and-grammar"
+        },
+        {
+          "title": "Jira product page",
+          "url": "https://www.atlassian.com/software/jira"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "microsoft-inspired",
+      "name": "Microsoft-inspired",
+      "kind": "inspired",
+      "brand": "Microsoft",
+      "category": "Enterprise and B2B",
+      "descriptor": "Inclusive, direct writing that puts the point first, starts with verbs and works for a global audience.",
+      "path": "styles/microsoft-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/microsoft-inspired/WRITING.md",
+      "examples": "styles/microsoft-inspired/examples.md",
+      "references": [
+        {
+          "title": "Microsoft Writing Style Guide, Brand voice",
+          "url": "https://learn.microsoft.com/en-us/style-guide/brand-voice-above-all-simple-human"
+        },
+        {
+          "title": "Microsoft Writing Style Guide, Top 10 tips for style and voice",
+          "url": "https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice"
+        },
+        {
+          "title": "Microsoft Writing Style Guide, Bias-free communication",
+          "url": "https://learn.microsoft.com/en-us/style-guide/bias-free-communication"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "shopify-inspired",
+      "name": "Shopify-inspired",
+      "kind": "inspired",
+      "brand": "Shopify",
+      "category": "Enterprise and B2B",
+      "descriptor": "Merchant-first, encouraging writing that explains what each task means for the business.",
+      "path": "styles/shopify-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/shopify-inspired/WRITING.md",
+      "examples": "styles/shopify-inspired/examples.md",
+      "references": [
+        {
+          "title": "Shopify app design guidelines, Voice and tone",
+          "url": "https://shopify.dev/docs/apps/design/content/voice-and-tone"
+        },
+        {
+          "title": "Shopify app design guidelines, Grammar and mechanics",
+          "url": "https://shopify.dev/docs/apps/design/content/grammar-and-mechanics"
+        },
+        {
+          "title": "Shopify home page",
+          "url": "https://www.shopify.com/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "37signals-inspired",
+      "name": "37signals-inspired",
+      "kind": "inspired",
+      "brand": "37signals",
+      "category": "Editorial and Bold",
+      "descriptor": "Blunt, opinionated and calm, with the point in the first line, flat prices and no corporate cushioning.",
+      "path": "styles/37signals-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/37signals-inspired/WRITING.md",
+      "examples": "styles/37signals-inspired/examples.md",
+      "references": [
+        {
+          "title": "37signals, company principles",
+          "url": "https://37signals.com/"
+        },
+        {
+          "title": "Basecamp pricing",
+          "url": "https://basecamp.com/pricing"
+        },
+        {
+          "title": "Getting Real",
+          "url": "https://basecamp.com/gettingreal"
+        },
+        {
+          "title": "HEY",
+          "url": "https://www.hey.com/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "economist-inspired",
+      "name": "Economist-inspired",
+      "kind": "inspired",
+      "brand": "The Economist",
+      "category": "Editorial and Bold",
+      "descriptor": "Concise, precise and argued, with claim-led headlines, exact figures and a dry final twist.",
+      "path": "styles/economist-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/economist-inspired/WRITING.md",
+      "examples": "styles/economist-inspired/examples.md",
+      "references": [
+        {
+          "title": "The Economist, leaders (headlines and rubrics feed)",
+          "url": "https://www.economist.com/leaders/rss.xml"
+        },
+        {
+          "title": "The Economist, finance and economics (headlines and rubrics feed)",
+          "url": "https://www.economist.com/finance-and-economics/rss.xml"
+        },
+        {
+          "title": "The Economist, science and technology (headlines and rubrics feed)",
+          "url": "https://www.economist.com/science-and-technology/rss.xml"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "patagonia-inspired",
+      "name": "Patagonia-inspired",
+      "kind": "inspired",
+      "brand": "Patagonia",
+      "category": "Editorial and Bold",
+      "descriptor": "Plain, values-led writing that backs every claim with a number, admits its own impact and offers repair first.",
+      "path": "styles/patagonia-inspired/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/patagonia-inspired/WRITING.md",
+      "examples": "styles/patagonia-inspired/examples.md",
+      "references": [
+        {
+          "title": "Patagonia, ownership letter and questions",
+          "url": "https://www.patagonia.co.nz/pages/ownership"
+        },
+        {
+          "title": "Patagonia, our footprint",
+          "url": "https://www.patagonia.com.au/pages/our-footprint"
+        },
+        {
+          "title": "Patagonia, Worn Wear",
+          "url": "https://www.patagonia.co.nz/pages/worn-wear"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "friendly-casual",
+      "name": "Friendly casual",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Warm, conversational text for consumer apps and small businesses, kept plain wherever money or errors are involved.",
+      "path": "styles/friendly-casual/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/friendly-casual/WRITING.md",
+      "examples": "styles/friendly-casual/examples.md",
+      "references": [
+        {
+          "title": "The impact of tone of voice on users (Nielsen Norman Group)",
+          "url": "https://www.nngroup.com/articles/tone-voice-users/"
+        },
+        {
+          "title": "The four dimensions of tone of voice (Nielsen Norman Group)",
+          "url": "https://www.nngroup.com/articles/tone-of-voice-dimensions/"
+        },
+        {
+          "title": "Writing for web accessibility (W3C WAI)",
+          "url": "https://www.w3.org/WAI/tips/writing/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "luxury-understated",
+      "name": "Luxury understated",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Restrained, exact prose for premium goods and services that lets material, craft and price speak.",
+      "path": "styles/luxury-understated/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/luxury-understated/WRITING.md",
+      "examples": "styles/luxury-understated/examples.md",
+      "references": [
+        {
+          "title": "The four dimensions of tone of voice (Nielsen Norman Group)",
+          "url": "https://www.nngroup.com/articles/tone-of-voice-dimensions/"
+        },
+        {
+          "title": "CAP Code, section 3, misleading advertising (ASA)",
+          "url": "https://www.asa.org.uk/type/non_broadcast/code_section/03.html"
+        },
+        {
+          "title": "Bias-free communication (Microsoft Writing Style Guide)",
+          "url": "https://learn.microsoft.com/en-us/style-guide/bias-free-communication"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "plain-english",
+      "name": "Plain English",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Everyday words and short sentences that anyone can act on after one read.",
+      "path": "styles/plain-english/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/plain-english/WRITING.md",
+      "examples": "styles/plain-english/examples.md",
+      "references": [
+        {
+          "title": "GOV.UK style guide",
+          "url": "https://www.gov.uk/guidance/style-guide"
+        },
+        {
+          "title": "Plain language guide (digital.gov)",
+          "url": "https://digital.gov/guides/plain-language"
+        },
+        {
+          "title": "Writing for GOV.UK",
+          "url": "https://www.gov.uk/guidance/content-design/writing-for-gov-uk"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "playful",
+      "name": "Playful",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Humour for games, learning and social apps, with strict rules on where jokes never go.",
+      "path": "styles/playful/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/playful/WRITING.md",
+      "examples": "styles/playful/examples.md",
+      "references": [
+        {
+          "title": "The four dimensions of tone of voice (Nielsen Norman Group)",
+          "url": "https://www.nngroup.com/articles/tone-of-voice-dimensions/"
+        },
+        {
+          "title": "Error-message guidelines (Nielsen Norman Group)",
+          "url": "https://www.nngroup.com/articles/error-message-guidelines/"
+        },
+        {
+          "title": "Problem messages, use humor mindfully (Uxcel)",
+          "url": "https://uxcel.com/lessons/problem-messages-893"
+        },
+        {
+          "title": "Game accessibility guidelines",
+          "url": "https://gameaccessibilityguidelines.com/full-list/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "regulated-compliant",
+      "name": "Regulated and compliant",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Clear, balanced text for finance and health, careful with claims, costs, risks and required disclosures.",
+      "path": "styles/regulated-compliant/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/regulated-compliant/WRITING.md",
+      "examples": "styles/regulated-compliant/examples.md",
+      "references": [
+        {
+          "title": "Financial promotions and adverts (FCA)",
+          "url": "https://www.fca.org.uk/firms/financial-promotions-adverts"
+        },
+        {
+          "title": "Consumer Duty (FCA)",
+          "url": "https://www.fca.org.uk/firms/consumer-duty"
+        },
+        {
+          "title": "Plain writing (Consumer Financial Protection Bureau)",
+          "url": "https://www.consumerfinance.gov/plain-writing/"
+        },
+        {
+          "title": "Health literacy (NHS digital service manual)",
+          "url": "https://service-manual.nhs.uk/content/health-literacy"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    },
+    {
+      "slug": "technical-precise",
+      "name": "Technical precise",
+      "kind": "archetype",
+      "category": "Brand-Free Archetypes",
+      "descriptor": "Exact names, units, versions and limits for API docs, developer tools and infrastructure.",
+      "path": "styles/technical-precise/WRITING.md",
+      "raw_url": "https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/technical-precise/WRITING.md",
+      "examples": "styles/technical-precise/examples.md",
+      "references": [
+        {
+          "title": "Google developer documentation style guide",
+          "url": "https://developers.google.com/style"
+        },
+        {
+          "title": "Units of measurement (Google developer documentation style guide)",
+          "url": "https://developers.google.com/style/units-of-measure"
+        },
+        {
+          "title": "Microsoft Writing Style Guide",
+          "url": "https://learn.microsoft.com/en-us/style-guide/welcome/"
+        },
+        {
+          "title": "Style guides (Write the Docs)",
+          "url": "https://www.writethedocs.org/guide/writing/style-guides/"
+        }
+      ],
+      "reviewed": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: cloudflare-inspired
+name: Cloudflare-inspired
+kind: inspired
+brand: Cloudflare
+category: Developer and API
+descriptor: Technical and transparent, explaining why before how, with exact UTC times and causes when things break.
+references:
+  - title: Cloudflare docs voice and tone
+    url: https://developers.cloudflare.com/style-guide/style-and-grammar/voice-and-tone/
+  - title: Workers get started guide
+    url: https://developers.cloudflare.com/workers/get-started/guide/
+  - title: Cloudflare outage on November 18, 2025
+    url: https://blog.cloudflare.com/18-november-2025-outage/
+reviewed: 2026-12-01
+owner_reviewed: false

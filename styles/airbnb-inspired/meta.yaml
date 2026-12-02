@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: airbnb-inspired
+name: Airbnb-inspired
+kind: inspired
+brand: Airbnb
+category: Premium and Minimal
+descriptor: Welcoming, host-like writing about people and places, with specific reassurance and clear prices.
+references:
+  - title: Airbnb Help Centre, cancelling a reservation as a guest
+    url: https://www.airbnb.com/help/article/149
+  - title: Airbnb hosting page
+    url: https://www.airbnb.com/host/homes
+  - title: Airbnb 2026 Fall Update (newsroom)
+    url: https://news.airbnb.com/airbnb-2026-fall-update/
+reviewed: 2026-12-01
+owner_reviewed: false

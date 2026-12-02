@@ -1,0 +1,14 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: monzo-inspired
+name: Monzo-inspired
+kind: inspired
+brand: Monzo
+category: Plain Language and Public Service
+descriptor: Warm, human banking talk that leads with what it means for your money and keeps jokes away from bad news.
+references:
+  - title: Monzo tone of voice
+    url: https://monzo.com/tone-of-voice
+  - title: Monzo current accounts
+    url: https://monzo.com/current-account
+reviewed: 2026-12-01
+owner_reviewed: false

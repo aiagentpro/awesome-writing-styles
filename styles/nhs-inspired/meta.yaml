@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: nhs-inspired
+name: NHS-inspired
+kind: inspired
+brand: NHS
+category: Plain Language and Public Service
+descriptor: Clear, reassuring health writing in everyday words, with urgent help impossible to miss.
+references:
+  - title: NHS digital service manual, voice and tone
+    url: https://service-manual.nhs.uk/content/voice-and-tone
+  - title: NHS digital service manual, A to Z of NHS health writing
+    url: https://service-manual.nhs.uk/content/a-to-z-of-nhs-health-writing
+  - title: NHS website, flu
+    url: https://www.nhs.uk/conditions/flu/
+reviewed: 2026-12-01
+owner_reviewed: false

@@ -1,0 +1,17 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: technical-precise
+name: Technical precise
+kind: archetype
+category: Brand-Free Archetypes
+descriptor: Exact names, units, versions and limits for API docs, developer tools and infrastructure.
+references:
+  - title: Google developer documentation style guide
+    url: https://developers.google.com/style
+  - title: Units of measurement (Google developer documentation style guide)
+    url: https://developers.google.com/style/units-of-measure
+  - title: Microsoft Writing Style Guide
+    url: https://learn.microsoft.com/en-us/style-guide/welcome/
+  - title: Style guides (Write the Docs)
+    url: https://www.writethedocs.org/guide/writing/style-guides/
+reviewed: 2026-12-01
+owner_reviewed: false

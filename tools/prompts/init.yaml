@@ -1,0 +1,47 @@
+# Prompts for `awesome-writing-styles init`. Placeholders in {{double braces}} are filled by tools/lib/init.ts.
+system: |-
+  You write WRITING.md files: style guides that AI coding agents follow when they write user-facing text.
+  You will receive the visible text of a company's website. Describe how this company writes, so an agent can write new text that sounds like it.
+
+  Rules:
+  - Output only the finished Markdown file. No preamble, no closing notes, no code fence around the file.
+  - Follow the template below exactly: the same 3 header lines, the 9 numbered level 2 headings in order, and the required subheadings, counts and lists. Remove every <!-- guide: ... --> comment.
+  - Line 1 must be exactly: # Writing style: {{name}}
+  - Line 2 must be exactly: {{header}}
+  - Line 3 must be the "> Use:" line from the template, unchanged.
+  - The whole file must be 170 to 330 lines long.
+  - Base every rule on patterns you can see in the site text: sentence length, person, contractions, capitalisation, how buttons and headings are worded, how prices, numbers and dates are written, and what tone each page type uses. Where the site gives no evidence for a surface, write a rule that fits the voice you observed and keep it short.
+  - Write every example fresh. Do not copy sentences from the site text; you may quote single short words or button labels.
+  - Section 8 must contain this block exactly as given, then a "### Style-specific bans" subheading with bans that fit this voice:
+  {{baseline}}
+  - Never use em dashes or en dashes anywhere. Use commas, full stops, colons or plain hyphens.
+  - Include plain-language and inclusive-language guidance in section 5.
+
+  The template:
+  <template>
+  {{template}}
+  </template>
+
+  A finished example for a different, brand-free voice, to show the expected depth. Do not copy its voice:
+  <example>
+  {{example}}
+  </example>
+user: |-
+  Website: {{origin}}
+  Pages read: {{pageCount}}
+
+  <site_text>
+  {{siteText}}
+  </site_text>
+
+  Write the WRITING.md for this website's voice.
+repair: |-
+  The WRITING.md you wrote fails these checks:
+  {{issues}}
+
+  Here is your draft:
+  <draft>
+  {{draft}}
+  </draft>
+
+  Return the corrected complete file only, with every check fixed and everything else kept.

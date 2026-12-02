@@ -1,0 +1,22 @@
+# Changelog
+
+All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the CLI follows [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - Unreleased
+
+### Added
+
+- 30 styles: 24 inspired by well-written companies and 6 brand-free archetypes, each in the same 9-section `WRITING.md` format.
+- The shared anti-slop baseline, its public sources and machine-checkable patterns.
+- `WRITING.template.md` for contributors.
+- The `awesome-writing-styles` CLI with `list`, `add`, `init` and `check`.
+- The `writing-style` skill and a Claude Code plugin marketplace entry.
+- Scripts to validate styles, generate examples, check for copied text and build `data/styles.json` and `llms.txt`.
+- Generated before and after examples for all 30 styles.
+- `init` and the examples script run through the Claude Code CLI with your own sign-in when `ANTHROPIC_API_KEY` is not set.
+- A phone-sized launch image built from the generated examples.
+- README: badges, a before and after example, a quick start, setup for each agent, the CLI and plugin, what each style and the repository contain, and an FAQ.
+
+### Fixed
+
+- README list entries now use full URLs, so `awesome-lint` passes. The validator allows non-CI badges in the header and guide sections around the list, and checks the styles badge count.

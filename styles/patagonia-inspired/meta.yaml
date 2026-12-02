@@ -1,0 +1,16 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: patagonia-inspired
+name: Patagonia-inspired
+kind: inspired
+brand: Patagonia
+category: Editorial and Bold
+descriptor: Plain, values-led writing that backs every claim with a number, admits its own impact and offers repair first.
+references:
+  - title: Patagonia, ownership letter and questions
+    url: https://www.patagonia.co.nz/pages/ownership
+  - title: Patagonia, our footprint
+    url: https://www.patagonia.com.au/pages/our-footprint
+  - title: Patagonia, Worn Wear
+    url: https://www.patagonia.co.nz/pages/worn-wear
+reviewed: 2026-12-01
+owner_reviewed: false

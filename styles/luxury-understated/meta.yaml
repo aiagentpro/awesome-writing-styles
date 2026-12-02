@@ -1,0 +1,15 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: luxury-understated
+name: Luxury understated
+kind: archetype
+category: Brand-Free Archetypes
+descriptor: Restrained, exact prose for premium goods and services that lets material, craft and price speak.
+references:
+  - title: The four dimensions of tone of voice (Nielsen Norman Group)
+    url: https://www.nngroup.com/articles/tone-of-voice-dimensions/
+  - title: CAP Code, section 3, misleading advertising (ASA)
+    url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+  - title: Bias-free communication (Microsoft Writing Style Guide)
+    url: https://learn.microsoft.com/en-us/style-guide/bias-free-communication
+reviewed: 2026-12-01
+owner_reviewed: false

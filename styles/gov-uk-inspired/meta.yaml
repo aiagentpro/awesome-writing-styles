@@ -1,0 +1,18 @@
+# Metadata for this style. Schema: see contributing.md.
+slug: gov-uk-inspired
+name: GOV.UK-inspired
+kind: inspired
+brand: GOV.UK
+category: Plain Language and Public Service
+descriptor: Public service plain English with strict formats for dates, forms, errors and start pages, built on user needs.
+references:
+  - title: GOV.UK A to Z style guide
+    url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/
+  - title: GOV.UK Design System, question pages
+    url: https://design-system.service.gov.uk/patterns/question-pages/
+  - title: GOV.UK Design System, error message
+    url: https://design-system.service.gov.uk/components/error-message/
+  - title: GOV.UK Design System, start using a service
+    url: https://design-system.service.gov.uk/patterns/start-using-a-service/
+reviewed: 2026-12-01
+owner_reviewed: false
