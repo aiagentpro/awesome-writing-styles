@@ -12,5 +12,5 @@ export const PAGES_URL = `https://${OWNER}.github.io/${REPO_NAME}/`;
 export const HF_DATASET = "vksagent/awesome-writing-styles";
 export const HF_DATASET_URL = `https://huggingface.co/datasets/${HF_DATASET}`;
 export const SHARE_URL = `${REPO_URL}/discussions`;
-export const TAGLINE = "Stop your AI writing like AI. Pick a voice for it instead.";
-export const SUMMARY = "Drop-in WRITING.md files that give AI coding agents a clear, consistent voice, so they stop writing like AI.";
+export const TAGLINE = "Give your AI agent your style guide.";
+export const SUMMARY = "A WRITING.md style guide your AI coding agent follows. Start from a preset, generate one from your own website, and check any text for AI habits.";

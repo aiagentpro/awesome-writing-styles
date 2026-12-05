@@ -56,9 +56,9 @@ if (promptIndex === -1 || !pair) {
 const shorter = Math.round((1 - bench.after.words / bench.before.words) * 100);
 const social = renderSocialSvg({
   label: "awesome-writing-styles",
-  headline: ["Stop your AI", "writing like AI."],
-  subline: `${bench.styles} drop-in WRITING.md styles for Claude Code, Codex, Cursor and Copilot.`,
-  command: "npx awesome-writing-styles add <style>",
+  headline: ["Give your AI agent", "your style guide."],
+  subline: "Generate one from your own site, or start from a preset. Works in Claude Code, Codex, Cursor and Copilot.",
+  command: "npx awesome-writing-styles init <url>",
   stats: [
     { value: `${bench.before.matches} \u2192 ${bench.after.matches}`, label: "slop patterns" },
     { value: `${bench.before.exclamations} \u2192 ${bench.after.exclamations}`, label: "exclamations" },
@@ -67,7 +67,7 @@ const social = renderSocialSvg({
   footnote: `${bench.before.answers} answers, same model, with and without a style`,
   prompt: input.prompts[promptIndex]!.title,
   before: { title: "Without a style", text: pair.before },
-  after: { title: `With ${SOCIAL_STYLE}`, text: pair.after },
+  after: { title: `With the ${SOCIAL_STYLE} preset`, text: pair.after },
   flagged: [...new Set(checkText(pair.before, patterns).map((f) => f.match))],
 });
 writeFileSync(path.join(out, "social-preview.svg"), social);

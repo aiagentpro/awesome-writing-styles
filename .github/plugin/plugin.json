@@ -1,7 +1,7 @@
 {
   "name": "awesome-writing-styles",
-  "description": "Rewrite any text in a chosen writing style, or in your project's own WRITING.md, so it stops sounding like AI.",
-  "version": "1.1.0",
+  "description": "Rewrite any text to follow your project's WRITING.md style guide, or one of 30 presets, so it sounds like your product instead of like AI.",
+  "version": "1.1.1",
   "author": {
     "name": "awesome-writing-styles contributors",
     "url": "https://github.com/aiagentpro/awesome-writing-styles"

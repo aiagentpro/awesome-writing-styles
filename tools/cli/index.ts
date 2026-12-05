@@ -8,7 +8,7 @@ import { findContentRoot, findToolsRoot } from "../lib/paths.js";
 import { parseArgs, terminalIo, type Io } from "./args.js";
 import { add, check, init, list } from "./commands.js";
 
-const HELP = `awesome-writing-styles: stop your AI writing like AI. Pick a voice for it instead.
+const HELP = `awesome-writing-styles: give your AI agent your style guide.
 
 Usage:
   npx awesome-writing-styles list

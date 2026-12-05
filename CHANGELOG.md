@@ -4,10 +4,12 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-05
+
 ### Changed
 
-- The tagline and summary lead with the outcome, not with brands: "Stop your AI writing like AI. Pick a voice for it instead." Brand names stay inside the list as reference points.
-- The social preview names no brand. It shows the benchmark and the same release note written without a style and with `plain-english`.
+- Repositioned as a style guide your agent follows: "Give your AI agent your style guide." The README quick start leads with generating one from your own site (`init`), then the presets (`add`), then checking text (`check`). Brand names stay inside the list as reference points, never in the headline.
+- The social preview names no brand. It shows the benchmark and the same release note written without a style and with the `plain-english` preset.
 
 ### Added
 
