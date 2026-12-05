@@ -10,6 +10,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Simplified Chinese and Japanese READMEs. The validator checks that each one lists every style.
 - `add` says which tools it sets up: Claude Code through `CLAUDE.md`, Codex and Cursor through `AGENTS.md`.
 - `BENCHMARK.md` and `data/benchmark.json`: anti-slop pattern matches, exclamation marks and length for every example answer, with and without a style, with a one-line summary in each README. Generated from the committed examples, so anyone can rerun it.
+- GitHub Copilot plugin: `.github/plugin/` manifests, generated from the Claude Code ones and versioned with them.
+- A website for GitHub Pages (`npm run site`) with every style answering every standard prompt, deployed by the `pages` workflow.
+- A Hugging Face dataset (`npm run dataset`) with every style, every example and the benchmark, uploaded by the `huggingface` workflow once `HF_DATASET_REPO` and `HF_TOKEN` are set.
 
 ## [1.0.0] - 2026-12-02
 

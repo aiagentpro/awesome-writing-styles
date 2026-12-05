@@ -164,6 +164,15 @@ The plugin adds a `writing-style` skill that rewrites any text in a chosen style
 
 Then ask in plain words, for example "Rewrite this error message in the gov-uk-inspired style" or "Make this release note sound less like AI". The skill keeps every fact, number and link from your original.
 
+### GitHub Copilot plugin
+
+The same skill installs in GitHub Copilot CLI:
+
+```sh
+copilot plugin marketplace add aiagentpro/awesome-writing-styles
+copilot plugin install awesome-writing-styles@awesome-writing-styles
+```
+
 ### For tool builders
 
 Two generated files make the collection easy to read by machine. [`data/styles.json`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json) lists every style with its slug, name, category and one-line description. [`llms.txt`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/llms.txt) gives the same list with raw links, for agents that fetch it directly. Each style is also available at a stable raw URL: `https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/<slug>/WRITING.md`.
@@ -207,6 +216,7 @@ WRITING.template.md     The 9-section template for writing a new style
 prompts/                The 6 standard prompts used to generate every examples.md
 skills/writing-style/   The Claude Code skill behind the plugin
 .claude-plugin/         Plugin and marketplace manifests for Claude Code
+.github/plugin/         Generated: the same manifests for GitHub Copilot
 data/styles.json        Generated index of every style
 data/benchmark.json     Generated benchmark results as data
 llms.txt                Generated list for agents and LLM tools
