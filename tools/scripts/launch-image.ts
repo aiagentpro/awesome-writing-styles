@@ -1,18 +1,21 @@
-// Writes docs/launch/error-message-grid.svg (phone-sized launch image) and docs/launch/social-preview.svg
-// (1280 by 640, for GitHub's social preview) from generated examples (prompt 1, the declined card).
+// Writes docs/launch/error-message-grid.svg (phone-sized launch image, prompt 1, the declined card) and
+// docs/launch/social-preview.svg (1280 by 640, for GitHub's social preview). The social preview names no
+// brand: it shows the benchmark and one brand-free style's answer next to the same model without a style.
 // Usage: npm run launch-image -- [slug slug ...]   (default: the 6 styles below)
 // Fails if any chosen style has no examples.md yet, so the image never shows invented text.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { checkText, loadPatterns } from "../lib/antislop.js";
+import { runBenchmark } from "../lib/benchmark.js";
+import { loadGalleryInput } from "../lib/gallery.js";
 import { readExample, renderLaunchSvg, renderSocialSvg } from "../lib/launch.js";
 import { findRepoRoot } from "../lib/paths.js";
 import { TAGLINE } from "../lib/project.js";
 import { loadStandardPrompts } from "../lib/prompts.js";
 import { loadStyle } from "../lib/styles.js";
 
-// The social preview shows the first 3, which match the tagline: Stripe, Apple and GOV.UK.
-const DEFAULT = ["stripe-inspired", "apple-inspired", "gov-uk-inspired", "mailchimp-inspired", "monzo-inspired", "plain-english"];
+const DEFAULT = ["plain-english", "friendly-casual", "stripe-inspired", "apple-inspired", "mailchimp-inspired", "monzo-inspired"];
 const root = findRepoRoot();
 const slugs = process.argv.slice(2).length ? process.argv.slice(2) : DEFAULT;
 const prompt = loadStandardPrompts(root).prompts[0]!;
@@ -37,6 +40,35 @@ for (const slug of slugs) {
 const out = path.join(root, "docs", "launch");
 mkdirSync(out, { recursive: true });
 writeFileSync(path.join(out, "error-message-grid.svg"), renderLaunchSvg({ tagline: TAGLINE, prompt: prompt.prompt, generic: generic!, styles }));
-const social = renderSocialSvg({ tagline: TAGLINE, prompt: prompt.prompt, generic: generic!, styles: styles.slice(0, 3) });
+
+// Social preview: a brand-free archetype, on the prompt where the unstyled answer shows the most habits.
+const SOCIAL_STYLE = "plain-english";
+const SOCIAL_PROMPT = "search-release-note";
+const input = loadGalleryInput(root);
+const patterns = loadPatterns(root);
+const bench = runBenchmark(input, patterns);
+const promptIndex = input.prompts.findIndex((p) => p.id === SOCIAL_PROMPT);
+const pair = readExample(input.examples.get(SOCIAL_STYLE) ?? "", promptIndex + 1);
+if (promptIndex === -1 || !pair) {
+  console.error(`No ${SOCIAL_PROMPT} example for ${SOCIAL_STYLE}.`);
+  process.exit(1);
+}
+const shorter = Math.round((1 - bench.after.words / bench.before.words) * 100);
+const social = renderSocialSvg({
+  label: "awesome-writing-styles",
+  headline: ["Stop your AI", "writing like AI."],
+  subline: `${bench.styles} drop-in WRITING.md styles for Claude Code, Codex, Cursor and Copilot.`,
+  command: "npx awesome-writing-styles add <style>",
+  stats: [
+    { value: `${bench.before.matches} \u2192 ${bench.after.matches}`, label: "slop patterns" },
+    { value: `${bench.before.exclamations} \u2192 ${bench.after.exclamations}`, label: "exclamations" },
+    { value: `${shorter}%`, label: "shorter" },
+  ],
+  footnote: `${bench.before.answers} answers, same model, with and without a style`,
+  prompt: input.prompts[promptIndex]!.title,
+  before: { title: "Without a style", text: pair.before },
+  after: { title: `With ${SOCIAL_STYLE}`, text: pair.after },
+  flagged: [...new Set(checkText(pair.before, patterns).map((f) => f.match))],
+});
 writeFileSync(path.join(out, "social-preview.svg"), social);
 console.log("Wrote docs/launch/error-message-grid.svg and docs/launch/social-preview.svg");

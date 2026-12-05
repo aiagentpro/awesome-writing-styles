@@ -1,6 +1,6 @@
 # Awesome Writing Styles [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI.
+> Drop-in WRITING.md files that give AI coding agents a clear, consistent voice, so they stop writing like AI.
 
 [![npm version](https://img.shields.io/npm/v/awesome-writing-styles?logo=npm&color=cb3837)](https://www.npmjs.com/package/awesome-writing-styles) [![npm downloads](https://img.shields.io/npm/dm/awesome-writing-styles?logo=npm&label=downloads)](https://npmtrends.com/awesome-writing-styles) [![Styles](https://img.shields.io/badge/styles-30-2ea44f)](data/styles.json) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757?logo=claude&logoColor=white)](#claude-code-plugin) [![Works with](https://img.shields.io/badge/works_with-Codex_%C2%B7_Cursor_%C2%B7_Copilot_%C2%B7_Gemini-555)](#agent-setup) [![Content licence: CC0 1.0](https://img.shields.io/badge/content-CC0_1.0-lightgrey)](LICENSE) [![CLI licence: MIT](https://img.shields.io/badge/CLI-MIT-blue)](tools/LICENSE) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aiagentpro/awesome-writing-styles/badge)](https://scorecard.dev/viewer/?uri=github.com/aiagentpro/awesome-writing-styles) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing) [![GitHub stars](https://img.shields.io/github/stars/aiagentpro/awesome-writing-styles?style=social)](https://github.com/aiagentpro/awesome-writing-styles/stargazers)
 
@@ -176,6 +176,8 @@ copilot plugin install awesome-writing-styles@awesome-writing-styles
 ### For tool builders
 
 Two generated files make the collection easy to read by machine. [`data/styles.json`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json) lists every style with its slug, name, category and one-line description. [`llms.txt`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/llms.txt) gives the same list with raw links, for agents that fetch it directly. Each style is also available at a stable raw URL: `https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/<slug>/WRITING.md`.
+
+The same content is a [Hugging Face dataset](https://huggingface.co/datasets/vksagent/awesome-writing-styles) with two configs: `styles` (every full `WRITING.md`) and `examples` (every before and after answer), plus the benchmark. It updates automatically from `main`.
 
 ## What is in a style
 

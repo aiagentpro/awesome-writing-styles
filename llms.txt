@@ -1,6 +1,6 @@
 # Awesome Writing Styles
 
-> Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI. Make AI write like Stripe, Apple or GOV.UK, not like AI.
+> Drop-in WRITING.md files that give AI coding agents a clear, consistent voice, so they stop writing like AI. Stop your AI writing like AI. Pick a voice for it instead.
 
 Each style is one WRITING.md file with the same 9 sections: voice, tone by situation, vocabulary, sentences and rhythm, formatting, surface guides, do and don't, anti-slop rules, and an agent guide with a self-check. To use one, put it in the project root and add "Follow WRITING.md for all user-facing text" to CLAUDE.md or AGENTS.md, or run `npx awesome-writing-styles add <slug>`.
 
@@ -69,4 +69,5 @@ Styles named "-inspired" describe publicly observable writing patterns and are n
 ## Optional
 
 - [styles.json](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json): Every style as structured data.
+- [Hugging Face dataset](https://huggingface.co/datasets/vksagent/awesome-writing-styles): Every style, every before and after example and the benchmark, as a dataset.
 - [Standard prompts](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/prompts/standard-prompts.yaml): The 6 prompts used for every style's before and after examples.

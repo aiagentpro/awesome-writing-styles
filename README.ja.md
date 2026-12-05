@@ -1,6 +1,6 @@
 # Awesome Writing Styles [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> そのまま置くだけの WRITING.md ファイルで、AI コーディングエージェントに AI らしい文章ではなく、文章に定評のある企業のような文章を書かせる。
+> そのまま置くだけの WRITING.md ファイルで、AI コーディングエージェントに明確で一貫した文体を与え、AI らしい文章から抜け出させる。
 
 [![npm version](https://img.shields.io/npm/v/awesome-writing-styles?logo=npm&color=cb3837)](https://www.npmjs.com/package/awesome-writing-styles) [![Styles](https://img.shields.io/badge/styles-30-2ea44f)](data/styles.json) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757?logo=claude&logoColor=white)](#claude-code-plugin) [![Content licence: CC0 1.0](https://img.shields.io/badge/content-CC0_1.0-lightgrey)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/aiagentpro/awesome-writing-styles?style=social)](https://github.com/aiagentpro/awesome-writing-styles/stargazers)
 
