@@ -5,15 +5,15 @@
     "url": "https://github.com/aiagentpro/awesome-writing-styles"
   },
   "metadata": {
-    "description": "Drop-in WRITING.md files and a writing-style skill that give AI a clear, consistent voice, so it stops writing like AI.",
-    "version": "1.1.0"
+    "description": "WRITING.md style guides your AI agent follows, from 30 presets or your own website, and a skill that rewrites any text to match.",
+    "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "awesome-writing-styles",
       "source": "./",
       "description": "The writing-style skill: rewrite text in one of 30 styles, or in your project's own WRITING.md.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "productivity",
       "keywords": ["writing", "ux-writing", "brand-voice"]
     }

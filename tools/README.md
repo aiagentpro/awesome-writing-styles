@@ -1,6 +1,6 @@
 # awesome-writing-styles
 
-Stop your AI writing like AI. Pick a voice for it instead. This package is the command line tool for the [Awesome Writing Styles](https://github.com/aiagentpro/awesome-writing-styles#readme) collection of drop-in `WRITING.md` files for Claude Code, Codex and Cursor.
+Give your AI agent your style guide. Start from a preset, generate one from your own website with `init`, and check any text for AI habits with `check`. This package is the command line tool for the [Awesome Writing Styles](https://github.com/aiagentpro/awesome-writing-styles#readme) collection of drop-in `WRITING.md` files for Claude Code, Codex and Cursor.
 
 ```sh
 npx awesome-writing-styles list                     # every style, by category
