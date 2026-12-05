@@ -4,6 +4,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Added
 
 - `GALLERY.md`: every style answering all 6 standard prompts, generated from the examples, and a gallery of featured styles at the top of each README, kept in sync by `npm run build-data`.

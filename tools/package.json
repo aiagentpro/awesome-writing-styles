@@ -1,6 +1,6 @@
 {
   "name": "awesome-writing-styles",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI.",
   "license": "MIT",
   "type": "module",
