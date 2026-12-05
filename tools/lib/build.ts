@@ -1,4 +1,4 @@
-// Builds the generated outputs: data/styles.json and llms.txt. Never the README.
+// Builds data/styles.json and llms.txt. The gallery and README gallery blocks are built in gallery.ts.
 // Output is deterministic: no timestamps, stable ordering, so CI can check it is up to date.
 
 import { CATEGORIES, type Style } from "./styles.js";
@@ -53,6 +53,7 @@ export function buildLlmsTxt(styles: Style[]): string {
     "## Docs",
     "",
     `- [README](${REPO_URL}#readme): The list, with how to use a style.`,
+    `- [Gallery](${RAW_BASE}/GALLERY.md): Every style answering the same 6 prompts, for comparing styles.`,
     `- [WRITING.md template](${RAW_BASE}/WRITING.template.md): The 9-section format with guidance for each section.`,
     `- [Anti-slop baseline](${RAW_BASE}/anti-slop/BASELINE.md): Patterns every style bans, with examples.`,
     `- [Contribution guidelines](${RAW_BASE}/contributing.md): How to add or improve a style.`,

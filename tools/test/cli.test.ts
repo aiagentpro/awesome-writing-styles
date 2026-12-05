@@ -46,6 +46,7 @@ describe("add", () => {
     const shown = io.output.join("\n");
     assert.match(shown, /Create WRITING\.md/);
     assert.match(shown, /\+ # Writing style: Acme-inspired/);
+    assert.match(shown, /Claude Code reads CLAUDE\.md\. Codex and Cursor read AGENTS\.md\./);
   });
 
   it("appends to existing agent files without touching their content, and is idempotent", async () => {

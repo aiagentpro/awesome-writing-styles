@@ -128,3 +128,27 @@ export function checkReadme(text: string, styles: StyleMeta[]): Issue[] {
   }
   return issues.sort((a, b) => a.line - b.line);
 }
+
+/**
+ * Checks a translated README (README.zh-CN.md, README.ja.md). Translations are hand-written and may lag
+ * the English README in wording, but must list every style, link back to English and keep the gallery block.
+ */
+export function checkTranslation(text: string, styles: StyleMeta[], galleryStart: string, galleryEnd: string): Issue[] {
+  const lines = text.split("\n");
+  const issues: Issue[] = [];
+  const fail = (line: number, message: string) => issues.push({ line, message });
+  if (lines[0] !== README_TITLE) fail(1, `First line must be: ${README_TITLE}`);
+  if (!text.includes("](README.md)")) fail(0, "Link back to the English README.md in the language switcher.");
+  if (!text.includes(galleryStart) || !text.includes(galleryEnd)) fail(0, "Keep the gallery markers; the build fills the block between them.");
+  for (const s of styles) {
+    if (!text.includes(`](${STYLE_LINK_BASE}${s.slug}/WRITING.md)`)) fail(0, `Style ${s.slug} is not listed. Add it, with the English descriptor if you cannot translate it.`);
+  }
+  return issues;
+}
+
+/** The English README must link every translation that exists. */
+export function checkTranslationLinks(readme: string, translations: string[]): Issue[] {
+  return translations
+    .filter((file) => !readme.includes(`](${file})`))
+    .map((file) => ({ line: 0, message: `Link ${file} from the language switcher.` }));
+}

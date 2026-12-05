@@ -6,7 +6,7 @@ import { checkText, loadPatterns, styleAvoidPatterns } from "../lib/antislop.js"
 import { loadConfig } from "../lib/config.js";
 import { generateWriting, type InitPrompts } from "../lib/init.js";
 import { createCompleter, type Complete } from "../lib/llm.js";
-import { applyPlan, describePlan, planInstall, type FileChange } from "../lib/plan.js";
+import { AGENT_NOTE, applyPlan, describePlan, planInstall, type FileChange } from "../lib/plan.js";
 import { loadPromptTemplate } from "../lib/prompts.js";
 import { readSite, type Fetcher } from "../lib/site.js";
 import { CATEGORIES, listStyleSlugs, loadAllStyles, loadStyle } from "../lib/styles.js";
@@ -71,7 +71,7 @@ export async function add(root: string, args: Parsed, io: Io): Promise<number> {
   }
   const dir = path.resolve(io.cwd, typeof args.flags.dir === "string" ? args.flags.dir : ".");
   const style = loadStyle(root, slug);
-  io.out(`Adding ${style.meta.name} to ${dir}\n`);
+  io.out(`Adding ${style.meta.name} to ${dir}. ${AGENT_NOTE}\n`);
   return confirmAndApply(dir, planInstall(dir, style.writing), args, io);
 }
 
