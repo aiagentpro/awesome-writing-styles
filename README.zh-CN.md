@@ -137,6 +137,15 @@ Follow WRITING.md for all user-facing text.
 
 然后直接用自然语言提出要求，例如 "Rewrite this error message in the gov-uk-inspired style"。
 
+### GitHub Copilot 插件
+
+同一个技能也可以安装到 GitHub Copilot CLI：
+
+```sh
+copilot plugin marketplace add aiagentpro/awesome-writing-styles
+copilot plugin install awesome-writing-styles@awesome-writing-styles
+```
+
 ## 每个风格包含什么
 
 每个风格文件夹都有相同的三个文件：`WRITING.md`（风格本身，150 到 400 行，助手读取的就是它）、`examples.md`（同一模型在有无风格时对 [6 个标准提示词](prompts/standard-prompts.yaml) 的回答）和 `meta.yaml`（名称、分类、简介以及参考的公开页面）。

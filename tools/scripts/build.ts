@@ -1,6 +1,6 @@
-// Writes data/styles.json, data/benchmark.json, llms.txt, GALLERY.md and BENCHMARK.md from the style
-// folders, and refreshes the gallery and benchmark blocks between their markers in README.md and its
-// translations. Nothing else in a README is touched.
+// Writes data/styles.json, data/benchmark.json, llms.txt, GALLERY.md, BENCHMARK.md and the Copilot
+// plugin manifests in .github/plugin/ (mirrored from .claude-plugin/) from the style folders, and
+// refreshes the gallery and benchmark blocks between their markers in README.md and its translations. Nothing else in a README is touched.
 // Usage: npm run build-data        (write the files)
 //        npm run check-data        (fail if the committed files are out of date; used in CI)
 
@@ -9,17 +9,14 @@ import path from "node:path";
 import { loadPatterns } from "../lib/antislop.js";
 import { BENCHMARK_END, BENCHMARK_START, buildBenchmarkJson, renderBenchmarkPage, renderReadmeBenchmark, runBenchmark } from "../lib/benchmark.js";
 import { buildLlmsTxt, buildStylesJson } from "../lib/build.js";
-import { README_LANGUAGES, renderGalleryPage, renderReadmeGallery, replaceGalleryBlock, replaceMarkedBlock } from "../lib/gallery.js";
+import { loadGalleryInput, README_LANGUAGES, renderGalleryPage, renderReadmeGallery, replaceGalleryBlock, replaceMarkedBlock } from "../lib/gallery.js";
 import { findRepoRoot } from "../lib/paths.js";
-import { loadStandardPrompts } from "../lib/prompts.js";
-import { loadAllStyles } from "../lib/styles.js";
+import { buildCopilotMarketplace, buildCopilotPlugin } from "../lib/distribution.js";
 
 const root = findRepoRoot();
-const styles = loadAllStyles(root);
-const examples = new Map(
-  styles.filter((s) => s.hasExamples).map((s) => [s.slug, readFileSync(path.join(s.dir, "examples.md"), "utf8")] as const),
-);
-const gallery = { styles, prompts: loadStandardPrompts(root).prompts, examples };
+const gallery = loadGalleryInput(root);
+const styles = gallery.styles;
+const readJson = (file: string) => JSON.parse(readFileSync(path.join(root, file), "utf8"));
 const benchmark = runBenchmark(gallery, loadPatterns(root));
 
 const outputs: [string, string][] = [
@@ -28,6 +25,8 @@ const outputs: [string, string][] = [
   ["llms.txt", buildLlmsTxt(styles)],
   ["GALLERY.md", renderGalleryPage(gallery)],
   ["BENCHMARK.md", renderBenchmarkPage(benchmark)],
+  [path.join(".github", "plugin", "plugin.json"), buildCopilotPlugin(readJson(path.join(".claude-plugin", "plugin.json")))],
+  [path.join(".github", "plugin", "marketplace.json"), buildCopilotMarketplace(readJson(path.join(".claude-plugin", "marketplace.json")))],
 ];
 const errors: string[] = [];
 for (const [file, lang] of README_LANGUAGES) {
@@ -58,7 +57,9 @@ if (process.argv.includes("--check")) {
   }
   console.log("Generated files are up to date.");
 } else {
-  mkdirSync(path.join(root, "data"), { recursive: true });
-  for (const [file, text] of outputs) writeFileSync(path.join(root, file), text);
+  for (const [file, text] of outputs) {
+    mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
+    writeFileSync(path.join(root, file), text);
+  }
   console.log(`Wrote ${outputs.map(([f]) => f).join(", ")} for ${styles.length} styles.`);
 }

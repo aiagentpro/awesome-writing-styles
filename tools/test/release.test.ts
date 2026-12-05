@@ -51,7 +51,7 @@ describe("bump-version", () => {
   function copyRoot(): string {
     const root = mkdtempSync(path.join(tmpdir(), "aws-bump-"));
     mkdirSync(path.join(root, "tools"));
-    for (const f of ["tools/package.json", "tools/package-lock.json", ".claude-plugin"]) {
+    for (const f of ["tools/package.json", "tools/package-lock.json", ".claude-plugin", ".github/plugin"]) {
       cpSync(path.join(REPO_ROOT, f), path.join(root, f), { recursive: true });
     }
     return root;
@@ -68,6 +68,10 @@ describe("bump-version", () => {
     const market = readJson(root, ".claude-plugin/marketplace.json");
     assert.equal(market.metadata.version, "9.8.7");
     assert.equal(market.plugins[0].version, "9.8.7");
+    assert.equal(readJson(root, ".github/plugin/plugin.json").version, "9.8.7");
+    const copilot = readJson(root, ".github/plugin/marketplace.json");
+    assert.equal(copilot.metadata.version, "9.8.7");
+    assert.equal(copilot.plugins[0].version, "9.8.7");
   });
 
   it("rejects something that is not a version", () => {

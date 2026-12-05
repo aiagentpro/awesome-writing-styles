@@ -137,6 +137,15 @@ Follow WRITING.md for all user-facing text.
 
 あとは "Rewrite this error message in the gov-uk-inspired style" のように普通の言葉で頼んでください。
 
+### GitHub Copilot プラグイン
+
+同じスキルを GitHub Copilot CLI にもインストールできます。
+
+```sh
+copilot plugin marketplace add aiagentpro/awesome-writing-styles
+copilot plugin install awesome-writing-styles@awesome-writing-styles
+```
+
 ## スタイルの中身
 
 各スタイルのフォルダには同じ 3 つのファイルがあります。`WRITING.md`（スタイル本体、150 から 400 行、エージェントが読むファイル）、`examples.md`（[6 つの標準プロンプト](prompts/standard-prompts.yaml) に対する、同じモデルのスタイルありとなしの回答）、`meta.yaml`（名前、カテゴリ、説明、参考にした公開ページ）です。
