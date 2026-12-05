@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: "If you use these writing styles in research, please cite the repository."
 title: "Awesome Writing Styles"
-abstract: "Drop-in WRITING.md files that make AI coding agents write like well-written companies instead of like AI."
+abstract: "Drop-in WRITING.md files that give AI coding agents a clear, consistent voice, so they stop writing like AI."
 type: dataset
 authors:
   - name: "awesome-writing-styles contributors"
