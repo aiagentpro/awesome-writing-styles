@@ -2,7 +2,7 @@
 
 Do people prefer text written with a style file over the same model's text without one? This page sets out how we test that, and the results go here whatever they show.
 
-**Status:** not run yet. Results will be added before launch.
+**Status:** not run yet. Results will be published on this page when it has run. Until then, the [benchmark](../BENCHMARK.md) is the only measurement, and it counts patterns rather than asking people.
 
 ## Method
 

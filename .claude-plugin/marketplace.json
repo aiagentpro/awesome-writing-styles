@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Drop-in WRITING.md files and a writing-style skill that make AI write like well-written companies instead of like AI.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "awesome-writing-styles",
       "source": "./",
       "description": "The writing-style skill: rewrite text in one of 30 styles, or in your project's own WRITING.md.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity",
       "keywords": ["writing", "ux-writing", "brand-voice"]
     }
