@@ -1,0 +1,1854 @@
+{
+  "version": 1,
+  "models": [
+    "claude-opus-5-5 via Claude Code"
+  ],
+  "dates": [
+    "2026-12-01"
+  ],
+  "prompts": 6,
+  "styles": 30,
+  "patterns": [
+    {
+      "id": "em-or-en-dash",
+      "rule": "rhythm",
+      "message": "Em or en dash. Use a comma, a full stop or a plain hyphen."
+    },
+    {
+      "id": "filler-opener",
+      "rule": "filler",
+      "message": "Filler opener. Start with the point."
+    },
+    {
+      "id": "filler-closer",
+      "rule": "filler",
+      "message": "Filler closer. End after the last useful sentence."
+    },
+    {
+      "id": "staged-contrast",
+      "rule": "staged-contrast",
+      "message": "Staged contrast (\"not just X, it's Y\"). Say what the thing is."
+    },
+    {
+      "id": "inflated-word",
+      "rule": "inflated",
+      "message": "Inflated word. Use the plain word."
+    },
+    {
+      "id": "journey-metaphor",
+      "rule": "inflated",
+      "message": "\"Journey\" as a metaphor. Name the actual steps."
+    },
+    {
+      "id": "hype-adjective",
+      "rule": "hype",
+      "message": "Hype word. Back it with a fact, or remove it."
+    },
+    {
+      "id": "over-apology",
+      "rule": "apology",
+      "message": "Over-apology. Apologise once, plainly, and only if we caused it."
+    },
+    {
+      "id": "stacked-hedge",
+      "rule": "hedging",
+      "message": "Stacked hedge. Say what is true, or say what is unknown."
+    },
+    {
+      "id": "empty-summary",
+      "rule": "summary",
+      "message": "Empty summary. Cut it unless it saves the reader time."
+    },
+    {
+      "id": "exclamation-run",
+      "rule": "formatting",
+      "message": "Repeated exclamation marks."
+    },
+    {
+      "id": "oops",
+      "rule": "filler",
+      "message": "Cute error opener. Say what happened and what to do."
+    },
+    {
+      "id": "emoji-bullet",
+      "rule": "formatting",
+      "message": "Emoji as a bullet. Start the line with the key word."
+    }
+  ],
+  "before": {
+    "answers": 180,
+    "words": 20207,
+    "exclamations": 73,
+    "matches": 16,
+    "flagged": 16,
+    "byPattern": {
+      "em-or-en-dash": 4,
+      "filler-opener": 0,
+      "filler-closer": 0,
+      "staged-contrast": 0,
+      "inflated-word": 0,
+      "journey-metaphor": 0,
+      "hype-adjective": 12,
+      "over-apology": 0,
+      "stacked-hedge": 0,
+      "empty-summary": 0,
+      "exclamation-run": 0,
+      "oops": 0,
+      "emoji-bullet": 0
+    }
+  },
+  "after": {
+    "answers": 180,
+    "words": 12794,
+    "exclamations": 2,
+    "matches": 0,
+    "flagged": 0,
+    "byPattern": {
+      "em-or-en-dash": 0,
+      "filler-opener": 0,
+      "filler-closer": 0,
+      "staged-contrast": 0,
+      "inflated-word": 0,
+      "journey-metaphor": 0,
+      "hype-adjective": 0,
+      "over-apology": 0,
+      "stacked-hedge": 0,
+      "empty-summary": 0,
+      "exclamation-run": 0,
+      "oops": 0,
+      "emoji-bullet": 0
+    }
+  },
+  "byPrompt": [
+    {
+      "id": "card-declined",
+      "name": "Card payment declined",
+      "before": {
+        "answers": 30,
+        "words": 484,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 760,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "empty-dashboard",
+      "name": "Empty dashboard",
+      "before": {
+        "answers": 30,
+        "words": 673,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 631,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "welcome-email",
+      "name": "Welcome email",
+      "before": {
+        "answers": 30,
+        "words": 7756,
+        "exclamations": 49,
+        "matches": 4,
+        "flagged": 4,
+        "byPattern": {
+          "em-or-en-dash": 4,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 4885,
+        "exclamations": 1,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "pricing-headline",
+      "name": "Pricing page headline",
+      "before": {
+        "answers": 30,
+        "words": 771,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 879,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "api-docs-intro",
+      "name": "API docs opening",
+      "before": {
+        "answers": 30,
+        "words": 3316,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 1922,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "search-release-note",
+      "name": "Search release note",
+      "before": {
+        "answers": 30,
+        "words": 7207,
+        "exclamations": 24,
+        "matches": 12,
+        "flagged": 12,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 12,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 30,
+        "words": 3717,
+        "exclamations": 1,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    }
+  ],
+  "byStyle": [
+    {
+      "id": "cloudflare-inspired",
+      "name": "Cloudflare-inspired",
+      "before": {
+        "answers": 6,
+        "words": 662,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 719,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "github-inspired",
+      "name": "GitHub-inspired",
+      "before": {
+        "answers": 6,
+        "words": 710,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 478,
+        "exclamations": 1,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "linear-inspired",
+      "name": "Linear-inspired",
+      "before": {
+        "answers": 6,
+        "words": 612,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 361,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "stripe-inspired",
+      "name": "Stripe-inspired",
+      "before": {
+        "answers": 6,
+        "words": 628,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 572,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "twilio-inspired",
+      "name": "Twilio-inspired",
+      "before": {
+        "answers": 6,
+        "words": 624,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 400,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "vercel-inspired",
+      "name": "Vercel-inspired",
+      "before": {
+        "answers": 6,
+        "words": 653,
+        "exclamations": 1,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 1,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 198,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "gov-uk-inspired",
+      "name": "GOV.UK-inspired",
+      "before": {
+        "answers": 6,
+        "words": 784,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 320,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "monzo-inspired",
+      "name": "Monzo-inspired",
+      "before": {
+        "answers": 6,
+        "words": 686,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 416,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "nhs-inspired",
+      "name": "NHS-inspired",
+      "before": {
+        "answers": 6,
+        "words": 665,
+        "exclamations": 2,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 435,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "wise-inspired",
+      "name": "Wise-inspired",
+      "before": {
+        "answers": 6,
+        "words": 706,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 455,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "duolingo-inspired",
+      "name": "Duolingo-inspired",
+      "before": {
+        "answers": 6,
+        "words": 713,
+        "exclamations": 1,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 305,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "headspace-inspired",
+      "name": "Headspace-inspired",
+      "before": {
+        "answers": 6,
+        "words": 658,
+        "exclamations": 2,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 396,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "mailchimp-inspired",
+      "name": "Mailchimp-inspired",
+      "before": {
+        "answers": 6,
+        "words": 691,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 433,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "slack-inspired",
+      "name": "Slack-inspired",
+      "before": {
+        "answers": 6,
+        "words": 617,
+        "exclamations": 1,
+        "matches": 2,
+        "flagged": 2,
+        "byPattern": {
+          "em-or-en-dash": 1,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 429,
+        "exclamations": 1,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "spotify-inspired",
+      "name": "Spotify-inspired",
+      "before": {
+        "answers": 6,
+        "words": 680,
+        "exclamations": 1,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 1,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 317,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "airbnb-inspired",
+      "name": "Airbnb-inspired",
+      "before": {
+        "answers": 6,
+        "words": 698,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 441,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "apple-inspired",
+      "name": "Apple-inspired",
+      "before": {
+        "answers": 6,
+        "words": 696,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 282,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "notion-inspired",
+      "name": "Notion-inspired",
+      "before": {
+        "answers": 6,
+        "words": 585,
+        "exclamations": 2,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 544,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "atlassian-inspired",
+      "name": "Atlassian-inspired",
+      "before": {
+        "answers": 6,
+        "words": 713,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 434,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "microsoft-inspired",
+      "name": "Microsoft-inspired",
+      "before": {
+        "answers": 6,
+        "words": 763,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 376,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "shopify-inspired",
+      "name": "Shopify-inspired",
+      "before": {
+        "answers": 6,
+        "words": 683,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 452,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "37signals-inspired",
+      "name": "37signals-inspired",
+      "before": {
+        "answers": 6,
+        "words": 729,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 459,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "economist-inspired",
+      "name": "Economist-inspired",
+      "before": {
+        "answers": 6,
+        "words": 668,
+        "exclamations": 2,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 493,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "patagonia-inspired",
+      "name": "Patagonia-inspired",
+      "before": {
+        "answers": 6,
+        "words": 706,
+        "exclamations": 3,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 724,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "friendly-casual",
+      "name": "Friendly casual",
+      "before": {
+        "answers": 6,
+        "words": 683,
+        "exclamations": 2,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 295,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "luxury-understated",
+      "name": "Luxury understated",
+      "before": {
+        "answers": 6,
+        "words": 632,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 274,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "plain-english",
+      "name": "Plain English",
+      "before": {
+        "answers": 6,
+        "words": 605,
+        "exclamations": 1,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 281,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "playful",
+      "name": "Playful",
+      "before": {
+        "answers": 6,
+        "words": 587,
+        "exclamations": 2,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 354,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "regulated-compliant",
+      "name": "Regulated and compliant",
+      "before": {
+        "answers": 6,
+        "words": 679,
+        "exclamations": 3,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 1,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 690,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    },
+    {
+      "id": "technical-precise",
+      "name": "Technical precise",
+      "before": {
+        "answers": 6,
+        "words": 691,
+        "exclamations": 2,
+        "matches": 1,
+        "flagged": 1,
+        "byPattern": {
+          "em-or-en-dash": 1,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      },
+      "after": {
+        "answers": 6,
+        "words": 461,
+        "exclamations": 0,
+        "matches": 0,
+        "flagged": 0,
+        "byPattern": {
+          "em-or-en-dash": 0,
+          "filler-opener": 0,
+          "filler-closer": 0,
+          "staged-contrast": 0,
+          "inflated-word": 0,
+          "journey-metaphor": 0,
+          "hype-adjective": 0,
+          "over-apology": 0,
+          "stacked-hedge": 0,
+          "empty-summary": 0,
+          "exclamation-run": 0,
+          "oops": 0,
+          "emoji-bullet": 0
+        }
+      }
+    }
+  ]
+}

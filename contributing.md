@@ -16,7 +16,7 @@ Thank you for helping. This list is curated, so every style is researched, writt
 2. Create `styles/<slug>/` and copy [`WRITING.template.md`](WRITING.template.md) into it as `WRITING.md`.
 3. Fill in all 9 sections in order. The template explains what goes in each one.
 4. Add `styles/<slug>/meta.yaml`. Copy the shape from any existing style and list at least two public pages you studied under `references`.
-5. Add the style to the right category in [README.md](README.md), at the bottom of the category, in the form `- [Name](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/<slug>/WRITING.md) - Description.` Use the full URL: awesome-lint rejects relative links in list items. If the total number of styles changes, update the `styles` badge at the top too.
+5. Add the style to the right category in [README.md](README.md), at the bottom of the category, in the form `- [Name](https://github.com/aiagentpro/awesome-writing-styles/blob/main/styles/<slug>/WRITING.md) - Description.` Use the full URL: awesome-lint rejects relative links in list items. If the total number of styles changes, update the `styles` badge at the top too. Add the same entry to [README.zh-CN.md](README.zh-CN.md) and [README.ja.md](README.ja.md) under the matching category. A translated description is welcome; if you cannot write one, use the English descriptor and a maintainer will translate it. The validator fails if a translation is missing a style.
 6. Run the checks (see below) and open a pull request.
 
 A maintainer adds the `regenerate-examples` label, which generates `examples.md` for your style from the [6 standard prompts](prompts/standard-prompts.yaml).
@@ -39,6 +39,7 @@ cd tools
 npm ci
 npm run validate          # format, rules, meta.yaml and README checks
 npm test                  # tool tests
+npm run build-data        # regenerate data/styles.json, llms.txt, GALLERY.md and the README gallery blocks
 ```
 
 `npm run ci` runs everything that CI runs.
