@@ -7,6 +7,8 @@ import { diffLines, formatDiff } from "./diff.js";
 
 export const INSTRUCTION = "Follow WRITING.md for all user-facing text.";
 export const AGENT_FILES = ["CLAUDE.md", "AGENTS.md"];
+/** Which tools read each agent file, shown by `add` so people know one command covers them. */
+export const AGENT_NOTE = "Claude Code reads CLAUDE.md. Codex and Cursor read AGENTS.md.";
 
 export interface FileChange {
   file: string; // relative to the project directory

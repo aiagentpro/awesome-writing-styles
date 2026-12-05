@@ -2,6 +2,14 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the CLI follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `GALLERY.md`: every style answering all 6 standard prompts, generated from the examples, and a gallery of featured styles at the top of each README, kept in sync by `npm run build-data`.
+- Simplified Chinese and Japanese READMEs. The validator checks that each one lists every style.
+- `add` says which tools it sets up: Claude Code through `CLAUDE.md`, Codex and Cursor through `AGENTS.md`.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added

@@ -60,6 +60,7 @@ Styles named "-inspired" describe publicly observable writing patterns and are n
 ## Docs
 
 - [README](https://github.com/aiagentpro/awesome-writing-styles#readme): The list, with how to use a style.
+- [Gallery](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/GALLERY.md): Every style answering the same 6 prompts, for comparing styles.
 - [WRITING.md template](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/WRITING.template.md): The 9-section format with guidance for each section.
 - [Anti-slop baseline](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/anti-slop/BASELINE.md): Patterns every style bans, with examples.
 - [Contribution guidelines](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/contributing.md): How to add or improve a style.

@@ -6,7 +6,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 import { checkSectionOrder, findDashes, validateWriting } from "./format.js";
-import { checkReadme } from "./readme.js";
+import { GALLERY_END, GALLERY_START, README_LANGUAGES } from "./gallery.js";
+import { checkReadme, checkTranslation, checkTranslationLinks } from "./readme.js";
 import { checkMeta, listStyleSlugs, loadStyle, readBaselineBlock, type StyleMeta } from "./styles.js";
 import { TEMPLATE_FILE } from "./paths.js";
 
@@ -96,7 +97,15 @@ export function runValidation(root: string, opts: ValidateOptions = {}): FileIss
   if (opts.checkReadme !== false) {
     const readmePath = path.join(root, "README.md");
     if (!existsSync(readmePath)) add("README.md", [{ line: 0, message: "README.md is missing." }]);
-    else add("README.md", checkReadme(readFileSync(readmePath, "utf8"), metas));
+    else {
+      const readme = readFileSync(readmePath, "utf8");
+      add("README.md", checkReadme(readme, metas));
+      const translations = README_LANGUAGES.map(([file]) => file).filter((f) => f !== "README.md" && existsSync(path.join(root, f)));
+      add("README.md", checkTranslationLinks(readme, translations));
+      for (const file of translations) {
+        add(file, checkTranslation(readFileSync(path.join(root, file), "utf8"), metas, GALLERY_START, GALLERY_END));
+      }
+    }
   }
 
   for (const file of listTextFiles(root)) {
