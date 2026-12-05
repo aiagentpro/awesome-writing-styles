@@ -69,4 +69,5 @@ Styles named "-inspired" describe publicly observable writing patterns and are n
 ## Optional
 
 - [styles.json](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json): Every style as structured data.
+- [Hugging Face dataset](https://huggingface.co/datasets/vksagent/awesome-writing-styles): Every style, every before and after example and the benchmark, as a dataset.
 - [Standard prompts](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/prompts/standard-prompts.yaml): The 6 prompts used for every style's before and after examples.

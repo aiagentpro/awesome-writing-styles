@@ -11,6 +11,7 @@ import { runBenchmark } from "../lib/benchmark.js";
 import { buildCopilotMarketplace, buildCopilotPlugin, buildDatasetFiles, COPILOT_SKILLS } from "../lib/distribution.js";
 import { findDashes } from "../lib/format.js";
 import { loadGalleryInput } from "../lib/gallery.js";
+import { HF_DATASET_URL } from "../lib/project.js";
 import { renderSite, scriptJson, siteData } from "../lib/website.js";
 import { REPO_ROOT } from "./helpers.js";
 
@@ -111,5 +112,13 @@ describe("publishing workflows", () => {
     assert.ok(scripts.site && scripts.dataset);
     assert.match(workflow("pages.yml"), /npm run site -- --out/);
     assert.match(workflow("huggingface.yml"), /npm run dataset -- --out/);
+  });
+});
+
+describe("Hugging Face dataset links", () => {
+  it("README, llms.txt and the website point at the dataset the workflow uploads to", () => {
+    assert.ok(readFileSync(path.join(REPO_ROOT, "README.md"), "utf8").includes(`](${HF_DATASET_URL})`));
+    assert.ok(readFileSync(path.join(REPO_ROOT, "llms.txt"), "utf8").includes(HF_DATASET_URL));
+    assert.ok(renderSite(siteData(input), runBenchmark(input, loadPatterns(REPO_ROOT))).includes(`href="${HF_DATASET_URL}"`));
   });
 });

@@ -5,7 +5,7 @@
 import type { BenchmarkResult } from "./benchmark.js";
 import { BASELINE_STYLE, toCell, type GalleryInput } from "./gallery.js";
 import { readExample } from "./launch.js";
-import { PAGES_URL, REPO_URL, SUMMARY, TAGLINE } from "./project.js";
+import { HF_DATASET_URL, PAGES_URL, REPO_URL, SUMMARY, TAGLINE } from "./project.js";
 import { CATEGORIES, type Style } from "./styles.js";
 
 const escapeHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -138,7 +138,7 @@ export function renderSite(data: SiteData, benchmark: BenchmarkResult): string {
 <h1>${escapeHtml(TAGLINE)}</h1>
 <p class="lede">${escapeHtml(SUMMARY)} ${data.styles.length} styles, each one <code>WRITING.md</code> file for Claude Code, Codex, Cursor or any agent that reads project instructions.</p>
 <div class="install"><code id="cmd">npx awesome-writing-styles add plain-english</code><button id="copy" type="button">Copy</button></div>
-<div class="links"><a href="${REPO_URL}">GitHub</a><a href="https://www.npmjs.com/package/awesome-writing-styles">npm</a><a href="${REPO_URL}/blob/main/BENCHMARK.md">Benchmark</a><a href="llms.txt">llms.txt</a><a href="styles.json">styles.json</a></div>
+<div class="links"><a href="${REPO_URL}">GitHub</a><a href="https://www.npmjs.com/package/awesome-writing-styles">npm</a><a href="${REPO_URL}/blob/main/BENCHMARK.md">Benchmark</a><a href="${HF_DATASET_URL}">Hugging Face</a><a href="llms.txt">llms.txt</a><a href="styles.json">styles.json</a></div>
 </header>
 <main>
 <section aria-labelledby="bench">

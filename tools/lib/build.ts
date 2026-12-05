@@ -2,7 +2,7 @@
 // Output is deterministic: no timestamps, stable ordering, so CI can check it is up to date.
 
 import { CATEGORIES, type Style } from "./styles.js";
-import { RAW_BASE, REPO_URL, SUMMARY, TAGLINE } from "./project.js";
+import { HF_DATASET_URL, RAW_BASE, REPO_URL, SUMMARY, TAGLINE } from "./project.js";
 
 function ordered(styles: Style[]): Style[] {
   const rank = (s: Style) => CATEGORIES.indexOf(s.meta.category);
@@ -62,6 +62,7 @@ export function buildLlmsTxt(styles: Style[]): string {
     "## Optional",
     "",
     `- [styles.json](${RAW_BASE}/data/styles.json): Every style as structured data.`,
+    `- [Hugging Face dataset](${HF_DATASET_URL}): Every style, every before and after example and the benchmark, as a dataset.`,
     `- [Standard prompts](${RAW_BASE}/prompts/standard-prompts.yaml): The 6 prompts used for every style's before and after examples.`,
     "",
   );

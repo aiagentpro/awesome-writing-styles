@@ -177,6 +177,8 @@ copilot plugin install awesome-writing-styles@awesome-writing-styles
 
 Two generated files make the collection easy to read by machine. [`data/styles.json`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/data/styles.json) lists every style with its slug, name, category and one-line description. [`llms.txt`](https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/llms.txt) gives the same list with raw links, for agents that fetch it directly. Each style is also available at a stable raw URL: `https://raw.githubusercontent.com/aiagentpro/awesome-writing-styles/main/styles/<slug>/WRITING.md`.
 
+The same content is a [Hugging Face dataset](https://huggingface.co/datasets/vksagent/awesome-writing-styles) with two configs: `styles` (every full `WRITING.md`) and `examples` (every before and after answer), plus the benchmark. It updates automatically from `main`.
+
 ## What is in a style
 
 Every style folder has the same three files, so you can compare styles or switch between them without surprises.
