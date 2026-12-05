@@ -136,8 +136,9 @@ export function renderSite(data: SiteData, benchmark: BenchmarkResult): string {
 <body data-repo="${REPO_URL}">
 <header>
 <h1>${escapeHtml(TAGLINE)}</h1>
-<p class="lede">${escapeHtml(SUMMARY)} ${data.styles.length} styles, each one <code>WRITING.md</code> file for Claude Code, Codex, Cursor or any agent that reads project instructions.</p>
+<p class="lede">${escapeHtml(SUMMARY)} Works in Claude Code, Codex, Cursor, Copilot and any agent that reads project instructions.</p>
 <div class="install"><code id="cmd">npx awesome-writing-styles add plain-english</code><button id="copy" type="button">Copy</button></div>
+<p class="note">Or generate one from your own site: <code>npx awesome-writing-styles init https://your-site.com</code>. Then check any text: <code>npx awesome-writing-styles check &lt;file&gt;</code>.</p>
 <div class="links"><a href="${REPO_URL}">GitHub</a><a href="https://www.npmjs.com/package/awesome-writing-styles">npm</a><a href="${REPO_URL}/blob/main/BENCHMARK.md">Benchmark</a><a href="${HF_DATASET_URL}">Hugging Face</a><a href="llms.txt">llms.txt</a><a href="styles.json">styles.json</a></div>
 </header>
 <main>
@@ -152,7 +153,7 @@ ${stat(`${shorter}%`, shorter >= 0 ? "shorter answers" : "longer answers")}
 </section>
 <section aria-labelledby="styles">
 <div class="controls">
-<h2 id="styles" style="margin:0 auto 0 0">Same prompt, every style</h2>
+<h2 id="styles" style="margin:0 auto 0 0">${data.styles.length} presets, same prompt</h2>
 <label>Prompt <select id="prompt"></select></label>
 <label>Category <select id="category"><option value="">All categories</option></select></label>
 <label>Search <input id="search" type="search" placeholder="stripe, plain, playful"></label>

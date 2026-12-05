@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
-<title id="t">Stop your AI writing like AI.</title>
-<desc id="d">30 drop-in WRITING.md styles for Claude Code, Codex, Cursor and Copilot. The prompt &quot;Search release note&quot; answered without a style and with plain-english.</desc>
+<title id="t">Give your AI agent your style guide.</title>
+<desc id="d">Generate one from your own site, or start from a preset. Works in Claude Code, Codex, Cursor and Copilot. The prompt &quot;Search release note&quot; answered without a style and with the plain-english preset.</desc>
 <rect width="1280" height="640" fill="#f5f5f4"/>
 <g font-family="Inter, Helvetica, Arial, sans-serif">
 <text x="56" y="92" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#57534e">awesome-writing-styles</text>
-<text x="56" y="162" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">Stop your AI</text>
-<text x="56" y="232" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">writing like AI.</text>
-<text x="56" y="282" font-size="26" fill="#44403c">30 drop-in WRITING.md styles for Claude</text>
-<text x="56" y="318" font-size="26" fill="#44403c">Code, Codex, Cursor and Copilot.</text>
-<rect x="56" y="346" width="600" height="56" rx="10" fill="#1c1917"/>
-<text x="76" y="383" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#fafaf9">npx awesome-writing-styles add &lt;style&gt;</text>
-<text x="56" y="462" font-size="42" font-weight="800" fill="#1c1917">16 → 0</text>
-<text x="56" y="494" font-size="24" fill="#57534e">slop patterns</text>
-<text x="256" y="462" font-size="42" font-weight="800" fill="#1c1917">73 → 2</text>
-<text x="256" y="494" font-size="24" fill="#57534e">exclamations</text>
-<text x="456" y="462" font-size="42" font-weight="800" fill="#1c1917">37%</text>
-<text x="456" y="494" font-size="24" fill="#57534e">shorter</text>
+<text x="56" y="162" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">Give your AI agent</text>
+<text x="56" y="232" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">your style guide.</text>
+<text x="56" y="282" font-size="26" fill="#44403c">Generate one from your own site, or start</text>
+<text x="56" y="318" font-size="26" fill="#44403c">from a preset. Works in Claude Code, Codex,</text>
+<text x="56" y="354" font-size="26" fill="#44403c">Cursor and Copilot.</text>
+<rect x="56" y="382" width="600" height="56" rx="10" fill="#1c1917"/>
+<text x="76" y="419" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#fafaf9">npx awesome-writing-styles init &lt;url&gt;</text>
+<text x="56" y="498" font-size="42" font-weight="800" fill="#1c1917">16 → 0</text>
+<text x="56" y="530" font-size="24" fill="#57534e">slop patterns</text>
+<text x="256" y="498" font-size="42" font-weight="800" fill="#1c1917">73 → 2</text>
+<text x="256" y="530" font-size="24" fill="#57534e">exclamations</text>
+<text x="456" y="498" font-size="42" font-weight="800" fill="#1c1917">37%</text>
+<text x="456" y="530" font-size="24" fill="#57534e">shorter</text>
 <text x="56" y="592" font-size="24" fill="#78716c">180 answers, same model, with and without a style</text>
 <text x="680" y="92" font-size="24" fill="#57534e">Prompt: Search release note</text>
 <rect x="680" y="116" width="544" height="233" rx="14" fill="#fff4f2" stroke="#d4523c" stroke-width="3"/>
 <text x="704" y="156" font-size="26" font-weight="700" fill="#b42318">Without a style</text>
 <text x="704" y="192" font-size="24" fill="#292524"><tspan x="704" dy="0">New: Smarter, Faster Search</tspan><tspan x="704" dy="30">We're excited to introduce a completely</tspan><tspan x="704" dy="30">redesigned search experience that helps</tspan><tspan x="704" dy="30">you find what you need in seconds.</tspan><tspan x="704" dy="30">What's new</tspan><tspan x="704" dy="30">• Instant results: Results appear as...</tspan></text>
 <rect x="680" y="367" width="544" height="233" rx="14" fill="#ffffff" stroke="#a8a29e" stroke-width="3"/>
-<text x="704" y="407" font-size="26" font-weight="700" fill="#1c1917">With plain-english</text>
+<text x="704" y="407" font-size="26" font-weight="700" fill="#1c1917">With the plain-english preset</text>
 <text x="704" y="443" font-size="24" fill="#292524"><tspan x="704" dy="0">Search, <tspan fill="#a8a29e">[DATE]</tspan></tspan><tspan x="704" dy="30">You can now search across</tspan><tspan x="704" dy="30"><tspan fill="#a8a29e">[PRODUCT NAME]</tspan> from the search bar at</tspan><tspan x="704" dy="30">the top of every page.</tspan><tspan x="704" dy="30">New</tspan><tspan x="704" dy="30">• Search by keyword across <tspan fill="#a8a29e">[CONTENT...</tspan></tspan></text>
 </g>
 </svg>

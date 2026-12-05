@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="t d">
-<title id="t">Stop your AI writing like AI. Pick a voice for it instead.</title>
+<title id="t">Give your AI agent your style guide.</title>
 <desc id="d">The same prompt, "Write the error message shown when a card payment is declined", answered by a model with no style file and with 6 writing styles.</desc>
 <rect width="1080" height="1920" fill="#f3f4f6"/>
 <g font-family="Inter, Helvetica, Arial, sans-serif">
-<text x="56" y="104" font-size="52" font-weight="800" fill="#111827">Stop your AI writing like AI. Pick</text>
-<text x="56" y="168" font-size="52" font-weight="800" fill="#111827">a voice for it instead.</text>
+<text x="56" y="104" font-size="52" font-weight="800" fill="#111827">Give your AI agent your style</text>
+<text x="56" y="168" font-size="52" font-weight="800" fill="#111827">guide.</text>
 <text x="56" y="220" font-size="32" fill="#4b5563">Prompt: Write the error message shown when a card payment</text>
 <text x="56" y="260" font-size="32" fill="#4b5563">is declined</text>
 <rect x="56" y="288" width="968" height="158" rx="16" fill="#fff4f2" stroke="#d4523c" stroke-width="3"/>
