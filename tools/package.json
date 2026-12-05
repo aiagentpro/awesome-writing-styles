@@ -45,6 +45,8 @@
     "copycheck": "tsx scripts/copycheck.ts",
     "launch-image": "tsx scripts/launch-image.ts",
     "bundle": "tsx scripts/bundle.ts",
+    "site": "tsx scripts/site.ts",
+    "dataset": "tsx scripts/dataset.ts",
     "prepack": "npm run build && npm run bundle",
     "ci": "npm run typecheck && npm test && npm run validate && npm run check-data",
     "bump": "node scripts/bump-version.mjs"

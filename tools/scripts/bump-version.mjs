@@ -1,5 +1,5 @@
 // Sets one version everywhere a release reads it: tools/package.json, tools/package-lock.json,
-// .claude-plugin/plugin.json and both versions in .claude-plugin/marketplace.json.
+// .claude-plugin/plugin.json, both versions in .claude-plugin/marketplace.json, and the same in .github/plugin/.
 // Usage: npm run bump -- 1.0.1   (from tools/)
 // Merging the bump into main releases it: the release workflow tags, publishes and writes the
 // GitHub Release.
@@ -19,6 +19,9 @@ export function bumpVersion(root, version) {
     ["tools/package-lock.json", 2],
     [".claude-plugin/plugin.json", 1],
     [".claude-plugin/marketplace.json", 2],
+    // Copilot manifests, generated from the two above by build-data. Bumped here too so check-data passes.
+    [".github/plugin/plugin.json", 1],
+    [".github/plugin/marketplace.json", 2],
   ];
   for (const [file, count] of edits) {
     const full = path.join(root, file);
