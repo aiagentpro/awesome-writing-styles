@@ -166,12 +166,17 @@ export function renderGalleryPage(input: GalleryInput, baselineSlug: string = BA
   return lines.join("\n");
 }
 
+/** Replaces the text from `startMarker` to `endMarker`, both included. Returns undefined if they are missing. */
+export function replaceMarkedBlock(text: string, startMarker: string, endMarker: string, block: string): string | undefined {
+  const start = text.indexOf(startMarker);
+  const end = text.indexOf(endMarker);
+  if (start === -1 || end === -1 || end < start) return undefined;
+  return text.slice(0, start) + block + text.slice(end + endMarker.length);
+}
+
 /** Replaces the gallery block in a README. Returns undefined if the markers are missing. */
 export function replaceGalleryBlock(readme: string, block: string): string | undefined {
-  const start = readme.indexOf(GALLERY_START);
-  const end = readme.indexOf(GALLERY_END);
-  if (start === -1 || end === -1 || end < start) return undefined;
-  return readme.slice(0, start) + block + readme.slice(end + GALLERY_END.length);
+  return replaceMarkedBlock(readme, GALLERY_START, GALLERY_END, block);
 }
 
 /** README files that carry a gallery block, with their language. */

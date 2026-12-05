@@ -1,12 +1,15 @@
-// Writes data/styles.json, llms.txt and GALLERY.md from the style folders, and refreshes the gallery
-// block between the gallery markers in README.md and its translations. Nothing else in a README is touched.
+// Writes data/styles.json, data/benchmark.json, llms.txt, GALLERY.md and BENCHMARK.md from the style
+// folders, and refreshes the gallery and benchmark blocks between their markers in README.md and its
+// translations. Nothing else in a README is touched.
 // Usage: npm run build-data        (write the files)
 //        npm run check-data        (fail if the committed files are out of date; used in CI)
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { loadPatterns } from "../lib/antislop.js";
+import { BENCHMARK_END, BENCHMARK_START, buildBenchmarkJson, renderBenchmarkPage, renderReadmeBenchmark, runBenchmark } from "../lib/benchmark.js";
 import { buildLlmsTxt, buildStylesJson } from "../lib/build.js";
-import { README_LANGUAGES, renderGalleryPage, renderReadmeGallery, replaceGalleryBlock } from "../lib/gallery.js";
+import { README_LANGUAGES, renderGalleryPage, renderReadmeGallery, replaceGalleryBlock, replaceMarkedBlock } from "../lib/gallery.js";
 import { findRepoRoot } from "../lib/paths.js";
 import { loadStandardPrompts } from "../lib/prompts.js";
 import { loadAllStyles } from "../lib/styles.js";
@@ -17,18 +20,26 @@ const examples = new Map(
   styles.filter((s) => s.hasExamples).map((s) => [s.slug, readFileSync(path.join(s.dir, "examples.md"), "utf8")] as const),
 );
 const gallery = { styles, prompts: loadStandardPrompts(root).prompts, examples };
+const benchmark = runBenchmark(gallery, loadPatterns(root));
 
 const outputs: [string, string][] = [
   [path.join("data", "styles.json"), buildStylesJson(styles)],
+  [path.join("data", "benchmark.json"), buildBenchmarkJson(benchmark)],
   ["llms.txt", buildLlmsTxt(styles)],
   ["GALLERY.md", renderGalleryPage(gallery)],
+  ["BENCHMARK.md", renderBenchmarkPage(benchmark)],
 ];
 const errors: string[] = [];
 for (const [file, lang] of README_LANGUAGES) {
   const full = path.join(root, file);
   if (!existsSync(full)) continue;
-  const updated = replaceGalleryBlock(readFileSync(full, "utf8"), renderReadmeGallery(gallery, lang));
-  if (updated === undefined) errors.push(`${file} has no gallery markers.`);
+  const withGallery = replaceGalleryBlock(readFileSync(full, "utf8"), renderReadmeGallery(gallery, lang));
+  if (withGallery === undefined) {
+    errors.push(`${file} has no gallery markers.`);
+    continue;
+  }
+  const updated = replaceMarkedBlock(withGallery, BENCHMARK_START, BENCHMARK_END, renderReadmeBenchmark(benchmark, lang));
+  if (updated === undefined) errors.push(`${file} has no benchmark markers.`);
   else outputs.push([file, updated]);
 }
 if (errors.length > 0) {
