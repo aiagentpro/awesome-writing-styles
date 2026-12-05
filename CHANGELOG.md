@@ -4,6 +4,15 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Changed
+
+- The tagline and summary lead with the outcome, not with brands: "Stop your AI writing like AI. Pick a voice for it instead." Brand names stay inside the list as reference points.
+- The social preview names no brand. It shows the benchmark and the same release note written without a style and with `plain-english`.
+
+### Added
+
+- Links to the Hugging Face dataset from the README, `llms.txt` and the website.
+
 ## [1.1.0] - 2026-12-05
 
 ### Added

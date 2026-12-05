@@ -1,9 +1,12 @@
 // Tests for the launch image builder.
 
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, it } from "node:test";
 import { renderExamples } from "../lib/examples.js";
 import { MIN_FONT_PX, readExample, renderLaunchSvg, renderSocialSvg, SOCIAL_MIN_FONT_PX, textLines, wrap } from "../lib/launch.js";
+import { REPO_ROOT } from "./helpers.js";
 
 describe("launch image", () => {
   it("reads prompt 1 back out of a generated examples.md", () => {
@@ -44,18 +47,31 @@ describe("launch image", () => {
     assert.match(svg, /G &amp; co/);
   });
 
-  it("renders a 1280 by 640 social preview that stays readable when shown 600 px wide", () => {
+  it("renders a 1280 by 640 social preview that names no brand and stays readable when shown 600 px wide", () => {
     const svg = renderSocialSvg({
-      tagline: "Make AI write like X",
-      prompt: "P",
-      generic: "Generic & text",
-      styles: [{ name: "A", text: "a" }, { name: "B", text: "b" }, { name: "C", text: "c" }, { name: "D", text: "d" }],
+      label: "label",
+      headline: ["Stop your AI", "writing like AI."],
+      subline: "30 styles.",
+      command: "npx x add <style>",
+      stats: [{ value: "16 \u2192 0", label: "slop patterns" }, { value: "37%", label: "shorter" }],
+      footnote: "180 answers",
+      prompt: "Release note",
+      before: { title: "Without a style", text: "Our powerful search & more" },
+      after: { title: "With plain-english", text: "Search [PRODUCT NAME] now" },
+      flagged: ["powerful"],
     });
     assert.match(svg, /width="1280" height="640"/);
-    assert.match(svg, /Generic &amp; text/);
-    assert.equal((svg.match(/<rect x=/g) ?? []).length, 4, "generic plus 3 styles");
+    assert.match(svg, /npx x add &lt;style&gt;/);
+    assert.match(svg, /<tspan fill="#b42318"[^>]*>powerful<\/tspan> search &amp; more/, "flagged phrase marked, text escaped");
+    assert.match(svg, /<tspan fill="#a8a29e">\[PRODUCT\u00a0NAME\]<\/tspan>/, "placeholder kept whole and greyed");
+    assert.doesNotMatch(svg, /GOV\.UK|Stripe|Apple/);
     const sizes = Array.from(svg.matchAll(/font-size="(\d+)"/g), (m) => Number(m[1]));
     assert.ok(Math.min(...sizes) >= SOCIAL_MIN_FONT_PX);
     assert.ok((SOCIAL_MIN_FONT_PX * 600) / 1280 >= 11);
+  });
+
+  it("the committed social preview names no brand", () => {
+    const svg = readFileSync(path.join(REPO_ROOT, "docs/launch/social-preview.svg"), "utf8");
+    assert.doesNotMatch(svg, /GOV\.UK|-inspired/);
   });
 });

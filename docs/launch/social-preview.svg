@@ -1,21 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
-<title id="t">Make AI write like Stripe, Apple or GOV.UK, not like AI.</title>
-<desc id="d">The same prompt, "Write the error message shown when a card payment is declined", answered by a model with no style file and with 3 writing styles.</desc>
-<rect width="1280" height="640" fill="#f3f4f6"/>
+<title id="t">Stop your AI writing like AI.</title>
+<desc id="d">30 drop-in WRITING.md styles for Claude Code, Codex, Cursor and Copilot. The prompt &quot;Search release note&quot; answered without a style and with plain-english.</desc>
+<rect width="1280" height="640" fill="#f5f5f4"/>
 <g font-family="Inter, Helvetica, Arial, sans-serif">
-<text x="40" y="72" font-size="46" font-weight="800" fill="#111827">Make AI write like Stripe, Apple or GOV.UK, not like AI.</text>
-<text x="40" y="116" font-size="24" fill="#4b5563">Prompt: Write the error message shown when a card payment is declined</text>
-<rect x="40" y="146" width="286.5" height="454" rx="14" fill="#fff4f2" stroke="#d4523c" stroke-width="3"/>
-<text x="60" y="188" font-size="26" font-weight="700" fill="#b42318">Generic AI</text>
-<text x="60" y="225" font-size="24" fill="#1f2937"><tspan x="60" dy="0">Your payment was</tspan><tspan x="60" dy="31">declined. Please</tspan><tspan x="60" dy="31">check your card</tspan><tspan x="60" dy="31">details or try a</tspan><tspan x="60" dy="31">different payment</tspan><tspan x="60" dy="31">method.</tspan></text>
-<rect x="344.5" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
-<text x="364.5" y="188" font-size="26" font-weight="700" fill="#111827">Stripe-inspired</text>
-<text x="364.5" y="225" font-size="24" fill="#1f2937"><tspan x="364.5" dy="0">The card was</tspan><tspan x="364.5" dy="31">declined</tspan><tspan x="364.5" dy="31">(card_declined).</tspan><tspan x="364.5" dy="31">Ask your customer</tspan><tspan x="364.5" dy="31">to use another card</tspan><tspan x="364.5" dy="31">or contact their</tspan><tspan x="364.5" dy="31">card issuer.</tspan></text>
-<rect x="649" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
-<text x="669" y="188" font-size="26" font-weight="700" fill="#111827">Apple-inspired</text>
-<text x="669" y="225" font-size="24" fill="#1f2937"><tspan x="669" dy="0">Payment Declined</tspan><tspan x="669" dy="31">Your card was</tspan><tspan x="669" dy="31">declined. Check</tspan><tspan x="669" dy="31">your card details</tspan><tspan x="669" dy="31">or use a different</tspan><tspan x="669" dy="31">payment method.</tspan></text>
-<rect x="953.5" y="146" width="286.5" height="454" rx="14" fill="#ffffff" stroke="#d0d4da" stroke-width="3"/>
-<text x="973.5" y="188" font-size="26" font-weight="700" fill="#111827">GOV.UK-inspired</text>
-<text x="973.5" y="225" font-size="24" fill="#1f2937"><tspan x="973.5" dy="0">Your payment has</tspan><tspan x="973.5" dy="31">been declined</tspan><tspan x="973.5" dy="31">We have not taken</tspan><tspan x="973.5" dy="31">any money from your</tspan><tspan x="973.5" dy="31">card.</tspan><tspan x="973.5" dy="31">You can:</tspan><tspan x="973.5" dy="31">• check your card</tspan><tspan x="973.5" dy="31">details and try</tspan><tspan x="973.5" dy="31">again</tspan><tspan x="973.5" dy="31">• use a different</tspan><tspan x="973.5" dy="31">card</tspan><tspan x="973.5" dy="31">• contact your b...</tspan></text>
+<text x="56" y="92" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#57534e">awesome-writing-styles</text>
+<text x="56" y="162" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">Stop your AI</text>
+<text x="56" y="232" font-size="62" font-weight="800" fill="#1c1917" letter-spacing="-1">writing like AI.</text>
+<text x="56" y="282" font-size="26" fill="#44403c">30 drop-in WRITING.md styles for Claude</text>
+<text x="56" y="318" font-size="26" fill="#44403c">Code, Codex, Cursor and Copilot.</text>
+<rect x="56" y="346" width="600" height="56" rx="10" fill="#1c1917"/>
+<text x="76" y="383" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#fafaf9">npx awesome-writing-styles add &lt;style&gt;</text>
+<text x="56" y="462" font-size="42" font-weight="800" fill="#1c1917">16 → 0</text>
+<text x="56" y="494" font-size="24" fill="#57534e">slop patterns</text>
+<text x="256" y="462" font-size="42" font-weight="800" fill="#1c1917">73 → 2</text>
+<text x="256" y="494" font-size="24" fill="#57534e">exclamations</text>
+<text x="456" y="462" font-size="42" font-weight="800" fill="#1c1917">37%</text>
+<text x="456" y="494" font-size="24" fill="#57534e">shorter</text>
+<text x="56" y="592" font-size="24" fill="#78716c">180 answers, same model, with and without a style</text>
+<text x="680" y="92" font-size="24" fill="#57534e">Prompt: Search release note</text>
+<rect x="680" y="116" width="544" height="233" rx="14" fill="#fff4f2" stroke="#d4523c" stroke-width="3"/>
+<text x="704" y="156" font-size="26" font-weight="700" fill="#b42318">Without a style</text>
+<text x="704" y="192" font-size="24" fill="#292524"><tspan x="704" dy="0">New: Smarter, Faster Search</tspan><tspan x="704" dy="30">We're excited to introduce a completely</tspan><tspan x="704" dy="30">redesigned search experience that helps</tspan><tspan x="704" dy="30">you find what you need in seconds.</tspan><tspan x="704" dy="30">What's new</tspan><tspan x="704" dy="30">• Instant results: Results appear as...</tspan></text>
+<rect x="680" y="367" width="544" height="233" rx="14" fill="#ffffff" stroke="#a8a29e" stroke-width="3"/>
+<text x="704" y="407" font-size="26" font-weight="700" fill="#1c1917">With plain-english</text>
+<text x="704" y="443" font-size="24" fill="#292524"><tspan x="704" dy="0">Search, <tspan fill="#a8a29e">[DATE]</tspan></tspan><tspan x="704" dy="30">You can now search across</tspan><tspan x="704" dy="30"><tspan fill="#a8a29e">[PRODUCT NAME]</tspan> from the search bar at</tspan><tspan x="704" dy="30">the top of every page.</tspan><tspan x="704" dy="30">New</tspan><tspan x="704" dy="30">• Search by keyword across <tspan fill="#a8a29e">[CONTENT...</tspan></tspan></text>
 </g>
 </svg>

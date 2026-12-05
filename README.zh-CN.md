@@ -1,6 +1,6 @@
 # Awesome Writing Styles [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 即放即用的 WRITING.md 文件，让 AI 编程助手像文字出色的公司那样写作，而不是像 AI。
+> 即放即用的 WRITING.md 文件，为 AI 编程助手设定清晰、一致的文风，让它不再写得像 AI。
 
 [![npm version](https://img.shields.io/npm/v/awesome-writing-styles?logo=npm&color=cb3837)](https://www.npmjs.com/package/awesome-writing-styles) [![Styles](https://img.shields.io/badge/styles-30-2ea44f)](data/styles.json) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757?logo=claude&logoColor=white)](#claude-code-plugin) [![Content licence: CC0 1.0](https://img.shields.io/badge/content-CC0_1.0-lightgrey)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/aiagentpro/awesome-writing-styles?style=social)](https://github.com/aiagentpro/awesome-writing-styles/stargazers)
 

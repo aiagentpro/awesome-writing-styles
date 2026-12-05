@@ -15,6 +15,7 @@ on:
       - "anti-slop/**"
       - "data/**"
       - "tools/lib/distribution.ts"
+      - "tools/lib/project.ts"
       - "tools/scripts/dataset.ts"
       - ".github/workflows/huggingface.yml"
   workflow_dispatch:
