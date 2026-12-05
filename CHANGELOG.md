@@ -9,6 +9,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - `GALLERY.md`: every style answering all 6 standard prompts, generated from the examples, and a gallery of featured styles at the top of each README, kept in sync by `npm run build-data`.
 - Simplified Chinese and Japanese READMEs. The validator checks that each one lists every style.
 - `add` says which tools it sets up: Claude Code through `CLAUDE.md`, Codex and Cursor through `AGENTS.md`.
+- `BENCHMARK.md` and `data/benchmark.json`: anti-slop pattern matches, exclamation marks and length for every example answer, with and without a style, with a one-line summary in each README. Generated from the committed examples, so anyone can rerun it.
 
 ## [1.0.0] - 2026-12-02
 
