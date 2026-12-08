@@ -1,7 +1,7 @@
 {
   "name": "awesome-writing-styles",
   "version": "1.1.1",
-  "description": "A WRITING.md style guide your AI coding agent follows. Start from a preset, generate one from your own website, and check any text for AI habits.",
+  "description": "Voice and tone rules for product writing, as WRITING.md files that AI coding agents follow.",
   "license": "MIT",
   "type": "module",
   "bin": {

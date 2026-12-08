@@ -203,6 +203,18 @@ describe("README checks", () => {
     assert.deepEqual(readmeIssues(text), []);
   });
 
+  it("checks link entries in resource sections: format, description and duplicates", () => {
+    const section = (entries: string[]) =>
+      validReadme()
+        .replace("- [Developer and API](#developer-and-api)", "- [Developer and API](#developer-and-api)\n- [Writing Tools](#writing-tools)")
+        .replace("## Contributing", `## Writing Tools\n\n${entries.join("\n")}\n\n## Contributing`);
+    assert.deepEqual(readmeIssues(section(["- [Vale](https://vale.sh/) - Prose linter for style guides."])), []);
+    assert.ok(readmeIssues(section(["- [Vale](https://vale.sh/): Prose linter."])).some((m) => m.includes("Link entries must be")));
+    assert.ok(readmeIssues(section(["- [Vale](https://vale.sh/) - prose linter"])).some((m) => m.includes("capital letter and end with a full stop")));
+    const dup = ["- [Vale](https://vale.sh/) - Prose linter.", "- [Vale again](https://vale.sh/) - Same link."];
+    assert.ok(readmeIssues(section(dup)).some((m) => m.includes("already listed on line")));
+  });
+
   it("fails when a guide section is missing from Contents", () => {
     const text = validReadme().replace("## Contributing", "## FAQ\n\nAnswers.\n\n## Contributing");
     assert.ok(readmeIssues(text).some((m) => m.includes("Contents must list every section")));

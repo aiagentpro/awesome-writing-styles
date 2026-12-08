@@ -1,6 +1,6 @@
 # Awesome Writing Styles
 
-> A WRITING.md style guide your AI coding agent follows. Start from a preset, generate one from your own website, and check any text for AI habits. Give your AI agent your style guide.
+> Voice and tone rules for product writing, as WRITING.md files that AI coding agents follow. Give your AI agent your style guide.
 
 Each style is one WRITING.md file with the same 9 sections: voice, tone by situation, vocabulary, sentences and rhythm, formatting, surface guides, do and don't, anti-slop rules, and an agent guide with a self-check. To use one, put it in the project root and add "Follow WRITING.md for all user-facing text" to CLAUDE.md or AGENTS.md, or run `npx awesome-writing-styles add <slug>`.
 

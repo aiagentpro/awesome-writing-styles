@@ -8,6 +8,7 @@ Thank you for helping. This list is curated, so every style is researched, writt
 - **Add a style:** follow the steps below and open a pull request.
 - **Submit an official style for your company:** use the **Submit an official style** issue form. See [BRAND-POLICY.md](BRAND-POLICY.md#official-styles).
 - **Improve a style:** make a file more accurate or more useful, and show before and after evidence in the pull request.
+- **Add a link:** suggest a public style guide, writing tool or reading for the resource sections. See [Add a link](#add-a-link).
 - **Improve the tools:** the CLI and scripts live in [`tools/`](tools/).
 
 ## Add a style
@@ -29,6 +30,16 @@ A maintainer adds the `regenerate-examples` label, which generates `examples.md`
 - **The anti-slop baseline block** in section 8 must match [`anti-slop/BASELINE.md`](anti-slop/BASELINE.md) exactly. Add style-specific bans below it.
 - **Plain and inclusive language guidance** in every style, whatever its tone.
 - **Leave a style out** if it cannot be described well from public writing. Curation matters more than count.
+
+## Add a link
+
+The Public Style Guides, Writing Tools and Further Reading sections link to resources outside this repository. A link belongs there if it is:
+
+- Free to read, or a book with a public page.
+- Maintained: no archived repositories and no pages that redirect somewhere else.
+- About writing for products, docs or interfaces, not general writing advice.
+
+Use the format `- [Name](https://...) - Description.`, add the entry in alphabetical order, and write the description in your own words. Add the same link to `README.zh-CN.md` and `README.ja.md`. If you cannot translate the description, use the English one and say so in the pull request.
 
 ## Run the checks
 
