@@ -13,4 +13,4 @@ export const HF_DATASET = "vksagent/awesome-writing-styles";
 export const HF_DATASET_URL = `https://huggingface.co/datasets/${HF_DATASET}`;
 export const SHARE_URL = `${REPO_URL}/discussions`;
 export const TAGLINE = "Give your AI agent your style guide.";
-export const SUMMARY = "A WRITING.md style guide your AI coding agent follows. Start from a preset, generate one from your own website, and check any text for AI habits.";
+export const SUMMARY = "Voice and tone rules for product writing, as WRITING.md files that AI coding agents follow.";

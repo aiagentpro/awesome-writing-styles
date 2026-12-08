@@ -4,6 +4,18 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Changed
+
+- The README leads with the list. The description at the top is now objective, as the awesome list rules ask: "Voice and tone rules for product writing, as WRITING.md files that AI coding agents follow." `add` is the one install command up front; `init` and `check` are described as optional extras.
+- Fewer badges: the licence, Scorecard, downloads, stars and "PRs welcome" badges are gone.
+- The FAQ says plainly that the blind test has not been run yet.
+
+### Added
+
+- Three curated sections of outside resources in all three READMEs: Public Style Guides (11), Writing Tools (7) and Further Reading (7). Every link was checked.
+- The validator checks those entries: `- [Name](https://...) - Description.`, a capital letter and full stop, and no link listed twice.
+- Contribution rules for adding a link.
+
 ## [1.1.1] - 2026-12-05
 
 ### Changed

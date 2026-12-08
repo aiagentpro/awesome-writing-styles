@@ -13,6 +13,8 @@ const ENTRY = new RegExp(`^- \\[([^\\]]+)\\]\\((${escapeRegExp(STYLE_LINK_BASE)}
 /** Badges that report a build or test run. The awesome list rules forbid these. */
 const CI_BADGE = /travis|circleci|build status|actions\/workflows\/[^)\s]*badge\.svg|github\/(actions\/)?workflow\/status|github\/checks-status/i;
 const BADGE = /!\[[^\]]*\]\([^)]*\)/;
+/** A link entry outside the style categories: - [Name](https://...) - Description. */
+const LINK_ENTRY = /^- \[([^\]]+)\]\((https?:\/\/[^)\s]+)\) - (.+)$/;
 
 function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -126,6 +128,27 @@ export function checkReadme(text: string, styles: StyleMeta[]): Issue[] {
   for (const s of styles) {
     if (!seen.has(s.slug)) fail(0, `Style folder ${s.slug} is not listed in the README.`);
   }
+
+  // Link entries in the other sections (public style guides, tools, reading): same awesome format, each URL once.
+  const linkSeen = new Map<string, number>();
+  h2.forEach((section, idx) => {
+    const name = section.text.slice(3).trim();
+    if (name === "Contents" || (CATEGORIES as readonly string[]).includes(name)) return;
+    const end = h2[idx + 1]?.i ?? lines.length;
+    for (let i = section.i + 1; i < end; i++) {
+      const l = lines[i]!;
+      if (!/^- \[[^\]]+\]\(https?:\/\//.test(l)) continue;
+      const m = LINK_ENTRY.exec(l);
+      if (!m) {
+        fail(i + 1, "Link entries must be: - [Name](https://...) - Description.");
+        continue;
+      }
+      const [, , url, description] = m;
+      if (!/^[A-Z]/.test(description!) || !description!.endsWith(".")) fail(i + 1, "Descriptions start with a capital letter and end with a full stop.");
+      if (linkSeen.has(url!)) fail(i + 1, `${url} is already listed on line ${linkSeen.get(url!)}.`);
+      linkSeen.set(url!, i + 1);
+    }
+  });
   return issues.sort((a, b) => a.line - b.line);
 }
 

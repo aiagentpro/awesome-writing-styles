@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: "If you use these writing styles in research, please cite the repository."
 title: "Awesome Writing Styles"
-abstract: "A WRITING.md style guide your AI coding agent follows. Start from a preset, generate one from your own website, and check any text for AI habits."
+abstract: "Voice and tone rules for product writing, as WRITING.md files that AI coding agents follow."
 type: dataset
 authors:
   - name: "awesome-writing-styles contributors"
